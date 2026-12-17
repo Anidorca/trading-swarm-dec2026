@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
   <title>5,000 CHF Live Virtual Trades | Dec 17–24</title>
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=20261217-5" />
 </head>
 <body>
   <div class="page">
@@ -28,6 +31,7 @@
       <button class="mtab active" data-view="trades">Live Trades (4 Active)</button>
       <button class="mtab" data-view="people">People (5 Council + 50 Swarm)</button>
     </nav>
+    <div id="error-banner" style="display:none;background:rgba(244,63,94,0.16);border:1px solid rgba(244,63,94,0.4);color:#fecdd3;padding:10px 14px;border-radius:10px;font-size:12.5px;"></div>
 
     <!-- VIEW 1: LIVE TRADES & DECISIONS -->
     <div id="view-trades" class="tab-view active">
@@ -124,7 +128,8 @@
     </footer>
   </div>
 
-  <script src="./portfolio_bundle.js"></script>
-  <script src="./app.js"></script>
+  <script src="./portfolio_bundle.js?v=20261217-5"></script>
+  <script src="./live_prices.js?v=20261217-5"></script>
+  <script src="./app.js?v=20261217-5"></script>
 </body>
 </html>
