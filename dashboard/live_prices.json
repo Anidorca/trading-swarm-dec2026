@@ -1,28 +1,23 @@
 {
-  "updated_utc": "2026-12-17T01:11:56.943513+00:00",
-  "source": "initial_bundle_snapshot",
+  "updated_utc": "2026-12-17T01:15:59.946950+00:00",
+  "source": "github_actions_cron",
   "fx_chf": {
-    "AUD": 1.7932,
-    "CAD": 1.6578,
     "EUR": 1.0723,
     "GBP": 0.89947,
     "JPY": 185.95,
     "USD": 1.1478
   },
   "prices": {
-    "BZ=F": 85.03,
-    "NG=F": 3.928,
-    "USDCHF=X": 0.8725,
-    "USDJPY=X": 162.109,
+    "BZ=F": 85.05,
+    "NG=F": 3.932,
+    "USDCHF=X": 0.8723,
+    "USDJPY=X": 162.087,
     "EURUSD=X": 1.0679,
-    "GC=F": 3687.1,
-    "SI=F": 42.885,
-    "CL=F": 78.91,
+    "GC=F": 3687.3,
+    "SI=F": 42.84,
+    "CL=F": 78.87,
     "^GSPC": 6893.46,
     "^NDX": 26252.682,
-    "^VIX": 23.77,
-    "BTCUSDT": 44618.53,
-    "ETHUSDT": 1380.2,
-    "SOLUSDT": 54.65
+    "^VIX": 23.77
   }
 }
