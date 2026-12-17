@@ -9,7 +9,15 @@
 
   const PORT = DATA.portfolio;
   const TRADES = PORT.active_virtual_trades;
+  const AGENTS = DATA.roster_agents || [];
+  const AGENT_BY_ID = Object.fromEntries(AGENTS.map((a) => [a.id, a]));
+  const COUNCIL = DATA.roster_council || [];
+  const AGENT_REPORTS = DATA.agent_reports || {};
+  const COUNCIL_REPORTS = DATA.council_reports || {};
   const PLACED_MS = Date.parse(PORT.generated_utc);
+
+  const APPROVED_BY_AGENT = new Set();
+  TRADES.forEach((t) => (t.supporting_agents || []).forEach((a) => APPROVED_BY_AGENT.add(a.id)));
 
   const FRIENDLY_NAME = {
     "BZ=F": "Brent Crude Oil",
@@ -37,7 +45,7 @@
   ];
   let updatedUtc = PORT.generated_utc;
   let feedLabel = "Snapshot";
-  let graphScale = "zoom"; // "zoom" | "targets"
+  let graphScale = "zoom";
 
   function fmtPx(px, ticker) {
     if (px === null || px === undefined || Number.isNaN(Number(px))) return "--";
@@ -72,6 +80,25 @@
     return (d > 0 ? `${d}d ` : "") + `${h}h ${String(m).padStart(2, "0")}m left`;
   }
 
+  function switchToPerson(personId) {
+    document.querySelectorAll("#main-tabs .mtab").forEach((b) => b.classList.toggle("active", b.getAttribute("data-view") === "people"));
+    document.querySelectorAll(".tab-view").forEach((v) => v.classList.toggle("active", v.id === "view-people"));
+    if (personId.startsWith("A")) {
+      document.getElementById("p-search").value = "";
+      document.getElementById("p-div").value = "all";
+      document.getElementById("p-status").value = "all";
+      renderPeople();
+    }
+    setTimeout(() => {
+      document.querySelectorAll(".pcard.highlight").forEach((el) => el.classList.remove("highlight"));
+      const target = document.getElementById("person-" + personId);
+      if (target) {
+        target.classList.add("highlight");
+        target.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }, 40);
+  }
+
   function tradeMetrics(t) {
     const nowPx = livePrices[t.ticker] !== undefined ? Number(livePrices[t.ticker]) : Number(t.live_price || t.entry_price);
     const entry = Number(t.entry_price);
@@ -88,14 +115,8 @@
     const info = perTradeIntraday[ticker];
     const pts = (info && info.sparkline && info.sparkline.length >= 2) ? info.sparkline : null;
     if (!pts) return `<svg viewBox="0 0 92 34" class="spark-box"><line x1="2" y1="17" x2="90" y2="17" stroke="rgba(255,255,255,0.18)" stroke-dasharray="2,2"/></svg>`;
-    const mn = Math.min(...pts);
-    const mx = Math.max(...pts);
-    const rng = Math.max(1e-9, mx - mn);
-    const coords = pts.map((v, i) => {
-      const x = 3 + (i / (pts.length - 1)) * 86;
-      const y = 30 - ((v - mn) / rng) * 26;
-      return `${x.toFixed(1)},${y.toFixed(1)}`;
-    }).join(" ");
+    const mn = Math.min(...pts), mx = Math.max(...pts), rng = Math.max(1e-9, mx - mn);
+    const coords = pts.map((v, i) => `${(3 + (i / (pts.length - 1)) * 86).toFixed(1)},${(30 - ((v - mn) / rng) * 26).toFixed(1)}`).join(" ");
     const col = isPos ? "#34d399" : "#f43f5e";
     const last = coords.split(" ").pop().split(",");
     return `<svg viewBox="0 0 92 34" class="spark-box"><polyline fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" points="${coords}"/><circle cx="${last[0]}" cy="${last[1]}" r="2.7" fill="${col}"/></svg>`;
@@ -118,47 +139,39 @@
       minY = Math.floor((Math.min(worstStops, ...eqVals) - 80) / 100) * 100;
       maxY = Math.ceil((Math.max(goodLadder, ...eqVals) + 100) / 100) * 100;
     } else {
-      const lo = Math.min(5000, ...eqVals);
-      const hi = Math.max(5000, ...eqVals);
+      const lo = Math.min(5000, ...eqVals), hi = Math.max(5000, ...eqVals);
       const pad = Math.max(40, (hi - lo) * 0.25);
-      minY = lo - pad;
-      maxY = hi + pad;
+      minY = lo - pad; maxY = hi + pad;
     }
 
     const xFor = (i) => padL + (i / Math.max(1, hist.length - 1)) * (W - padL - padR);
     const yFor = (v) => H - padB - ((v - minY) / Math.max(1, maxY - minY)) * (H - padT - padB);
 
     let svg = "";
-    // Horizontal Y grid
     for (let k = 0; k <= 3; k++) {
-      const v = minY + ((maxY - minY) * k) / 3;
-      const y = yFor(v);
+      const v = minY + ((maxY - minY) * k) / 3, y = yFor(v);
       svg += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3,3"/>`;
       svg += `<text x="${padL - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="#68758d" font-size="10.5" font-family="monospace">${v.toFixed(0)}</text>`;
     }
 
-    // 5,000 CHF entry baseline
     const y5k = yFor(5000);
     if (y5k >= padT && y5k <= H - padB) {
       svg += `<line x1="${padL}" y1="${y5k.toFixed(1)}" x2="${W - padR}" y2="${y5k.toFixed(1)}" stroke="rgba(255,255,255,0.28)" stroke-dasharray="4,4"/>`;
       svg += `<text x="${W - padR}" y="${(y5k - 4).toFixed(1)}" text-anchor="end" fill="#9aa6be" font-size="10" font-family="monospace">Start 5,000</text>`;
     }
 
-    // Target bands when toggled
     if (graphScale === "targets") {
-      const guides = [
+      [
         { val: worstStops, lbl: `Worst Case ${worstStops.toFixed(0)}`, col: "#f43f5e" },
         { val: optionalAllTp1, lbl: `Optional Out (All TP1) ${optionalAllTp1.toFixed(0)}`, col: "#f59e0b" },
         { val: goodLadder, lbl: `Good Out (Ladder) ${goodLadder.toFixed(0)}`, col: "#10b981" },
-      ];
-      guides.forEach((g) => {
+      ].forEach((g) => {
         const y = yFor(g.val);
         svg += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="${g.col}" stroke-opacity="0.55" stroke-dasharray="5,4"/>`;
         svg += `<text x="${padL + 6}" y="${(y - 4).toFixed(1)}" fill="${g.col}" font-size="10" font-family="monospace">${g.lbl}</text>`;
       });
     }
 
-    // Area + Line
     const isGreen = liveEquity >= 5000;
     const strokeCol = isGreen ? "#34d399" : "#f43f5e";
     const gradId = isGreen ? "eqGradPos" : "eqGradNeg";
@@ -168,26 +181,16 @@
 
     svg += `
       <defs>
-        <linearGradient id="eqGradPos" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/>
-          <stop offset="100%" stop-color="#10b981" stop-opacity="0.02"/>
-        </linearGradient>
-        <linearGradient id="eqGradNeg" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.28"/>
-          <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.02"/>
-        </linearGradient>
+        <linearGradient id="eqGradPos" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/><stop offset="100%" stop-color="#10b981" stop-opacity="0.02"/></linearGradient>
+        <linearGradient id="eqGradNeg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f43f5e" stop-opacity="0.28"/><stop offset="100%" stop-color="#f43f5e" stop-opacity="0.02"/></linearGradient>
       </defs>
       <polygon points="${areaPts}" fill="url(#${gradId})"/>
       <polyline fill="none" stroke="${strokeCol}" stroke-width="2.5" stroke-linejoin="round" points="${pts.join(" ")}"/>
     `;
-
-    // Glowing live endpoint
-    const lx = xFor(hist.length - 1);
-    const ly = yFor(hist[hist.length - 1].equity_chf);
+    const lx = xFor(hist.length - 1), ly = yFor(hist[hist.length - 1].equity_chf);
     svg += `<circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="8" fill="${strokeCol}" fill-opacity="0.22"/>`;
     svg += `<circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="4" fill="${strokeCol}" stroke="#090b10" stroke-width="1.5"/>`;
 
-    // X-axis labels (first, middle, last)
     const idxs = [0, Math.floor((hist.length - 1) / 2), hist.length - 1];
     [...new Set(idxs)].forEach((i) => {
       const anchor = i === 0 ? "start" : i === hist.length - 1 ? "end" : "middle";
@@ -197,7 +200,7 @@
     box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:100%;display:block;">${svg}</svg>`;
   }
 
-  function render() {
+  function renderTradesView() {
     let totalPnl = 0;
     const computed = TRADES.map((t) => {
       const m = tradeMetrics(t);
@@ -217,7 +220,6 @@
 
     renderEquityGraph(equity);
 
-    // Standing Stats
     const greens = computed.filter((x) => x.m.pnlChf >= 0).length;
     const reds = computed.length - greens;
     const slHits = TRADES.filter((t) => (perTradeIntraday[t.ticker] || {}).sl_hit).length;
@@ -226,70 +228,28 @@
     const peakEq = Math.max(equity, ...eqSeries);
     const lowEq = Math.min(equity, ...eqSeries);
     const sortedPnl = [...computed].sort((a, b) => b.m.pnlChf - a.m.pnlChf);
-    const best = sortedPnl[0];
-    const lag = sortedPnl[sortedPnl.length - 1];
+    const best = sortedPnl[0], lag = sortedPnl[sortedPnl.length - 1];
     const closestTp1 = [...computed].sort((a, b) => a.m.distTp1Pct - b.m.distTp1Pct)[0];
     const closestStop = [...computed].sort((a, b) => a.m.distStopPct - b.m.distStopPct)[0];
     const sortedExits = [...TRADES].sort((a, b) => Date.parse(a.planned_exit_time_utc) - Date.parse(b.planned_exit_time_utc));
     const nextOut = sortedExits.find((t) => Date.parse(t.planned_exit_time_utc) > Date.now()) || sortedExits[0];
 
     document.getElementById("standing-stats").innerHTML = `
-      <div class="stat-tile">
-        <div class="st-lbl">Time Active · Next Out</div>
-        <div class="st-val mono" id="stat-elapsed">${elapsedText()}</div>
-        <div class="st-sub mono warn" id="stat-nextout">Next: ${nextOut.trade_id} (${countdown(nextOut.planned_exit_time_utc)})</div>
-      </div>
-      <div class="stat-tile">
-        <div class="st-lbl">Positions Standing</div>
-        <div class="st-val mono"><span class="pos">${greens} Green</span> · <span class="${reds ? "neg" : "muted"}">${reds} Red</span></div>
-        <div class="st-sub mono">Stops Hit: ${slHits} · TP1 Hit: ${tp1Hits}</div>
-      </div>
-      <div class="stat-tile">
-        <div class="st-lbl">Intraday Peak / Low</div>
-        <div class="st-val mono"><span class="pos">${peakEq.toFixed(0)}</span> / <span class="muted">${lowEq.toFixed(0)} CHF</span></div>
-        <div class="st-sub mono">Peak +${(peakEq - 5000).toFixed(2)} CHF since 02:12</div>
-      </div>
-      <div class="stat-tile">
-        <div class="st-lbl">Best / Lagging Now</div>
-        <div class="st-val mono"><span class="pos">${best.t.ticker} (${fmtChf(best.m.pnlChf, true)})</span></div>
-        <div class="st-sub mono ${lag.m.pnlChf >= 0 ? "pos" : "neg"}">Lag: ${lag.t.ticker} (${fmtChf(lag.m.pnlChf, true)})</div>
-      </div>
-      <div class="stat-tile">
-        <div class="st-lbl">Closest Exit Trigger</div>
-        <div class="st-val mono warn">${closestTp1.t.ticker} ${closestTp1.m.distTp1Pct.toFixed(2)}% to TP1</div>
-        <div class="st-sub mono">Tightest Stop: ${closestStop.t.ticker} (${closestStop.m.distStopPct.toFixed(2)}% away)</div>
-      </div>
-      <div class="stat-tile">
-        <div class="st-lbl">Book &amp; Feed</div>
-        <div class="st-val mono">5,000 → 33,500 CHF (6.7x)</div>
-        <div class="st-sub mono">${feedLabel} · CHF/USD ${Number(PORT.fx_chf_usd).toFixed(4)}</div>
-      </div>
+      <div class="stat-tile"><div class="st-lbl">Time Active · Next Out</div><div class="st-val mono" id="stat-elapsed">${elapsedText()}</div><div class="st-sub mono warn">Next: ${nextOut.trade_id} (${countdown(nextOut.planned_exit_time_utc)})</div></div>
+      <div class="stat-tile"><div class="st-lbl">Positions Standing</div><div class="st-val mono"><span class="pos">${greens} Green</span> · <span class="${reds ? "neg" : "muted"}">${reds} Red</span></div><div class="st-sub mono">Stops Hit: ${slHits} · TP1 Hit: ${tp1Hits}</div></div>
+      <div class="stat-tile"><div class="st-lbl">Intraday Peak / Low</div><div class="st-val mono"><span class="pos">${peakEq.toFixed(0)}</span> / <span class="muted">${lowEq.toFixed(0)} CHF</span></div><div class="st-sub mono">Peak +${(peakEq - 5000).toFixed(2)} CHF since 02:12</div></div>
+      <div class="stat-tile"><div class="st-lbl">Best / Lagging Now</div><div class="st-val mono"><span class="pos">${best.t.ticker} (${fmtChf(best.m.pnlChf, true)})</span></div><div class="st-sub mono ${lag.m.pnlChf >= 0 ? "pos" : "neg"}">Lag: ${lag.t.ticker} (${fmtChf(lag.m.pnlChf, true)})</div></div>
+      <div class="stat-tile"><div class="st-lbl">Closest Exit Trigger</div><div class="st-val mono warn">${closestTp1.t.ticker} ${closestTp1.m.distTp1Pct.toFixed(2)}% to TP1</div><div class="st-sub mono">Tightest Stop: ${closestStop.t.ticker} (${closestStop.m.distStopPct.toFixed(2)}% away)</div></div>
+      <div class="stat-tile"><div class="st-lbl">Book &amp; Feed</div><div class="st-val mono">5,000 → 33,500 CHF (6.7x)</div><div class="st-sub mono">${feedLabel} · CHF/USD ${Number(PORT.fx_chf_usd).toFixed(4)}</div></div>
     `;
 
-    // Portfolio Exit Guide (Worst Case / Optional Out / Good Out / Moonshot)
     const optionalAllTp1Pnl = TRADES.reduce((s, t) => s + t.tp1_profit_chf, 0);
     const optionalAllTp1Eq = 5000 + optionalAllTp1Pnl;
     const guides = [
-      {
-        cls: "worst", tag: "Worst Case (All Stops)", tagCls: "neg",
-        eq: PORT.scenarios[0].ending_equity_chf, pnl: PORT.scenarios[0].net_pnl_chf, x: PORT.scenarios[0].x_multiple,
-        desc: "All 4 hard stops hit. Protected 4.5x–16.5x above liquidation.",
-      },
-      {
-        cls: "optional", tag: "Optional Out (Early TP1)", tagCls: "warn",
-        eq: optionalAllTp1Eq, pnl: optionalAllTp1Pnl, x: optionalAllTp1Eq / 5000,
-        desc: "Bank quick profits if all 4 reach TP1 early & trail stops to breakeven.",
-      },
-      {
-        cls: "good", tag: "Good Out (Blended Ladder)", tagCls: "pos",
-        eq: PORT.scenarios[3].ending_equity_chf, pnl: PORT.scenarios[3].net_pnl_chf, x: PORT.scenarios[3].x_multiple,
-        desc: "40% TP1 / 35% TP2 / 25% TP3 fills across all 4 trades by Dec 23.",
-      },
-      {
-        cls: "best", tag: "Best Case (Full TP3)", tagCls: "pos",
-        eq: PORT.scenarios[4].ending_equity_chf, pnl: PORT.scenarios[4].net_pnl_chf, x: PORT.scenarios[4].x_multiple,
-        desc: "All 4 hit max TP3 targets before Dec 24 holiday cutoff.",
-      },
+      { cls: "worst", tag: "Worst Case (All Stops)", tagCls: "neg", eq: PORT.scenarios[0].ending_equity_chf, pnl: PORT.scenarios[0].net_pnl_chf, x: PORT.scenarios[0].x_multiple, desc: "All 4 hard stops hit. Protected 4.5x–16.5x above liquidation." },
+      { cls: "optional", tag: "Optional Out (Early TP1)", tagCls: "warn", eq: optionalAllTp1Eq, pnl: optionalAllTp1Pnl, x: optionalAllTp1Eq / 5000, desc: "Bank quick profits if all 4 reach TP1 early & trail stops to breakeven." },
+      { cls: "good", tag: "Good Out (Blended Ladder)", tagCls: "pos", eq: PORT.scenarios[3].ending_equity_chf, pnl: PORT.scenarios[3].net_pnl_chf, x: PORT.scenarios[3].x_multiple, desc: "40% TP1 / 35% TP2 / 25% TP3 fills across all 4 trades by Dec 23." },
+      { cls: "best", tag: "Best Case (Full TP3)", tagCls: "pos", eq: PORT.scenarios[4].ending_equity_chf, pnl: PORT.scenarios[4].net_pnl_chf, x: PORT.scenarios[4].x_multiple, desc: "All 4 hit max TP3 targets before Dec 24 holiday cutoff." },
     ];
     document.getElementById("exit-guide-grid").innerHTML = guides.map((g) => `
       <div class="eg-box ${g.cls}">
@@ -300,7 +260,6 @@
       </div>
     `).join("");
 
-    // Render 4 Trade Cards
     const listEl = document.getElementById("trades-list");
     listEl.innerHTML = "";
     computed.forEach(({ t, m }) => {
@@ -314,6 +273,16 @@
       const posFrac = t.direction === "LONG"
         ? Math.max(0.03, Math.min(0.97, (m.nowPx - t.stop_loss_price) / span))
         : Math.max(0.03, Math.min(0.97, (t.stop_loss_price - m.nowPx) / span));
+
+      const pitchChips = (t.supporting_agents || []).map((a) =>
+        `<button class="pchip" data-person="${a.id}">${a.id} ${a.name}</button>`
+      ).join("");
+
+      const voteChips = (t.council_votes || []).map((v) => {
+        const isYes = v.vote === "APPROVE";
+        const shortName = v.name.replace("Dr. ", "").replace("Marcus 'Iron-Tape' ", "Marcus ").split(" ")[0];
+        return `<button class="pchip ${isYes ? "yes" : "no"}" data-person="${v.council_id}">${v.council_id} ${shortName} ${isYes ? "✓" : "✗"} ${v.score}</button>`;
+      }).join("");
 
       const card = document.createElement("article");
       card.className = "tcard";
@@ -337,65 +306,157 @@
         </div>
 
         <div class="t-grid">
-          <div>
-            <div class="tg-lbl">Put In</div>
-            <div class="tg-val mono">${t.allocation_chf.toFixed(0)} CHF</div>
-            <div class="tg-sub mono">${t.weight_pct}% (${t.notional_chf.toLocaleString()} notional)</div>
-          </div>
-          <div>
-            <div class="tg-lbl">Entry → Live Now</div>
-            <div class="tg-val mono">${fmtPx(t.entry_price, t.ticker)} → <span class="${c}">${fmtPx(m.nowPx, t.ticker)}</span></div>
-            <div class="tg-sub mono">${loHi}</div>
-          </div>
-          <div>
-            <div class="tg-lbl">Expected Out</div>
-            <div class="tg-val mono">${t.planned_exit_time_cet}</div>
-            <div class="tg-sub mono warn" data-cd="${t.trade_id}">${countdown(t.planned_exit_time_utc)} · (${t.duration_label})</div>
-          </div>
+          <div><div class="tg-lbl">Put In</div><div class="tg-val mono">${t.allocation_chf.toFixed(0)} CHF</div><div class="tg-sub mono">${t.weight_pct}% (${t.notional_chf.toLocaleString()} notional)</div></div>
+          <div><div class="tg-lbl">Entry → Live Now</div><div class="tg-val mono">${fmtPx(t.entry_price, t.ticker)} → <span class="${c}">${fmtPx(m.nowPx, t.ticker)}</span></div><div class="tg-sub mono">${loHi}</div></div>
+          <div><div class="tg-lbl">Expected Out</div><div class="tg-val mono">${t.planned_exit_time_cet}</div><div class="tg-sub mono warn" data-cd="${t.trade_id}">${countdown(t.planned_exit_time_utc)} · (${t.duration_label})</div></div>
         </div>
 
         <div class="t-exits">
-          <div class="tex-box">
-            <div class="tex-lbl neg">Worst Case (Stop)</div>
-            <div class="tex-px mono neg">${fmtPx(t.stop_loss_price, t.ticker)} (${t.max_loss_chf} CHF)</div>
-            <div class="tex-sub mono">${m.distStopPct.toFixed(2)}% buffer left</div>
-          </div>
-          <div class="tex-box">
-            <div class="tex-lbl warn">Optional Out (TP1)</div>
-            <div class="tex-px mono warn">${fmtPx(t.tp1_price, t.ticker)} (+${t.tp1_profit_chf} CHF)</div>
-            <div class="tex-sub">${m.distTp1Pct <= 0 ? "TP1 Reached!" : m.distTp1Pct.toFixed(2) + "% away · " + (OPTIONAL_OUT_NOTE[t.trade_id] || "")}</div>
-          </div>
-          <div class="tex-box">
-            <div class="tex-lbl pos">Good Out (TP2 → TP3)</div>
-            <div class="tex-px mono pos">${fmtPx(t.tp2_price, t.ticker)} → ${fmtPx(t.tp3_price, t.ticker)}</div>
-            <div class="tex-sub mono">+${t.tp2_profit_chf} to +${t.tp3_profit_chf} CHF (+${t.blended_ladder_profit_chf} blend)</div>
-          </div>
+          <div class="tex-box"><div class="tex-lbl neg">Worst Case (Stop)</div><div class="tex-px mono neg">${fmtPx(t.stop_loss_price, t.ticker)} (${t.max_loss_chf} CHF)</div><div class="tex-sub mono">${m.distStopPct.toFixed(2)}% buffer left</div></div>
+          <div class="tex-box"><div class="tex-lbl warn">Optional Out (TP1)</div><div class="tex-px mono warn">${fmtPx(t.tp1_price, t.ticker)} (+${t.tp1_profit_chf} CHF)</div><div class="tex-sub">${m.distTp1Pct <= 0 ? "TP1 Reached!" : m.distTp1Pct.toFixed(2) + "% away · " + (OPTIONAL_OUT_NOTE[t.trade_id] || "")}</div></div>
+          <div class="tex-box"><div class="tex-lbl pos">Good Out (TP2 → TP3)</div><div class="tex-px mono pos">${fmtPx(t.tp2_price, t.ticker)} → ${fmtPx(t.tp3_price, t.ticker)}</div><div class="tex-sub mono">+${t.tp2_profit_chf} to +${t.tp3_profit_chf} CHF (+${t.blended_ladder_profit_chf} blend)</div></div>
         </div>
 
         <div class="t-why"><strong>Why:</strong> ${PLAIN_WHY[t.trade_id] || t.why_thesis}</div>
 
+        <!-- Who Made This Decision -->
+        <div class="who-box">
+          <div class="who-row"><span class="who-lbl">Pitched By:</span> ${pitchChips}</div>
+          <div class="who-row"><span class="who-lbl">Council Vote:</span> ${voteChips}</div>
+        </div>
+
         <div>
-          <div class="track-labels mono">
-            <span class="neg">Stop ${fmtPx(t.stop_loss_price, t.ticker)}</span>
-            <span class="muted">Entry ${fmtPx(t.entry_price, t.ticker)}</span>
-            <span class="warn">Optional ${fmtPx(t.tp1_price, t.ticker)}</span>
-            <span class="pos">Good ${fmtPx(t.tp2_price, t.ticker)}</span>
-          </div>
-          <div class="track-bar">
-            <div class="track-dot" style="left:${(posFrac * 100).toFixed(1)}%;"></div>
-          </div>
+          <div class="track-labels mono"><span class="neg">Stop ${fmtPx(t.stop_loss_price, t.ticker)}</span><span class="muted">Entry ${fmtPx(t.entry_price, t.ticker)}</span><span class="warn">Optional ${fmtPx(t.tp1_price, t.ticker)}</span><span class="pos">Good ${fmtPx(t.tp2_price, t.ticker)}</span></div>
+          <div class="track-bar"><div class="track-dot" style="left:${(posFrac * 100).toFixed(1)}%;"></div></div>
         </div>
 
         <details class="t-more">
-          <summary>More details: liquidation safety &amp; trailing stop rule</summary>
+          <summary>See every Councilor's exact reason &amp; trailing rules</summary>
           <div class="t-more-body">
-            <div><strong>Liquidation Safety:</strong> Stop at ${t.stop_distance_pct}% sits <strong>${t.liquidation_buffer_ratio}x safely inside</strong> forced liquidation (${t.approx_liquidation_pct}% / price ${fmtPx(t.liquidation_price, t.ticker)}).</div>
+            <div><strong>Liquidation Safety:</strong> Stop at ${t.stop_distance_pct}% sits <strong>${t.liquidation_buffer_ratio}x safely inside</strong> forced liquidation (${t.approx_liquidation_pct}% / ${fmtPx(t.liquidation_price, t.ticker)}).</div>
             <div><strong>Trailing Rule:</strong> ${t.trailing_stop_rule}</div>
+            ${(t.council_votes || []).map((v) => `
+              <div style="padding-top:5px;border-top:1px solid rgba(255,255,255,0.05);">
+                <strong class="${v.vote === "APPROVE" ? "pos" : "neg"}">${v.council_id} ${v.name} (${v.vote} · ${v.score}/10):</strong> ${v.critique}
+              </div>
+            `).join("")}
           </div>
         </details>
       `;
       listEl.appendChild(card);
     });
+
+    // Vetoed 18 Graveyard Ledger
+    const vetoEl = document.getElementById("veto-list");
+    const rejected = PORT.rejected_graveyard || [];
+    vetoEl.innerHTML = rejected.map((r) => {
+      const pitchList = (r.supporting_agent_ids || []).map((id) => {
+        const ag = AGENT_BY_ID[id];
+        return `<button class="pchip" data-person="${id}">${id}${ag ? " " + ag.name.split(" ")[0] : ""}</button>`;
+      }).join("");
+      const vChips = (r.council_votes || []).map((v) => {
+        const isYes = v.vote === "APPROVE";
+        return `<button class="pchip ${isYes ? "yes" : "no"}" data-person="${v.council_id}">${v.council_id} ${isYes ? "✓" : "✗"}</button>`;
+      }).join("");
+      return `
+        <div class="veto-item">
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+            <strong>${r.trade_id} · ${r.direction} ${r.ticker} <span class="muted">(${r.title})</span></strong>
+            <span class="pill pill-short">${r.approve_count}/5 REJECTED</span>
+          </div>
+          <div class="who-row"><span class="who-lbl">Pitched By:</span> ${pitchList}</div>
+          <div class="who-row"><span class="who-lbl">Council Vote:</span> ${vChips}</div>
+          <div class="muted">${r.rejection_summary}</div>
+        </div>
+      `;
+    }).join("");
+
+    document.querySelectorAll("[data-person]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        switchToPerson(btn.getAttribute("data-person"));
+      });
+    });
+  }
+
+  function renderPeople() {
+    // 1. 5 Council Heads
+    const stmtByCid = Object.fromEntries((PORT.council_opening_statements || []).map((s) => [s.council_id, s]));
+    document.getElementById("council-people-grid").innerHTML = COUNCIL.map((c) => {
+      const rep = COUNCIL_REPORTS[c.id] || {};
+      const st = stmtByCid[c.id] || {};
+      const approvedList = (rep.votes || []).filter((v) => v.vote === "APPROVE").map((v) => v.trade_id);
+      return `
+        <article class="pcard" id="person-${c.id}">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+            <div>
+              <strong style="font-size:15px;">${c.id} · ${c.name}</strong>
+              <div class="muted" style="font-size:11.5px;">Age ${c.age} · ${c.city} · ${c.title}</div>
+            </div>
+            <span class="pill pill-purple">${c.model}</span>
+          </div>
+          <div style="font-size:12px;"><strong>Decisions Made:</strong> <span class="pos">Approved ${approvedList.join(", ") || "None"}</span> · <span class="neg">Rejected ${st.rejections_cast || 0}</span></div>
+          <div style="font-size:12px;"><strong>Family &amp; Life:</strong> <span class="muted">${c.family} ${c.life_and_hobbies}</span></div>
+          <div style="font-size:12px;"><strong>Job &amp; History:</strong> <span class="muted">${c.day_job_and_history}</span></div>
+          <div style="font-size:11.5px;" class="neg"><strong>Hardest Veto:</strong> ${st.hardest_veto || ""}</div>
+        </article>
+      `;
+    }).join("");
+
+    // Populate Division dropdown once
+    const divSel = document.getElementById("p-div");
+    if (divSel.options.length === 1) {
+      [...new Map(AGENTS.map((a) => [a.division_id, a.division])).entries()].forEach(([id, name]) => {
+        const opt = document.createElement("option");
+        opt.value = String(id);
+        opt.textContent = `Div ${id}: ${name}`;
+        divSel.appendChild(opt);
+      });
+    }
+
+    const q = (document.getElementById("p-search").value || "").toLowerCase();
+    const df = divSel.value;
+    const sf = document.getElementById("p-status").value;
+
+    const list = AGENTS.filter((a) => {
+      const rep = AGENT_REPORTS[a.id] || {};
+      const pt = rep.primary_trade_pitch || {};
+      const isApp = APPROVED_BY_AGENT.has(a.id);
+      if (df !== "all" && String(a.division_id) !== df) return false;
+      if (sf === "approved" && !isApp) return false;
+      if (sf === "rejected" && isApp) return false;
+      if (q) {
+        const hay = `${a.id} ${a.name} ${a.city} ${a.title} ${a.family} ${a.day_job_and_history} ${pt.ticker_or_pair} ${pt.title}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    document.getElementById("people-count").textContent = `${list.length} / 50`;
+    document.getElementById("swarm-people-grid").innerHTML = list.map((a) => {
+      const rep = AGENT_REPORTS[a.id] || {};
+      const pt = rep.primary_trade_pitch || {};
+      const dir = (pt.direction || "LONG").toUpperCase();
+      const isApp = APPROVED_BY_AGENT.has(a.id);
+      return `
+        <article class="pcard" id="person-${a.id}">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:6px;">
+            <div>
+              <strong>${a.id} · ${a.name} (${a.age})</strong>
+              <div class="muted" style="font-size:11.5px;">${a.city} · ${a.title}</div>
+            </div>
+            <span class="pill pill-blue">${a.model}</span>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <span class="pill ${dir === "LONG" ? "pill-long" : "pill-short"}">${dir} ${pt.ticker_or_pair || ""} @ ${pt.entry_price ?? "--"} (${pt.recommended_leverage || 1}x)</span>
+            <span class="pill ${isApp ? "pill-long" : ""}" style="${isApp ? "" : "background:rgba(255,255,255,0.06);color:#8b97ae;"}">${isApp ? "LIVE IN PORTFOLIO" : "NOT SELECTED"}</span>
+          </div>
+          <div style="font-size:12px;"><strong>Family &amp; Life:</strong> <span class="muted">${a.family} ${a.life_and_hobbies}</span></div>
+          <div style="font-size:12px;"><strong>Job:</strong> <span class="muted">${a.day_job_and_history}</span></div>
+          <div style="font-size:11.5px;color:#cbd5e1;"><strong>Pitch Reason:</strong> ${(rep.market_regime_read || "").slice(0, 180)}</div>
+        </article>
+      `;
+    }).join("");
   }
 
   function tickTimers() {
@@ -405,24 +466,6 @@
       document.querySelectorAll(`[data-cd="${t.trade_id}"]`).forEach((el) => {
         el.textContent = `${countdown(t.planned_exit_time_utc)} · (${t.duration_label})`;
       });
-    });
-  }
-
-  function appendLiveTickToHistory(j) {
-    if (Array.isArray(j.equity_history) && j.equity_history.length >= 2) {
-      equityHistory = j.equity_history;
-      return;
-    }
-    let livePnl = 0;
-    TRADES.forEach((t) => {
-      livePnl += tradeMetrics(t).pnlChf;
-    });
-    const now = new Date();
-    equityHistory.push({
-      t_utc: now.toISOString(),
-      t_cet: now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }),
-      equity_chf: Number((5000 + livePnl).toFixed(2)),
-      pnl_chf: Number(livePnl.toFixed(2)),
     });
   }
 
@@ -438,9 +481,9 @@
         if (j && j.prices) {
           Object.assign(livePrices, j.prices);
           if (j.per_trade_intraday) perTradeIntraday = j.per_trade_intraday;
+          if (Array.isArray(j.equity_history) && j.equity_history.length >= 2) equityHistory = j.equity_history;
           updatedUtc = j.updated_utc;
           feedLabel = "Localhost 5m Live";
-          appendLiveTickToHistory(j);
           ok = true;
         }
       }
@@ -478,20 +521,35 @@
 
     lbl.textContent = ok ? "LIVE · 30s" : "SNAPSHOT";
     document.getElementById("last-sync").textContent = "Updated: " + new Date(updatedUtc).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
-    render();
+    renderTradesView();
   }
+
+  document.querySelectorAll("#main-tabs .mtab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const view = btn.getAttribute("data-view");
+      document.querySelectorAll("#main-tabs .mtab").forEach((b) => b.classList.toggle("active", b === btn));
+      document.querySelectorAll(".tab-view").forEach((v) => v.classList.toggle("active", v.id === "view-" + view));
+    });
+  });
 
   document.querySelectorAll("#graph-scale-pills .gpill").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll("#graph-scale-pills .gpill").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       graphScale = btn.getAttribute("data-scale");
-      render();
+      renderTradesView();
     });
   });
 
+  ["p-search", "p-div", "p-status"].forEach((id) => {
+    document.getElementById(id).addEventListener("input", renderPeople);
+    document.getElementById(id).addEventListener("change", renderPeople);
+  });
+
   document.getElementById("btn-refresh").addEventListener("click", refresh);
-  render();
+
+  renderPeople();
+  renderTradesView();
   refresh();
   setInterval(tickTimers, 1000);
   setInterval(refresh, 30000);

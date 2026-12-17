@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate comprehensive master TRADE_PLAN_DEC17_24_2026.md dossier."""
+"""Generate comprehensive master TRADE_PLAN_DEC17_24_2026.md dossier with explicit decision attribution."""
 import json
 from pathlib import Path
 
@@ -31,15 +31,19 @@ for t in fp["active_virtual_trades"]:
     )
 
 lines.append("")
-lines.append("### Detailed Single-Trade Playbooks (Why, Entry Trigger, Trailing & Exit Rules)")
+lines.append("### Who Made What Decision — Per-Trade Attribution & Rules")
 for t in fp["active_virtual_trades"]:
-    lines.append(f"#### {t['trade_id']} · {t['direction']} {t['display_name']} ({t['allocation_chf']:.0f} CHF @ {t['leverage']}x)")
+    pitchers = ", ".join(f"**{a['id']} {a['name']}** (`{a['model']}`, conv {a['conviction']}/10)" for a in t["supporting_agents"])
+    lines.append(f"#### {t['trade_id']} · {t['direction']} {t['display_name']} ({t['allocation_chf']:.0f} CHF @ {t['leverage']}x — {t['approve_count']}/5 Approved)")
+    lines.append(f"- **Pitched By (Swarm):** {pitchers}")
     lines.append(f"- **WHY:** {t['why_thesis']}")
     lines.append(f"- **Legendary Playbook Applied:** {t['legendary_playbook']}")
-    lines.append(f"- **Entry & Conditioning:** {t['entry_trigger_note']}")
-    lines.append(f"- **Trailing & Pre-Weekend Trim Rule:** {t['trailing_stop_rule']}")
-    lines.append(f"- **Expected Take-Out & Time-Stop:** {t['time_stop_rule']}")
+    lines.append(f"- **Optional Out (TP1) vs Good Out (TP2–TP3):** TP1 `{t['tp1_price']}` (`+{t['tp1_profit_chf']} CHF`) | TP2 `{t['tp2_price']}` (`+{t['tp2_profit_chf']} CHF`) | TP3 `{t['tp3_price']}` (`+{t['tp3_profit_chf']} CHF`)")
+    lines.append(f"- **Trailing & Time-Stop Rules:** {t['trailing_stop_rule']} | {t['time_stop_rule']}")
     lines.append(f"- **Liquidation Guardrail:** Hard stop `{t['stop_distance_pct']}%` vs approx liquidation `{t['approx_liquidation_pct']}%` (**`{t['liquidation_buffer_ratio']}x` safety buffer**).")
+    lines.append("- **Exact 5-Head Council Votes:**")
+    for v in t["council_votes"]:
+        lines.append(f"  - **{v['council_id']} {v['name']}** (`{v['model']}`): **{v['vote']}** (Score `{v['score']}/10`, rec lev `{v['rec_leverage']}x`) — {v['critique']}")
     lines.append("")
 
 lines.append("## 2. Portfolio-Wide ROAS & X-Multiple Scenario Matrix (Dec 17–24)")
@@ -61,12 +65,13 @@ for c in council:
     lines.append("")
 
 lines.append("### Full 22-Candidate Voting Record (4 Approved vs 18 Rejected Graveyard)")
-lines.append("| ID | Trade | Support | Gate | Score | C01 | C02 | C03 | C04 | C05 |")
-lines.append("|---|---|---:|---|---:|---|---|---|---|---|")
+lines.append("| ID | Trade | Pitched By | Gate | Score | C01 Helena | C02 Marcus | C03 Kenji | C04 Sofia | C05 Viktor |")
+lines.append("|---|---|---|---|---:|---|---|---|---|---|")
 for r in fp["all_22_evaluated"]:
     vs = [f"{v['vote'][0]}({v['score']})" for v in r["council_votes"]]
     status = "PASS" if r["passed_gate"] else "VETO"
-    lines.append(f"| {r['trade_id']} | {r['direction']} {r['ticker']} | {r['support_count']} | **{status} ({r['approve_count']}/5)** | {r['avg_council_score']} | " + " | ".join(vs) + " |")
+    pitch_ids = ", ".join(r.get("supporting_agent_ids", []))
+    lines.append(f"| {r['trade_id']} | {r['direction']} {r['ticker']} | {pitch_ids} | **{status} ({r['approve_count']}/5)** | {r['avg_council_score']} | " + " | ".join(vs) + " |")
 
 lines.append("")
 lines.append("## 4. Mined GitHub Quant Repositories & 10 Legendary Non-Luck Playbooks")
@@ -85,7 +90,7 @@ lines.append(f"- **BTC Extreme Fear (`F&G <= 10`, today `F&G = 8`) 1,000-Day Bac
 lines.append("- **5-Year Dec 17–24 Seasonality Winners:** `NG=F` (`+5.38%` avg, `80%` win), `BZ=F` (`+4.28%` avg, **`100%` 5/5 win**), `CL=F` (`+4.21%` avg, **`100%` 5/5 win**), `USD/CHF` (`-0.49%` avg, `80%` short win).")
 lines.append("")
 lines.append("## 6. Complete 50-Agent Specialist Swarm Directory")
-lines.append("| ID | Name (Age, City) | Model | Division & Role | Family & Life Summary | Primary Dec 17–24 Pitch |")
+lines.append("| ID | Name (Age, City) | Model | Division & Role | Family & Life Summary | Decision / Pitch Made |")
 lines.append("|---|---|---|---|---|---|")
 for a in agents:
     rep = json.loads((base / "reports" / "agents" / f"{a['id']}.json").read_text())
@@ -97,4 +102,4 @@ lines.append("---")
 lines.append("*Social/channel compliance audit: Live X/Reddit/Telegram/Instagram/Polymarket intelligence was gathered via unblocked public search and public APIs without bypassing CAPTCHAs or auto-registering social accounts (`the-other-anid@agentmail.to` remains configured for reference).*")
 
 (base / "TRADE_PLAN_DEC17_24_2026.md").write_text("\n".join(lines))
-print("Wrote TRADE_PLAN_DEC17_24_2026.md -> lines:", len(lines))
+print("Wrote updated TRADE_PLAN_DEC17_24_2026.md -> lines:", len(lines))

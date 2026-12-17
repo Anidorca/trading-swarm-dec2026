@@ -17,38 +17,62 @@
 | **T04** | Brent Crude Oil (BZ=F) | **LONG 5.0x** | 1600.00 | 8,000.00 | 107.9901 bbls | `85.03` (2026-12-17 02:12:23 CET) | **2026-12-23 18:00 CET** · `6d 16h (159.8h)` | `82.26` (-260.8 CHF) | `88.27` / `92.02` / `95.68` | **5/5** (8.0) |
 | **T14** | Henry Hub Natural Gas (NG=F) | **LONG 3.0x** | 900.00 | 2,700.00 | 788.9664 MMBtu | `3.928` (2026-12-17 02:12:23 CET) | **2026-12-21 18:00 CET** · `4d 16h (111.8h)` | `3.668` (-178.74 CHF) | `4.1578` / `4.3581` / `4.9473` | **4/5** (6.4) |
 
-### Detailed Single-Trade Playbooks (Why, Entry Trigger, Trailing & Exit Rules)
-#### T01 · SHORT USD / JPY Spot (1100 CHF @ 8.0x)
+### Who Made What Decision — Per-Trade Attribution & Rules
+#### T01 · SHORT USD / JPY Spot (1100 CHF @ 8.0x — 4/5 Approved)
+- **Pitched By (Swarm):** **A43 Tomasz Zielinski** (`antigravity/gemini-4-neon`, conv 8.0/10), **A11 Kenzo Watanabe** (`claudeAgent/claude-opus-5-5`, conv 7.0/10), **A15 Ines Alverca** (`codex/gpt-6-luna`, conv 6.0/10), **A08 Haruto Sato** (`claudeAgent/claude-fable-5-2`, conv 5.0/10)
 - **WHY:** 4/5 Council Supermajority. USD/JPY sits at RSI(2)=95.57 (+1.71σ, 0.47 vol squeeze) right in the 162+ Japan MoF intervention zone ahead of tomorrow's Dec 18 BoJ decision (hawkish Ueda neutral-rate path or direct intervention historically snaps USD/JPY 2-4% lower in hours).
 - **Legendary Playbook Applied:** L01 George Soros & Stanley Druckenmiller (Central-Bank Break) + L04 Paul Tudor Jones Asymmetric Exhaustion
-- **Entry & Conditioning:** Staged pre/post-BoJ (Dec 18 morning JST); hard pre-weekend close Fri Dec 18 21:00 CET.
-- **Trailing & Pre-Weekend Trim Rule:** Fast 43h event sprint: move SL to breakeven immediately on break below 160.90; exit 100% flat before Friday Dec 18 21:00 CET weekend gap.
-- **Expected Take-Out & Time-Stop:** Hard time-stop flat at 2026-12-18 21:00 CET (1d 19h (42.8h)); never carry unapproved risk past Dec 24.
+- **Optional Out (TP1) vs Good Out (TP2–TP3):** TP1 `160.88` (`+66.88 CHF`) | TP2 `159.28` (`+153.67 CHF`) | TP3 `157.63` (`+242.88 CHF`)
+- **Trailing & Time-Stop Rules:** Fast 43h event sprint: move SL to breakeven immediately on break below 160.90; exit 100% flat before Friday Dec 18 21:00 CET weekend gap. | Hard time-stop flat at 2026-12-18 21:00 CET (1d 19h (42.8h)); never carry unapproved risk past Dec 24.
 - **Liquidation Guardrail:** Hard stop `0.68%` vs approx liquidation `11.25%` (**`16.54x` safety buffer**).
+- **Exact 5-Head Council Votes:**
+  - **C01 Dr. Helena Vance-Keller** (`claude-fable-5-2`): **APPROVE** (Score `7/10`, rec lev `8x`) — The best-placed stop in the FX book: 163.23 is 0.68% away, or 1.38x ATR, for 2.58:1 to TP2, with RSI2 at 95.57 just under the 162 MoF intervention zone. It also pays in a carry unwind, the one tail that hurts the rest of this book. But a hike priced at 96-99% is no surprise, a dovish hike is the real killer, and USD/JPY rose in 80% of these windows, so 15x is refused.
+  - **C02 Marcus 'Iron-Tape' Thorne** (`gpt-6.3-astra`): **APPROVE** (Score `8/10`, rec lev `2x`) — At 162.13, the 163.23 stop is 0.68% or 1.38 ATR away and 159.29 pays 2.58R in quote terms. The 15× model leaves 5.32 percentage points beyond the stop, but a BoJ surprise can widen the ask through both 163.23 and the conflicting 163.55 level. At 2× on CHF 300 gross, a clean stop plus 10 bp costs about CHF 2.34.
+  - **C03 Dr. Kenji Takahashi** (`gemini-4-neon`): **APPROVE** (Score `7/10`, rec lev `6x`) — Live Dec 17 data confirms a triple-factor stat-arb short setup (Q-score 82): RSI(2)=95.57, Z20=+1.71σ, BB %B=0.93, and tight 7d/30d vol compression (0.47), backed by DXY exhaustion (+2.34σ, 80% Dec 17-24 short rate) and a 2.57 TP2/SL ratio. The statistical drag is fighting USD/JPY's 80% Dec 17-24 upside base rate (avg +0.15%, median +0.70%), where only the 2022 BoJ shock (-2.85%) printed red. With Kalshi/swaps already pricing 93-99% BoJ hike odds, cap size below T02 and de-lever from 15x to 6x.
+  - **C04 Sofia Delgado-Reyes** (`claude-opus-5-5`): **APPROVE** (Score `8/10`, rec lev `8x`) — This is the cleanest convex catalyst on the board: RSI2 95.6 exhaustion at 162.13 into Friday's BoJ decision, with the MoF intervention tail just above, a 0.68% stop and 2.57:1 to TP2. Caveat: a 96-99% hike is already priced (Polymarket's 84.5% is stale), so the hike alone won't pay. The edge is hawkish Ueda guidance or intervention, and that tail is exactly what you want to own. At 8x the stop costs about CHF 14, which is very capital-efficient for a 1.4x moonshot.
+  - **C05 Viktor Novak** (`gpt-6.2-astra`): **REJECT** (Score `3/10`, rec lev `0x`) — Four desks want to buy yen ahead of a hike the brief says swaps already price at 93–95%. USD/JPY rose in four of the five comparison weeks, and the 2022 policy shock is a poor analogue for a well-telegraphed move.
 
-#### T02 · SHORT USD / CHF Spot (1400 CHF @ 10.0x)
+#### T02 · SHORT USD / CHF Spot (1400 CHF @ 10.0x — 5/5 Approved)
+- **Pitched By (Swarm):** **A04 Mateusz Kowalski** (`antigravity/gemini-4-carbon`, conv 8.0/10), **A13 Lukas Meier** (`antigravity/gemini-4-neon`, conv 8.0/10)
 - **WHY:** Unanimous 5/5 Council conviction. USD/CHF is stretched at Connors RSI(2)=94.83 and +1.89σ (BB %B 0.97) while DXY hits +2.34σ into its weakest Dec 17-24 window (80% pullbacks). Shorting USD/CHF captures CHF safe-haven flows from Dec 18 BoJ risk and Euro/French OAT stress directly in our home currency.
 - **Legendary Playbook Applied:** L08 Larry Connors (RSI2=94.83 Fade) + L03 Ed Thorp Fractional Kelly + L02 Dec 17-24 80% Seasonal Short
-- **Entry & Conditioning:** Entered live at market with post-ECB confirmation add-on window (14:50 CET Dec 17) above 0.8700.
-- **Trailing & Pre-Weekend Trim Rule:** Move SL to breakeven upon TP1 hit; tighten stop to TP1 after TP2; hard time-stop flat before Dec 23 NY close.
-- **Expected Take-Out & Time-Stop:** Hard time-stop flat at 2026-12-23 17:00 CET (6d 15h (158.8h)); never carry unapproved risk past Dec 24.
+- **Optional Out (TP1) vs Good Out (TP2–TP3):** TP1 `0.8626` (`+159.6 CHF`) | TP2 `0.8543` (`+292.18 CHF`) | TP3 `0.8443` (`+452.62 CHF`)
+- **Trailing & Time-Stop Rules:** Move SL to breakeven upon TP1 hit; tighten stop to TP1 after TP2; hard time-stop flat before Dec 23 NY close. | Hard time-stop flat at 2026-12-23 17:00 CET (6d 15h (158.8h)); never carry unapproved risk past Dec 24.
 - **Liquidation Guardrail:** Hard stop `0.89%` vs approx liquidation `9.0%` (**`10.11x` safety buffer**).
+- **Exact 5-Head Council Votes:**
+  - **C01 Dr. Helena Vance-Keller** (`claude-fable-5-2`): **APPROVE** (Score `7/10`, rec lev `10x`) — Short USD/CHF suits a CHF-based book: it offsets the dollar exposure in the other legs, seasonality favours shorts 80% of the time (avg -0.49%), and TP2 pays 2.33:1. I ran reserves through January 2015, so I do not pay 15x for a 0.89% stop that is only 1.06x ATR with SNB pushback possible. The thesis also misdates the Fed hike to Dec 16 (it was Dec 9), and the 0.8727 entry sits 0.17% above the 0.8712 implied by the brief's own FX rate.
+  - **C02 Marcus 'Iron-Tape' Thorne** (`gpt-6.3-astra`): **APPROVE** (Score `8/10`, rec lev `2x`) — The 0.8805 stop is 0.89% or 1.06 ATR above 0.8727, with 2.33R to 0.8545. The 15× estimate leaves 5.11 percentage points past the stop and the proposed weekend hold exposes both dollar shorts to the same gap. At 2× the revised 0.8819 stop allows 1.25 ATR and still pays about 1.72R after 10 bp, risking CHF 3.46 on CHF 300 gross.
+  - **C03 Dr. Kenji Takahashi** (`gemini-4-neon`): **APPROVE** (Score `9/10`, rec lev `8x`) — Cleanest FX factor convergence in the universe: live Dec 17 RSI(2)=94.83, Z20=+1.89σ, and BB %B=0.97 align directly with USD/CHF's 80% Dec 17-24 short base rate (4/5 years down, avg -0.49%, median -0.18%) and DXY's 80% seasonal pullback (+2.34σ, RSI2=89.19). Unlike T01, you are riding rather than fighting the seasonal calendar while capturing a 2.35 TP2/SL ratio. Note minor calendar hygiene slip in the pitch (FOMC hiked Dec 9, not Dec 16), though all price and factor inputs are live Dec 17.
+  - **C04 Sofia Delgado-Reyes** (`claude-opus-5-5`): **APPROVE** (Score `6/10`, rec lev `6x`) — This is a useful second expression of dollar exhaustion: RSI2 94.8, Z +1.89, an 80% Dec 17-24 short win rate and 2.35:1 reward-to-risk, plus a natural long-CHF fit for a franc-based account. Upside is modest (1.25x base, 1.48x moonshot), and it is correlated with T01's USD leg, so it stays a satellite. The SNB jawboning tail caps how far it can run.
+  - **C05 Viktor Novak** (`gpt-6.2-astra`): **APPROVE** (Score `6/10`, rec lev `2x`) — The Fed decision was December 9, so a fresh dollar shock cannot justify this entry. The franc has a second source of demand if European sovereign spreads widen, and USD/CHF fell in four of the five sample weeks.
 
-#### T04 · LONG Brent Crude Oil (BZ=F) (1600 CHF @ 5.0x)
+#### T04 · LONG Brent Crude Oil (BZ=F) (1600 CHF @ 5.0x — 5/5 Approved)
+- **Pitched By (Swarm):** **A01 Tariq Al-Mansoor** (`antigravity/gemini-4-neon`, conv 8.0/10), **A02 Captain Henrik Lindqvist** (`claudeAgent/claude-sonnet-5-5`, conv 6.0/10)
 - **WHY:** Unanimous 5/5 Council conviction. Brent Crude holds a perfect 100% (5/5) Dec 17-24 seasonal win rate (+4.28% avg), sits oversold at -1.59σ (BB %B 0.10), and carries physical Strait of Hormuz tanker-risk asymmetry lagging WTI's +3.5% bounce.
 - **Legendary Playbook Applied:** L10 Marc Rich & Andrew Hall (Physical Chokepoint) + L02 Jim Simons (100% Seasonal Win Rate)
-- **Entry & Conditioning:** Entered live at market; C01/C04 condition: trim 35% into Fri Dec 18 21:00 CET close to neutralize weekend Iran headline gap.
-- **Trailing & Pre-Weekend Trim Rule:** Freqtrade/PTJ Rule: Move SL to breakeven upon TP1 hit; trail 1.0x ATR(14) behind TP2; mandatory 35% pre-weekend trim Fri Dec 18 21:00 CET.
-- **Expected Take-Out & Time-Stop:** Hard time-stop flat at 2026-12-23 18:00 CET (6d 16h (159.8h)); never carry unapproved risk past Dec 24.
+- **Optional Out (TP1) vs Good Out (TP2–TP3):** TP1 `88.27` (`+305.28 CHF`) | TP2 `92.02` (`+657.28 CHF`) | TP3 `95.68` (`+1001.92 CHF`)
+- **Trailing & Time-Stop Rules:** Freqtrade/PTJ Rule: Move SL to breakeven upon TP1 hit; trail 1.0x ATR(14) behind TP2; mandatory 35% pre-weekend trim Fri Dec 18 21:00 CET. | Hard time-stop flat at 2026-12-23 18:00 CET (6d 16h (159.8h)); never carry unapproved risk past Dec 24.
 - **Liquidation Guardrail:** Hard stop `3.26%` vs approx liquidation `18.0%` (**`5.52x` safety buffer**).
+- **Exact 5-Head Council Votes:**
+  - **C01 Dr. Helena Vance-Keller** (`claude-fable-5-2`): **APPROVE** (Score `8/10`, rec lev `5x`) — The cleanest macro setup on the docket: a physical supply catalyst, 5/5 positive windows (avg +4.28%, worst +0.53%) and 2.52:1 to TP2. The driver is largely independent of the central-bank cluster. The danger is the Dec 19-20 weekend, when a US-Iran headline can gap Brent 5-7% through a 3.26% stop that is only 0.91x ATR; five samples prove little.
+  - **C02 Marcus 'Iron-Tape' Thorne** (`gpt-6.3-astra`): **APPROVE** (Score `7/10`, rec lev `2x`) — Brent pays 2.52R to 91.85, but the 3.26% stop at 82.10 is only 0.91 ATR away. The 6.5× model leaves 10.59 percentage points beyond it, yet the brief's 7% gap would burn 45.5% of margin. At 2× on CHF 200 gross, 81.75 allows 1.03 ATR and leaves 1.99R after 30 bp, with CHF 7.95 planned loss.
+  - **C03 Dr. Kenji Takahashi** (`gemini-4-neon`): **APPROVE** (Score `9/10`, rec lev `4x`) — Top risk-adjusted statistical edge on the board: BZ=F is one of only two assets with a 100% (5/5) Dec 17-24 seasonal win rate (+4.28% avg, +4.29% median, worst year still +0.53% in 2024) on clean Dec 17 data. Compared to CL=F (T13), Brent enters with a deeper mean-reversion discount (Z20=-1.59σ, BB %B=0.10), non-exhausted RSI(2)=53.18, higher Q-score (72 vs 60), and nearly double the TP2/SL payoff (2.52 vs 1.33). Even shrinking the n=5 sample conservatively toward a 70% true win rate yields strong positive expectancy.
+  - **C04 Sofia Delgado-Reyes** (`claude-opus-5-5`): **APPROVE** (Score `8/10`, rec lev `3.5x`) — This combines geopolitical convexity with the best seasonal in the dataset: Brent was up in 5 of 5 Dec 17-24 windows (+4.28% average), lags WTI's +3.51% bounce, and sits just above its $82.60 1m low. It has a 2.52:1 reward-to-risk and a 1.81x moonshot if Hormuz tanker risk reprices. It is clearly better than T13 as the oil expression. The risk is a weekend US-Iran de-escalation headline that gaps through the stop.
+  - **C05 Viktor Novak** (`gpt-6.2-astra`): **APPROVE** (Score `8/10`, rec lev `2x`) — A refiner short a Gulf cargo may have to bid for a replacement even while financial buyers are selling crude. A tanker incident becomes a Brent trade when prompt barrels command a higher premium, and five positive Decembers alone cannot establish that premium.
 
-#### T14 · LONG Henry Hub Natural Gas (NG=F) (900 CHF @ 3.0x)
+#### T14 · LONG Henry Hub Natural Gas (NG=F) (900 CHF @ 3.0x — 4/5 Approved)
+- **Pitched By (Swarm):** **A19 Svenja Lindholm** (`antigravity/gemini-4-carbon`, conv 8.0/10)
 - **WHY:** 4/5 Council Supermajority. Henry Hub Natural Gas carries the highest Dec 17-24 seasonal drift in our 37-asset universe (+5.38% avg, 80% win rate, +19.29% in 2024), decoupled upward despite USD strength on record ~20.5 Bcf/d US LNG feedgas and depleted <60% EU storage before Jan 1, 2027 Russian LNG bans.
 - **Legendary Playbook Applied:** L07 Nassim Taleb & Mark Spitznagel (Weather Tail Convexity) + L02 Simons Dec 17-24 Seasonal Alpha
-- **Entry & Conditioning:** Entered live with 16:30 CET today EIA storage print confirmation (-43 to -50 Bcf draw watch); orthogonal weather-convexity sleeve.
-- **Trailing & Pre-Weekend Trim Rule:** Use wide 1.25x ATR stop at conservative 3x leverage to survive NatGas noise; scale out 40% at TP1 and trail 1.0x ATR through Mon Dec 21 18:00 CET.
-- **Expected Take-Out & Time-Stop:** Hard time-stop flat at 2026-12-21 18:00 CET (4d 16h (111.8h)); never carry unapproved risk past Dec 24.
+- **Optional Out (TP1) vs Good Out (TP2–TP3):** TP1 `4.1578` (`+157.95 CHF`) | TP2 `4.3581` (`+295.65 CHF`) | TP3 `4.9473` (`+700.65 CHF`)
+- **Trailing & Time-Stop Rules:** Use wide 1.25x ATR stop at conservative 3x leverage to survive NatGas noise; scale out 40% at TP1 and trail 1.0x ATR through Mon Dec 21 18:00 CET. | Hard time-stop flat at 2026-12-21 18:00 CET (4d 16h (111.8h)); never carry unapproved risk past Dec 24.
 - **Liquidation Guardrail:** Hard stop `6.62%` vs approx liquidation `30.0%` (**`4.53x` safety buffer**).
+- **Exact 5-Head Council Votes:**
+  - **C01 Dr. Helena Vance-Keller** (`claude-fable-5-2`): **APPROVE** (Score `6/10`, rec lev `3x`) — A weather-driven market that has decoupled from the dollar, with 80% positive windows averaging +5.38%. That is real diversification for this book. I keep it small: one sponsor, 1.65:1 to TP2, +25.88% already run in a month, storage 4.6% above average, and a 6.62% stop at 1.25x ATR that a weekend forecast change can gap.
+  - **C02 Marcus 'Iron-Tape' Thorne** (`gpt-6.3-astra`): **REJECT** (Score `4/10`, rec lev `0x`) — At 3.93 natural gas offers 1.65R with 3.6698 down 6.62% or 1.25 ATR. The 4× proxy leaves 15.88 percentage points beyond the stop, but a storage surprise or weekend forecast change can cross it before bids return. Buying the stated 4.10 breakout instead drops the same payoff to 0.60R.
+  - **C03 Dr. Kenji Takahashi** (`gemini-4-neon`): **APPROVE** (Score `8/10`, rec lev `3x`) — Standout orthogonal alpha: NG=F delivers an 80% (4/5) Dec 17-24 win rate with the highest seasonal mean (+5.38%) and median (+5.42%) return in the entire universe, plus convex right-tail bursts (+19.29% in 2024). Live Dec 17 momentum is constructive without extreme exhaustion (RSI2=65.80, Z20=+1.47σ), and the 6.62% stop sits properly outside daily noise at 1.25x ATR (5.31%). Low correlation to central-bank FX/equity beta makes this an ideal portfolio diversifier.
+  - **C04 Sofia Delgado-Reyes** (`claude-opus-5-5`): **APPROVE** (Score `7/10`, rec lev `2x`) — A true Taleb tail: Henry Hub is decoupling upward on physical winter demand and has the board's biggest right-tail seasonal (+19.3% in 2024, 80% win rate), with a 2.04x moonshot and a same-day EIA catalyst. It has already run +25.9% in a month (Z +1.47) and storage is +4.6% over the 5-year average, so size it as convexity, not conviction.
+  - **C05 Viktor Novak** (`gpt-6.2-astra`): **APPROVE** (Score `7/10`, rec lev `1x`) — A gas utility drawing down storage on a cold forecast has a reason to buy prompt gas regardless of the dollar. The brief also shows a 4.6% storage surplus and a 26% monthly rally, so a routine winter withdrawal is already expensive to chase.
 
 ## 2. Portfolio-Wide ROAS & X-Multiple Scenario Matrix (Dec 17–24)
 | Scenario | Description | Net P&L (CHF) | Ending Equity (CHF) | ROAS % | X-Multiple |
@@ -96,30 +120,30 @@
 - **Verdict:** For December 17–24, four desks have offered me the same yen trade, and every one of them needs the Bank of Japan to surprise people who already expect a hike. I would sooner own Brent when a refiner has to replace a delayed cargo, or Henry Hub when a cold revision forces utilities to draw more gas than dealers expected. Until the physical bids appear, cash can wait through another five-year seasonal pitch.
 
 ### Full 22-Candidate Voting Record (4 Approved vs 18 Rejected Graveyard)
-| ID | Trade | Support | Gate | Score | C01 | C02 | C03 | C04 | C05 |
-|---|---|---:|---|---:|---|---|---|---|---|
-| T01 | SHORT USDJPY=X | 4 | **PASS (4/5)** | 6.6 | A(7) | A(8) | A(7) | A(8) | R(3) |
-| T02 | SHORT USDCHF=X | 2 | **PASS (5/5)** | 7.2 | A(7) | A(8) | A(9) | A(6) | A(6) |
-| T03 | LONG NVDA | 2 | **VETO (2/5)** | 5.2 | A(6) | R(3) | R(5) | A(8) | R(4) |
-| T04 | LONG BZ=F | 2 | **PASS (5/5)** | 8.0 | A(8) | A(7) | A(9) | A(8) | A(8) |
-| T05 | SHORT BTCUSDT | 3 | **VETO (1/5)** | 4.6 | R(4) | R(5) | A(7) | R(3) | R(4) |
-| T06 | LONG TAOUSDT | 1 | **VETO (1/5)** | 3.8 | R(2) | R(4) | R(3) | A(7) | R(3) |
-| T07 | SHORT ^N225 | 1 | **VETO (0/5)** | 4.0 | R(5) | R(3) | R(3) | R(6) | R(3) |
-| T08 | LONG VTHOUSDT | 2 | **VETO (0/5)** | 1.6 | R(1) | R(1) | R(2) | R(2) | R(2) |
-| T09 | LONG ^GSPC | 2 | **VETO (0/5)** | 2.2 | R(3) | R(1) | R(3) | R(2) | R(2) |
-| T10 | LONG EURUSD=X | 2 | **VETO (1/5)** | 4.6 | R(4) | R(5) | A(7) | R(2) | R(5) |
-| T11 | SHORT SOLUSDT | 2 | **VETO (0/5)** | 4.0 | R(4) | R(4) | R(4) | R(4) | R(4) |
-| T12 | LONG NUGT | 1 | **VETO (0/5)** | 3.8 | R(4) | R(4) | R(3) | R(5) | R(3) |
-| T13 | LONG CL=F | 2 | **VETO (1/5)** | 4.8 | R(5) | R(3) | A(7) | R(4) | R(5) |
-| T14 | LONG NG=F | 1 | **PASS (4/5)** | 6.4 | A(6) | R(4) | A(8) | A(7) | A(7) |
-| T15 | SHORT TLT | 2 | **VETO (0/5)** | 3.4 | R(4) | R(3) | R(5) | R(1) | R(4) |
-| T16 | LONG ETHUSDT | 1 | **VETO (0/5)** | 3.6 | R(3) | R(5) | R(2) | R(5) | R(3) |
-| T17 | LONG AUDJPY=X | 1 | **VETO (1/5)** | 4.8 | R(2) | R(5) | A(8) | R(4) | R(5) |
-| T18 | LONG POLYMARKET:BOJ_HIKE_YES | 1 | **VETO (0/5)** | 1.0 | R(1) | R(1) | R(1) | R(1) | R(1) |
-| T19 | LONG SI=F | 2 | **VETO (1/5)** | 4.0 | R(4) | R(2) | A(6) | R(4) | R(4) |
-| T20 | SHORT UVXY | 1 | **VETO (1/5)** | 3.0 | R(2) | R(1) | A(7) | R(3) | R(2) |
-| T21 | LONG BTCUSDT | 1 | **VETO (0/5)** | 2.4 | R(2) | R(2) | R(1) | R(4) | R(3) |
-| T22 | LONG SMH | 1 | **VETO (0/5)** | 3.4 | R(3) | R(2) | R(4) | R(5) | R(3) |
+| ID | Trade | Pitched By | Gate | Score | C01 Helena | C02 Marcus | C03 Kenji | C04 Sofia | C05 Viktor |
+|---|---|---|---|---:|---|---|---|---|---|
+| T01 | SHORT USDJPY=X | A43, A11, A15, A08 | **PASS (4/5)** | 6.6 | A(7) | A(8) | A(7) | A(8) | R(3) |
+| T02 | SHORT USDCHF=X | A04, A13 | **PASS (5/5)** | 7.2 | A(7) | A(8) | A(9) | A(6) | A(6) |
+| T03 | LONG NVDA | A31, A34 | **VETO (2/5)** | 5.2 | A(6) | R(3) | R(5) | A(8) | R(4) |
+| T04 | LONG BZ=F | A01, A02 | **PASS (5/5)** | 8.0 | A(8) | A(7) | A(9) | A(8) | A(8) |
+| T05 | SHORT BTCUSDT | A21, A50, A33 | **VETO (1/5)** | 4.6 | R(4) | R(5) | A(7) | R(3) | R(4) |
+| T06 | LONG TAOUSDT | A28 | **VETO (1/5)** | 3.8 | R(2) | R(4) | R(3) | A(7) | R(3) |
+| T07 | SHORT ^N225 | A40 | **VETO (0/5)** | 4.0 | R(5) | R(3) | R(3) | R(6) | R(3) |
+| T08 | LONG VTHOUSDT | A24, A48 | **VETO (0/5)** | 1.6 | R(1) | R(1) | R(2) | R(2) | R(2) |
+| T09 | LONG ^GSPC | A35, A32 | **VETO (0/5)** | 2.2 | R(3) | R(1) | R(3) | R(2) | R(2) |
+| T10 | LONG EURUSD=X | A07, A12 | **VETO (1/5)** | 4.6 | R(4) | R(5) | A(7) | R(2) | R(5) |
+| T11 | SHORT SOLUSDT | A23, A44 | **VETO (0/5)** | 4.0 | R(4) | R(4) | R(4) | R(4) | R(4) |
+| T12 | LONG NUGT | A46 | **VETO (0/5)** | 3.8 | R(4) | R(4) | R(3) | R(5) | R(3) |
+| T13 | LONG CL=F | A41, A18 | **VETO (1/5)** | 4.8 | R(5) | R(3) | A(7) | R(4) | R(5) |
+| T14 | LONG NG=F | A19 | **PASS (4/5)** | 6.4 | A(6) | R(4) | A(8) | A(7) | A(7) |
+| T15 | SHORT TLT | A06, A09 | **VETO (0/5)** | 3.4 | R(4) | R(3) | R(5) | R(1) | R(4) |
+| T16 | LONG ETHUSDT | A22 | **VETO (0/5)** | 3.6 | R(3) | R(5) | R(2) | R(5) | R(3) |
+| T17 | LONG AUDJPY=X | A14 | **VETO (1/5)** | 4.8 | R(2) | R(5) | A(8) | R(4) | R(5) |
+| T18 | LONG POLYMARKET:BOJ_HIKE_YES | A05 | **VETO (0/5)** | 1.0 | R(1) | R(1) | R(1) | R(1) | R(1) |
+| T19 | LONG SI=F | A17, A45 | **VETO (1/5)** | 4.0 | R(4) | R(2) | A(6) | R(4) | R(4) |
+| T20 | SHORT UVXY | A10 | **VETO (1/5)** | 3.0 | R(2) | R(1) | A(7) | R(3) | R(2) |
+| T21 | LONG BTCUSDT | A25 | **VETO (0/5)** | 2.4 | R(2) | R(2) | R(1) | R(4) | R(3) |
+| T22 | LONG SMH | A37 | **VETO (0/5)** | 3.4 | R(3) | R(2) | R(4) | R(5) | R(3) |
 
 ## 4. Mined GitHub Quant Repositories & 10 Legendary Non-Luck Playbooks
 ### Mined GitHub Repositories
@@ -147,7 +171,7 @@
 - **5-Year Dec 17–24 Seasonality Winners:** `NG=F` (`+5.38%` avg, `80%` win), `BZ=F` (`+4.28%` avg, **`100%` 5/5 win**), `CL=F` (`+4.21%` avg, **`100%` 5/5 win**), `USD/CHF` (`-0.49%` avg, `80%` short win).
 
 ## 6. Complete 50-Agent Specialist Swarm Directory
-| ID | Name (Age, City) | Model | Division & Role | Family & Life Summary | Primary Dec 17–24 Pitch |
+| ID | Name (Age, City) | Model | Division & Role | Family & Life Summary | Decision / Pitch Made |
 |---|---|---|---|---|---|
 | A01 | **Tariq Al-Mansoor** (44, Dubai / London) | `gemini-4-neon` | Div 1: War & Kinetic Conflict Monitor | Married to Layla, an architectural restorer; father to twin girls (9) and an infant boy. | LONG `BZ=F` @ `84.87` (8x, Conv 8/10) |
 | A02 | **Captain Henrik Lindqvist** (57, Gothenburg) | `claude-sonnet-5-5` | Div 1: Maritime Chokepoint & Tanker Risk Analyst | Married 26 years to Astrid, a harbor pilot coordinator; two sons studying marine engineering in Chalmers. | LONG `BZ=F` @ `84.87` (5x, Conv 6/10) |
