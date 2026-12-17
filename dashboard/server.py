@@ -13,8 +13,9 @@ if str(ROOT_DIR / "engine") not in sys.path:
     sys.path.insert(0, str(ROOT_DIR / "engine"))
 
 from live_tracker import compute_live_snapshot
+from trade_journal import update_trade_journal
 
-_CACHE = {"ts": 0.0, "payload": None}
+_CACHE = {"ts": 0.0, "payload": None, "journal": None}
 
 
 def get_live_prices():
@@ -24,7 +25,15 @@ def get_live_prices():
     payload = compute_live_snapshot("live_localhost_proxy")
     _CACHE["ts"] = now
     _CACHE["payload"] = payload
+    _CACHE["journal"] = None
     return payload
+
+
+def get_trade_journal():
+    prices = get_live_prices()
+    if _CACHE["journal"] is None:
+        _CACHE["journal"] = update_trade_journal(prices)
+    return _CACHE["journal"]
 
 
 class SwarmHandler(SimpleHTTPRequestHandler):
@@ -37,8 +46,9 @@ class SwarmHandler(SimpleHTTPRequestHandler):
         super().end_headers()
 
     def do_GET(self):
-        if self.path.startswith("/api/live-prices"):
-            data = json.dumps(get_live_prices()).encode("utf-8")
+        if self.path.startswith("/api/live-prices") or self.path.startswith("/api/trade-journal"):
+            data_obj = get_trade_journal() if self.path.startswith("/api/trade-journal") else get_live_prices()
+            data = json.dumps(data_obj).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
             self.send_header("Content-Length", str(len(data)))

@@ -48,6 +48,7 @@
   let graphScale = "zoom";
   let hasPreloadedLive = false;
   let isRefreshing = false;
+  let journalData = window.TRADE_JOURNAL || null;
 
   function showError(msg) {
     const el = document.getElementById("error-banner");
@@ -123,7 +124,7 @@
   }
 
   function setActiveView(view) {
-    const safeView = view === "people" ? "people" : "trades";
+    const safeView = (view === "people" || view === "notes") ? view : "trades";
     document.querySelectorAll("#main-tabs .mtab").forEach((b) => {
       b.classList.toggle("active", b.getAttribute("data-view") === safeView);
     });
@@ -545,6 +546,90 @@
     }
   }
 
+  function renderNotesView() {
+    try {
+      const j = journalData;
+      const lessonsEl = document.getElementById("lessons-grid");
+      const activeEl = document.getElementById("scorecard-active");
+      const rejEl = document.getElementById("scorecard-rejected");
+      const notesEl = document.getElementById("journal-timeline");
+      const metaEl = document.getElementById("journal-meta");
+      if (!j) {
+        if (lessonsEl) lessonsEl.innerHTML = "<div class='lcard next'><div class='lcard-title'>Notes Ready Soon</div><p class='muted' style='margin:0;font-size:12.5px;'>Waiting for first automatic journal save...</p></div>";
+        return;
+      }
+
+      const lessons = j.next_week_lessons || {};
+      const notes = j.timeline_notes || [];
+      if (metaEl) metaEl.textContent = `Auto-saved: ${j.updated_cet || "--"} CET · ${notes.length} notes`;
+
+      if (lessonsEl) {
+        const cards = [
+          { cls: "good", lbl: "What Is Working", titleCls: "pos", items: lessons.what_works || [] },
+          { cls: "warn", lbl: "Watch Out For", titleCls: "warn", items: lessons.watch_out || [] },
+          { cls: "next", lbl: "Rules For Next Week", titleCls: "", items: lessons.rules_for_next_week || [] },
+        ];
+        lessonsEl.innerHTML = cards.map((c) => `
+          <div class="lcard ${c.cls}">
+            <div class="lcard-title ${c.titleCls}">${c.lbl}</div>
+            <ul>${c.items.map((txt) => `<li>${txt}</li>`).join("")}</ul>
+          </div>
+        `).join("");
+      }
+
+      const sc = j.scorecard || {};
+      if (activeEl) {
+        activeEl.innerHTML = (sc.active_calls || []).map((a) => {
+          const pnlCls = a.pnl_chf >= 0 ? "pos" : "neg";
+          return `
+            <div class="score-row">
+              <div class="score-top">
+                <div><strong>${a.name}</strong> <span class="pill ${a.direction === "LONG" ? "pill-long" : "pill-short"}">${a.direction}</span> <span class="muted mono" style="font-size:11px;">${a.approve_count}/5 approved</span></div>
+                <div class="mono ${pnlCls}" style="font-weight:700;">${fmtChf(a.pnl_chf, true)} · ${a.status_label}</div>
+              </div>
+              <div class="muted">${a.summary}</div>
+              <div class="muted" style="font-size:11.5px;">Pitched by: ${(a.pitched_by || []).join(", ")}</div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      if (rejEl) {
+        rejEl.innerHTML = (sc.rejected_check || []).map((r) => {
+          const isGoodSkip = r.verdict.indexOf("Good Skip") !== -1;
+          const isMissed = r.verdict.indexOf("Missed Gain") !== -1;
+          const cls = isGoodSkip ? "pos" : (isMissed ? "warn" : "muted");
+          const mv = (r.pct_move > 0 ? "+" : "") + Number(r.pct_move).toFixed(2) + "%";
+          return `
+            <div class="score-row">
+              <div class="score-top">
+                <div><strong>${r.name}</strong> <span class="pill ${r.direction === "LONG" ? "pill-long" : "pill-short"}">${r.direction}</span> <span class="muted mono" style="font-size:11px;">(${r.approve_count}/5 votes)</span></div>
+                <div class="mono ${cls}" style="font-weight:700;">${mv} · ${r.verdict}</div>
+              </div>
+              <div class="muted" style="font-size:11.5px;">Skipped at ${r.ref_price} → Now ${r.live_price} · Pitched by: ${(r.pitched_by || []).join(", ")}</div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      if (notesEl) {
+        const badgeLabel = { entry: "START", move: "BIG MOVE", milestone: "MILESTONE", checkpoint: "CHECK-IN" };
+        notesEl.innerHTML = notes.map((n) => `
+          <div class="note-item">
+            <div class="note-head">
+              <div><span class="note-badge ${n.kind || "checkpoint"}">${badgeLabel[n.kind] || "NOTE"}</span> <strong style="margin-left:6px;">${n.title}</strong></div>
+              <span class="mono muted" style="font-size:11px;">${n.t_cet || ""} CET</span>
+            </div>
+            <div class="note-body">${n.body}</div>
+          </div>
+        `).join("");
+      }
+    } catch (err) {
+      console.error("renderNotesView error:", err);
+      showError("Notes render error: " + (err && err.message ? err.message : String(err)));
+    }
+  }
+
   function tickTimers() {
     const elEl = document.getElementById("stat-elapsed");
     if (elEl) elEl.textContent = elapsedText();
@@ -587,14 +672,26 @@
       const isFile = proto === "file:";
 
       if (isLocalServer) {
-        const j = await fetchJsonWithTimeout("/api/live-prices?t=" + Date.now(), 6000);
+        const [j, jr] = await Promise.all([
+          fetchJsonWithTimeout("/api/live-prices?t=" + Date.now(), 6000),
+          fetchJsonWithTimeout("/api/trade-journal?t=" + Date.now(), 6000),
+        ]);
         ok = applyLivePayload(j, "Localhost 5m Live");
+        if (jr && jr.timeline_notes) journalData = jr;
       } else if (isFile) {
-        const j = await fetchJsonWithTimeout("http://127.0.0.1:8765/api/live-prices?t=" + Date.now(), 3000);
+        const [j, jr] = await Promise.all([
+          fetchJsonWithTimeout("http://127.0.0.1:8765/api/live-prices?t=" + Date.now(), 3000),
+          fetchJsonWithTimeout("http://127.0.0.1:8765/api/trade-journal?t=" + Date.now(), 3000),
+        ]);
         ok = applyLivePayload(j, "Localhost 5m Live");
+        if (jr && jr.timeline_notes) journalData = jr;
       } else {
-        const j = await fetchJsonWithTimeout("./live_prices.json?t=" + Date.now(), 6000);
+        const [j, jr] = await Promise.all([
+          fetchJsonWithTimeout("./live_prices.json?t=" + Date.now(), 6000),
+          fetchJsonWithTimeout("./trade_journal.json?t=" + Date.now(), 6000),
+        ]);
         ok = applyLivePayload(j, "GitHub 5m Live");
+        if (jr && jr.timeline_notes) journalData = jr;
       }
 
       if (livePrices["USDCHF=X"] === undefined || livePrices["USDJPY=X"] === undefined) {
@@ -612,6 +709,7 @@
       isRefreshing = false;
       updateSyncMeta(ok);
       renderTradesView();
+      renderNotesView();
     }
   }
 
@@ -623,6 +721,7 @@
 
   window.addEventListener("hashchange", () => {
     if (window.location.hash === "#people") setActiveView("people");
+    else if (window.location.hash === "#notes") setActiveView("notes");
     else if (window.location.hash === "#trades") setActiveView("trades");
   });
 
@@ -657,8 +756,11 @@
 
   if (window.location.hash === "#people") {
     setActiveView("people");
+  } else if (window.location.hash === "#notes") {
+    setActiveView("notes");
   }
   renderPeople();
+  renderNotesView();
   renderTradesView();
   updateSyncMeta(false);
   refresh();

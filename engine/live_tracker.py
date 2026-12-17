@@ -197,6 +197,8 @@ def compute_live_snapshot(source_label: str = "live_localhost_proxy"):
 
 
 if __name__ == "__main__":
+    from trade_journal import update_trade_journal
+
     snap = compute_live_snapshot("github_actions_cron")
     json_str = json.dumps(snap, indent=2)
     js_str = "window.LIVE_PRICES_DATA = " + json.dumps(snap) + ";\n"
@@ -208,4 +210,6 @@ if __name__ == "__main__":
         p = ROOT / rel
         if p.parent.exists():
             p.write_text(js_str)
+    journal = update_trade_journal(snap)
     print(f"Updated live_prices.json & live_prices.js: {len(snap['prices'])} tickers, {len(snap['equity_history'])} equity points, latest={snap['equity_history'][-1]}")
+    print(f"Updated trade_journal: {len(journal['timeline_notes'])} notes, {len(journal['next_week_lessons']['rules_for_next_week'])} rules, eq={journal['live_equity_chf']} CHF")

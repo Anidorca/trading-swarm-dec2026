@@ -18,10 +18,10 @@ jobs:
           python-version: '3.11'
       - name: Refresh docs/live_prices.json and intraday equity history
         run: python3 engine/live_tracker.py
-      - name: Commit updated live_prices.json and live_prices.js if changed
+      - name: Commit updated live_prices and trade_journal files if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/live_prices.json docs/live_prices.js dashboard/live_prices.json dashboard/live_prices.js
-          git diff --staged --quiet || git commit -m "chore: refresh live market prices"
+          git add data/trade_journal.json docs/live_prices.json docs/live_prices.js docs/trade_journal.json docs/trade_journal.js dashboard/live_prices.json dashboard/live_prices.js dashboard/trade_journal.json dashboard/trade_journal.js
+          git diff --staged --quiet || git commit -m "chore: refresh live market prices & trade journal"
           git push

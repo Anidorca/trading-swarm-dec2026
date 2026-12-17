@@ -1,0 +1,464 @@
+{
+  "updated_utc": "2026-12-17T12:09:55.467066+00:00",
+  "updated_cet": "17 Dec 13:09",
+  "live_equity_chf": 5168.89,
+  "live_pnl_chf": 168.89,
+  "peak_noted_chf": 5173.15,
+  "low_noted_chf": 5000.0,
+  "trade_states": {
+    "T01": {
+      "trade_id": "T01",
+      "ticker": "USDJPY=X",
+      "name": "USD / JPY",
+      "direction": "SHORT",
+      "leverage": 8.0,
+      "allocation_chf": 1100.0,
+      "status": "OPEN",
+      "live_price": 161.912,
+      "current_pnl_chf": 10.69,
+      "current_roe_pct": 0.97,
+      "max_pnl_chf": 12.16,
+      "min_pnl_chf": -4.23,
+      "final_pnl_chf": null,
+      "tp1_hit_cet": null,
+      "tp2_hit_cet": null,
+      "tp3_hit_cet": null,
+      "stopped_out_cet": null,
+      "closed_cet": null,
+      "approve_count": 4
+    },
+    "T02": {
+      "trade_id": "T02",
+      "ticker": "USDCHF=X",
+      "name": "USD / CHF",
+      "direction": "SHORT",
+      "leverage": 10.0,
+      "allocation_chf": 1400.0,
+      "status": "OPEN",
+      "live_price": 0.8695,
+      "current_pnl_chf": 48.14,
+      "current_roe_pct": 3.44,
+      "max_pnl_chf": 74.13,
+      "min_pnl_chf": -21.18,
+      "final_pnl_chf": null,
+      "tp1_hit_cet": null,
+      "tp2_hit_cet": null,
+      "tp3_hit_cet": null,
+      "stopped_out_cet": null,
+      "closed_cet": null,
+      "approve_count": 5
+    },
+    "T04": {
+      "trade_id": "T04",
+      "ticker": "BZ=F",
+      "name": "Brent Crude Oil",
+      "direction": "LONG",
+      "leverage": 5.0,
+      "allocation_chf": 1600.0,
+      "status": "OPEN",
+      "live_price": 86.66,
+      "current_pnl_chf": 153.36,
+      "current_roe_pct": 9.58,
+      "max_pnl_chf": 156.18,
+      "min_pnl_chf": -1.88,
+      "final_pnl_chf": null,
+      "tp1_hit_cet": null,
+      "tp2_hit_cet": null,
+      "tp3_hit_cet": null,
+      "stopped_out_cet": null,
+      "closed_cet": null,
+      "approve_count": 5
+    },
+    "T14": {
+      "trade_id": "T14",
+      "ticker": "NG=F",
+      "name": "Natural Gas",
+      "direction": "LONG",
+      "leverage": 3.0,
+      "allocation_chf": 900.0,
+      "status": "OPEN",
+      "live_price": 3.865,
+      "current_pnl_chf": -43.3,
+      "current_roe_pct": -4.81,
+      "max_pnl_chf": 44.68,
+      "min_pnl_chf": -53.62,
+      "final_pnl_chf": null,
+      "tp1_hit_cet": null,
+      "tp2_hit_cet": null,
+      "tp3_hit_cet": null,
+      "stopped_out_cet": null,
+      "closed_cet": null,
+      "approve_count": 4
+    }
+  },
+  "next_week_lessons": {
+    "what_works": [
+      "5/5 unanimous trades (Brent Crude Oil, USD / CHF) are making +201.50 CHF, vs -32.61 CHF on 4/5 split trades.",
+      "Brent Crude Oil is our #1 winner at +153.36 CHF (+9.58%). Simple seasonal + supply stories are beating noisy picks.",
+      "Saying NO worked too: skipping Solana, Bitcoin avoided drops up to -5.2%."
+    ],
+    "watch_out": [
+      "Natural Gas is our weakest trade (-43.30 CHF). C02 Marcus warned about news swings and voted NO \u2014 listen closely to lone NO votes next week.",
+      "We skipped 6 trade(s) that went up anyway (biggest: Bittensor (TAO) +6.6%). Worth reviewing why it got vetoed."
+    ],
+    "rules_for_next_week": [
+      "Put bigger money into 5/5 unanimous trades and smaller money into 4/5 trades (currently +201.50 CHF vs -32.61 CHF).",
+      "Keep skipping hype crypto/meme bets when Fear & Greed is extreme \u2014 our filter is saving real losses.",
+      "Take partial profit at Optional Out (TP1) on jumpy assets like Natural Gas or Oil, then slide the stop to entry so a green trade never turns red."
+    ]
+  },
+  "scorecard": {
+    "active_calls": [
+      {
+        "trade_id": "T04",
+        "name": "Brent Crude Oil",
+        "ticker": "BZ=F",
+        "direction": "LONG",
+        "pnl_chf": 153.36,
+        "roe_pct": 9.58,
+        "status_label": "Winning",
+        "approve_count": 5,
+        "pitched_by": [
+          "Tariq Al-Mansoor",
+          "Captain Henrik Lindqvist"
+        ],
+        "yes_councilors": [
+          "Helena",
+          "Marcus",
+          "Kenji",
+          "Sofia",
+          "Viktor"
+        ],
+        "no_councilors": [],
+        "summary": "All 5 Councilors approved and the trade is +153.36 CHF so far."
+      },
+      {
+        "trade_id": "T02",
+        "name": "USD / CHF",
+        "ticker": "USDCHF=X",
+        "direction": "SHORT",
+        "pnl_chf": 48.14,
+        "roe_pct": 3.44,
+        "status_label": "Winning",
+        "approve_count": 5,
+        "pitched_by": [
+          "Mateusz Kowalski",
+          "Lukas Meier"
+        ],
+        "yes_councilors": [
+          "Helena",
+          "Marcus",
+          "Kenji",
+          "Sofia",
+          "Viktor"
+        ],
+        "no_councilors": [],
+        "summary": "All 5 Councilors approved and the trade is +48.14 CHF so far."
+      },
+      {
+        "trade_id": "T01",
+        "name": "USD / JPY",
+        "ticker": "USDJPY=X",
+        "direction": "SHORT",
+        "pnl_chf": 10.69,
+        "roe_pct": 0.97,
+        "status_label": "Winning",
+        "approve_count": 4,
+        "pitched_by": [
+          "Tomasz Zielinski",
+          "Kenzo Watanabe",
+          "Ines Alverca",
+          "Haruto Sato"
+        ],
+        "yes_councilors": [
+          "Helena",
+          "Marcus",
+          "Kenji",
+          "Sofia"
+        ],
+        "no_councilors": [
+          "Viktor"
+        ],
+        "summary": "Helena, Marcus, Kenji, Sofia voted YES (4/5) and it is +10.69 CHF; Viktor stayed cautious."
+      },
+      {
+        "trade_id": "T14",
+        "name": "Natural Gas",
+        "ticker": "NG=F",
+        "direction": "LONG",
+        "pnl_chf": -43.3,
+        "roe_pct": -4.81,
+        "status_label": "Behind",
+        "approve_count": 4,
+        "pitched_by": [
+          "Svenja Lindholm"
+        ],
+        "yes_councilors": [
+          "Helena",
+          "Kenji",
+          "Sofia",
+          "Viktor"
+        ],
+        "no_councilors": [
+          "Marcus"
+        ],
+        "summary": "Marcus voted NO to warn us \u2014 right now it is -43.30 CHF, so that caution helped."
+      }
+    ],
+    "rejected_check": [
+      {
+        "trade_id": "T11",
+        "name": "Solana",
+        "ticker": "SOLUSDT",
+        "direction": "SHORT",
+        "ref_price": 54.31,
+        "live_price": 57.12,
+        "pct_move": -5.17,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 0,
+        "pitched_by": [
+          "Mateo Silva",
+          "Priya Nair"
+        ]
+      },
+      {
+        "trade_id": "T05",
+        "name": "Bitcoin",
+        "ticker": "BTCUSDT",
+        "direction": "SHORT",
+        "ref_price": 44176.48,
+        "live_price": 45715.1,
+        "pct_move": -3.48,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 1,
+        "pitched_by": [
+          "Devon 'Tape' Mercer",
+          "Dr. Max Sterling-Vane",
+          "Dmitri Petrov"
+        ]
+      },
+      {
+        "trade_id": "T03",
+        "name": "Nvidia",
+        "ticker": "NVDA",
+        "direction": "LONG",
+        "ref_price": 123.28,
+        "live_price": 123.28,
+        "pct_move": 0.0,
+        "verdict": "Flat",
+        "approve_count": 2,
+        "pitched_by": [
+          "Kieran O'Connor",
+          "Chloe Park"
+        ]
+      },
+      {
+        "trade_id": "T22",
+        "name": "Semis ETF (SMH)",
+        "ticker": "SMH",
+        "direction": "LONG",
+        "ref_price": 432.29,
+        "live_price": 432.29,
+        "pct_move": 0.0,
+        "verdict": "Flat",
+        "approve_count": 0,
+        "pitched_by": [
+          "Ethan Wu"
+        ]
+      },
+      {
+        "trade_id": "T10",
+        "name": "EUR / USD",
+        "ticker": "EURUSD=X",
+        "direction": "LONG",
+        "ref_price": 1.0675,
+        "live_price": 1.0703,
+        "pct_move": 0.26,
+        "verdict": "Flat",
+        "approve_count": 1,
+        "pitched_by": [
+          "Lorenzo Conti",
+          "Camille Laurent"
+        ]
+      },
+      {
+        "trade_id": "T09",
+        "name": "S&P 500",
+        "ticker": "^GSPC",
+        "direction": "LONG",
+        "ref_price": 6893.46,
+        "live_price": 6974.08,
+        "pct_move": 1.17,
+        "verdict": "Missed Gain",
+        "approve_count": 0,
+        "pitched_by": [
+          "Dr. Arthur Pendelton",
+          "Blake Henderson"
+        ]
+      },
+      {
+        "trade_id": "T13",
+        "name": "WTI Crude Oil",
+        "ticker": "CL=F",
+        "direction": "LONG",
+        "ref_price": 78.75,
+        "live_price": 80.05,
+        "pct_move": 1.65,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Professor Alistair Finch",
+          "Caleb 'Barrel' Vance"
+        ]
+      },
+      {
+        "trade_id": "T19",
+        "name": "Silver",
+        "ticker": "SI=F",
+        "direction": "LONG",
+        "ref_price": 42.665,
+        "live_price": 43.41,
+        "pct_move": 1.75,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Maya Deshmukh",
+          "Olivier Moreau"
+        ]
+      },
+      {
+        "trade_id": "T21",
+        "name": "Bitcoin",
+        "ticker": "BTCUSDT",
+        "direction": "LONG",
+        "ref_price": 44176.48,
+        "live_price": 45715.1,
+        "pct_move": 3.48,
+        "verdict": "Missed Gain",
+        "approve_count": 0,
+        "pitched_by": [
+          "Clara Lindberg"
+        ]
+      },
+      {
+        "trade_id": "T16",
+        "name": "Ethereum",
+        "ticker": "ETHUSDT",
+        "direction": "LONG",
+        "ref_price": 1364.75,
+        "live_price": 1435.91,
+        "pct_move": 5.21,
+        "verdict": "Missed Gain",
+        "approve_count": 0,
+        "pitched_by": [
+          "Yuki Tanaka"
+        ]
+      },
+      {
+        "trade_id": "T06",
+        "name": "Bittensor (TAO)",
+        "ticker": "TAOUSDT",
+        "direction": "LONG",
+        "ref_price": 150.9,
+        "live_price": 160.9,
+        "pct_move": 6.63,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Julian Vance"
+        ]
+      }
+    ],
+    "council_score": [
+      {
+        "council_id": "C01",
+        "name": "Dr. Helena Vance-Keller",
+        "active_yes": [
+          "T01",
+          "T02",
+          "T04",
+          "T14"
+        ],
+        "active_yes_green": 3,
+        "active_yes_red": 1,
+        "helpful_skips": 2
+      },
+      {
+        "council_id": "C02",
+        "name": "Marcus 'Iron-Tape' Thorne",
+        "active_yes": [
+          "T01",
+          "T02",
+          "T04"
+        ],
+        "active_yes_green": 3,
+        "active_yes_red": 0,
+        "helpful_skips": 3
+      },
+      {
+        "council_id": "C03",
+        "name": "Dr. Kenji Takahashi",
+        "active_yes": [
+          "T01",
+          "T02",
+          "T04",
+          "T14"
+        ],
+        "active_yes_green": 3,
+        "active_yes_red": 1,
+        "helpful_skips": 1
+      },
+      {
+        "council_id": "C04",
+        "name": "Sofia Delgado-Reyes",
+        "active_yes": [
+          "T01",
+          "T02",
+          "T04",
+          "T14"
+        ],
+        "active_yes_green": 3,
+        "active_yes_red": 1,
+        "helpful_skips": 2
+      },
+      {
+        "council_id": "C05",
+        "name": "Viktor Novak",
+        "active_yes": [
+          "T02",
+          "T04",
+          "T14"
+        ],
+        "active_yes_green": 2,
+        "active_yes_red": 1,
+        "helpful_skips": 2
+      }
+    ]
+  },
+  "timeline_notes": [
+    {
+      "id": "move-hi-202612171209",
+      "t_utc": "2026-12-17T12:09:03.121334+00:00",
+      "t_cet": "17 Dec 13:09",
+      "kind": "move",
+      "title": "New high: 5,173.15 CHF",
+      "body": "Account climbed to 5,173.15 CHF (+173.15 CHF since start)."
+    },
+    {
+      "id": "cp-202612171209",
+      "t_utc": "2026-12-17T12:09:03.121334+00:00",
+      "t_cet": "17 Dec 13:09",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,173.15 CHF (+173.15 CHF)",
+      "body": "Winning: Brent Crude Oil (+152.42 CHF), USD / CHF (+51.35 CHF), USD / JPY (+12.00 CHF). Behind: Natural Gas (-42.62 CHF). 0 stop(s) hit, 0 target(s) hit."
+    },
+    {
+      "id": "entry-2026-12-17",
+      "t_utc": "2026-12-17T01:12:23+00:00",
+      "t_cet": "17 Dec 02:12",
+      "kind": "entry",
+      "title": "4 virtual trades placed (5,000.00 CHF)",
+      "body": "Placed Brent Crude Oil (5x), USD / CHF (10x), USD / JPY (8x), and Natural Gas (3x). Worst-case loss if all stops hit is capped at -623.98 CHF."
+    }
+  ]
+}

@@ -7,7 +7,7 @@
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <title>5,000 CHF Live Virtual Trades | Dec 17–24</title>
-  <link rel="stylesheet" href="./styles.css?v=20261217-5" />
+  <link rel="stylesheet" href="./styles.css?v=20261217-6" />
 </head>
 <body>
   <div class="page">
@@ -26,10 +26,11 @@
       </div>
     </header>
 
-    <!-- Clean 2-Tab Navigation -->
+    <!-- Clean 3-Tab Navigation -->
     <nav class="main-tabs" id="main-tabs">
-      <button class="mtab active" data-view="trades">Live Trades (4 Active)</button>
-      <button class="mtab" data-view="people">People (5 Council + 50 Swarm)</button>
+      <button class="mtab active" data-view="trades">Live Trades (4)</button>
+      <button class="mtab" data-view="notes">Notes &amp; Next Week</button>
+      <button class="mtab" data-view="people">People (55)</button>
     </nav>
     <div id="error-banner" style="display:none;background:rgba(244,63,94,0.16);border:1px solid rgba(244,63,94,0.4);color:#fecdd3;padding:10px 14px;border-radius:10px;font-size:12.5px;"></div>
 
@@ -86,7 +87,48 @@
       </section>
     </div>
 
-    <!-- VIEW 2: PEOPLE (5 COUNCIL HEADS + 50 SWARM SPECIALISTS) -->
+    <!-- VIEW 2: NOTES & NEXT WEEK LESSONS -->
+    <div id="view-notes" class="tab-view">
+      <section class="card">
+        <div class="sec-head">
+          <div>
+            <h2>Lessons for Next Week (Auto-Distilled)</h2>
+            <p class="muted" style="margin:3px 0 0;font-size:12.5px;">Plain rules learned automatically from what is winning and losing right now.</p>
+          </div>
+          <span class="muted mono" id="journal-meta">Auto-saved: --</span>
+        </div>
+        <div class="lessons-grid" id="lessons-grid"></div>
+      </section>
+
+      <section class="card" style="margin-top:16px;">
+        <div class="sec-head">
+          <div>
+            <h2>Who Called It Right So Far</h2>
+            <p class="muted" style="margin:3px 0 0;font-size:12.5px;">Live scoreboard for our 4 active trades and the ideas our Council skipped.</p>
+          </div>
+        </div>
+        <div class="score-list" id="scorecard-active"></div>
+        <details class="veto-drawer" style="margin-top:12px;">
+          <summary>
+            <span><strong>Did Saying NO Help?</strong> <span class="muted">(Skipped ideas checked against live prices)</span></span>
+            <span class="mono muted" style="font-size:12px;">Check Skips ▾</span>
+          </summary>
+          <div id="scorecard-rejected" class="score-list" style="margin-top:10px;"></div>
+        </details>
+      </section>
+
+      <section class="card" style="margin-top:16px;">
+        <div class="sec-head">
+          <div>
+            <h2>Running Trade Notes (Auto-Saved Every 30m)</h2>
+            <p class="muted" style="margin:3px 0 0;font-size:12.5px;">Every milestone, target hit, stop hit, big move, and 2-hour check-in stays saved here.</p>
+          </div>
+        </div>
+        <div class="note-list" id="journal-timeline"></div>
+      </section>
+    </div>
+
+    <!-- VIEW 3: PEOPLE (5 COUNCIL HEADS + 50 SWARM SPECIALISTS) -->
     <div id="view-people" class="tab-view">
       <section class="card">
         <div class="sec-head" style="margin-bottom:12px;">
@@ -128,8 +170,9 @@
     </footer>
   </div>
 
-  <script src="./portfolio_bundle.js?v=20261217-5"></script>
-  <script src="./live_prices.js?v=20261217-5"></script>
-  <script src="./app.js?v=20261217-5"></script>
+  <script src="./portfolio_bundle.js?v=20261217-6"></script>
+  <script src="./live_prices.js?v=20261217-6"></script>
+  <script src="./trade_journal.js?v=20261217-6"></script>
+  <script src="./app.js?v=20261217-6"></script>
 </body>
 </html>
