@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Swarm 50 | Live 5,000 CHF Virtual Trading Desk (Dec 17–24, 2026)</title>
+  <link rel="stylesheet" href="./pro.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Persistent Left Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">A50</div>
+        <div>
+          <div class="brand-title">Apex Swarm Desk</div>
+          <div class="brand-sub">50 Agents · 5 Councilors · 5,000 CHF</div>
+        </div>
+      </div>
+
+      <a href="./index.html" style="display:block;padding:8px 12px;margin-bottom:6px;border-radius:9px;background:rgba(59,130,246,0.14);border:1px solid rgba(59,130,246,0.35);color:#9bc5ff;text-decoration:none;font-size:12px;font-weight:600;">← Back to Simple One-Pager</a>
+      <div class="mode-pill">
+        <span>VIRTUAL PAPER BOOK</span>
+        <span class="mono">DEC 17–24</span>
+      </div>
+
+      <nav class="nav-list" id="nav-list">
+        <button class="nav-btn active" data-tab="portfolio">
+          <span>Live Virtual Trades</span>
+          <span class="nav-count" id="nav-count-active">4</span>
+        </button>
+        <button class="nav-btn" data-tab="timeline">
+          <span>Execution Timeline</span>
+          <span class="nav-count">1–7d</span>
+        </button>
+        <button class="nav-btn" data-tab="council">
+          <span>5-Head Council</span>
+          <span class="nav-count">22</span>
+        </button>
+        <button class="nav-btn" data-tab="swarm">
+          <span>50-Agent Swarm</span>
+          <span class="nav-count">50</span>
+        </button>
+        <button class="nav-btn" data-tab="cycles">
+          <span>Cycles & High-X Lab</span>
+          <span class="nav-count">5yr</span>
+        </button>
+        <button class="nav-btn" data-tab="legends">
+          <span>GitHub & Legends</span>
+          <span class="nav-count">6+10</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="row"><span>Initial Budget</span><strong class="mono">5,000.00 CHF</strong></div>
+        <div class="row"><span>CHF / USD Spot</span><strong class="mono" id="sb-chfusd">1.1478</strong></div>
+        <div class="row"><span>Gross Notional</span><strong class="mono" id="sb-notional">33,500 CHF</strong></div>
+        <div class="row"><span>Council Gate</span><strong class="pos">Strict ≥ 3/5</strong></div>
+        <div class="row"><span>Live Feed</span><strong class="mono" id="sb-feed-src">Initializing</strong></div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main">
+      <!-- Top Live Command Ribbon -->
+      <header class="topbar">
+        <div class="kpi-ribbon">
+          <div class="ribbon-item">
+            <span class="ribbon-label">Live Virtual Equity</span>
+            <span class="ribbon-val mono" id="top-equity">5,000.00 CHF</span>
+          </div>
+          <div class="ribbon-item">
+            <span class="ribbon-label">Live Virtual PnL</span>
+            <span class="ribbon-val mono" id="top-pnl">+0.00 CHF (0.00%)</span>
+          </div>
+          <div class="ribbon-item">
+            <span class="ribbon-label">Live X-Multiple</span>
+            <span class="ribbon-val mono" id="top-xmult">1.000x</span>
+          </div>
+          <div class="ribbon-item">
+            <span class="ribbon-label">Max Stop Risk</span>
+            <span class="ribbon-val mono neg" id="top-maxloss">-623.98 CHF</span>
+          </div>
+          <div class="ribbon-item">
+            <span class="ribbon-label">Next Expected Out</span>
+            <span class="ribbon-val mono warn" id="top-next-out">--:--:--</span>
+          </div>
+        </div>
+
+        <div class="live-controls">
+          <div class="live-badge">
+            <span class="pulse-dot"></span>
+            <span id="live-status-text">LIVE · 30s</span>
+          </div>
+          <button class="btn" id="btn-refresh-live">Refresh Now</button>
+          <button class="btn" id="btn-reset-sim" title="Reset simulated paper overrides">Reset Sim</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- TAB 1: PORTFOLIO & LIVE VIRTUAL TRADES -->
+        <section class="view-panel active" id="tab-portfolio">
+          <div class="section-head">
+            <div>
+              <h1 class="section-title">Active Virtual Placements (5,000.00 CHF · 100% Deployed)</h1>
+              <p class="section-sub">Every trade survived the 5-Head Council strict ≥3/5 gate from 50 specialists. Click any card or row to inspect the full ticket or simulate target fills.</p>
+            </div>
+            <div class="pill-bar" style="margin:0;">
+              <span class="badge badge-amber">VIRTUAL PAPER TRADES ONLY</span>
+              <span class="badge badge-blue" id="last-price-ts">Updated: --</span>
+            </div>
+          </div>
+
+          <!-- Hero Single-Trade Cards (Entry, Live PnL, Why, Expected Out & Countdown) -->
+          <div class="trades-cards-grid" id="active-trade-cards"></div>
+
+          <!-- Equity Curve + Allocation Donut -->
+          <div class="grid-hero">
+            <div class="card">
+              <div class="section-head" style="margin-bottom:10px;">
+                <div>
+                  <div style="font-weight:700;font-size:15px;">7-Day Portfolio ROAS & Equity Trajectory (Dec 17 → Dec 24)</div>
+                  <div class="muted" style="font-size:12px;">Separating probabilistic Base Case from Bull Ladder, Moonshot TP3 & Bear/Stop stress</div>
+                </div>
+                <div class="pill-bar" id="scen-toggles" style="margin:0;">
+                  <button class="pill active" data-scen="all">All Curves</button>
+                  <button class="pill" data-scen="base">Base (1.12x)</button>
+                  <button class="pill" data-scen="bull">Bull (1.27x)</button>
+                  <button class="pill" data-scen="moonshot">Moonshot (1.48x)</button>
+                </div>
+              </div>
+              <div id="equity-chart-box" style="width:100%;height:260px;"></div>
+              <div class="grid-4" id="scenario-strip" style="margin-top:14px;"></div>
+            </div>
+
+            <div class="card">
+              <div style="font-weight:700;font-size:15px;margin-bottom:4px;">5,000 CHF Capital & Exposure Split</div>
+              <div class="muted" style="font-size:12px;margin-bottom:12px;">Posted margin vs leveraged notional & liquidation buffers</div>
+              <div id="donut-box" style="display:flex;align-items:center;justify-content:center;height:185px;"></div>
+              <div id="alloc-legend" style="display:flex;flex-direction:column;gap:8px;margin-top:10px;"></div>
+            </div>
+          </div>
+
+          <!-- Full Virtual Trade Ledger Table -->
+          <div class="card">
+            <div class="section-head" style="margin-bottom:8px;">
+              <div>
+                <div style="font-weight:700;font-size:15px;">Live Virtual Execution Ledger</div>
+                <div class="muted" style="font-size:12px;">Real-time Mark-to-Market CHF PnL, liquidation safety ratios & exit timers</div>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table id="ledger-table">
+                <thead>
+                  <tr>
+                    <th>ID / Asset</th>
+                    <th>Side</th>
+                    <th>Margin</th>
+                    <th>Lev / Notional</th>
+                    <th>Entry Price & Time</th>
+                    <th>Live Price</th>
+                    <th>Live MTM PnL</th>
+                    <th>Expected Out & Duration</th>
+                    <th>SL / TP1 / TP2 / TP3</th>
+                    <th>Council</th>
+                  </tr>
+                </thead>
+                <tbody id="ledger-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: EXECUTION TIMELINE & CATALYSTS -->
+        <section class="view-panel" id="tab-timeline">
+          <div class="section-head">
+            <div>
+              <h1 class="section-title">1–7 Day Execution Window & Macro Catalyst Map (Dec 17–24, 2026)</h1>
+              <p class="section-sub">Exact trade holding intervals, mandatory Fri Dec 18 pre-weekend trims, and hard time-stops aligned with central bank & OpEx catalysts.</p>
+            </div>
+          </div>
+          <div class="card" style="margin-bottom:16px;">
+            <div style="display:grid;grid-template-columns:220px minmax(0,1fr);gap:14px;padding-bottom:8px;border-bottom:1px solid var(--border);font-size:11px;color:var(--text-dim);text-transform:uppercase;">
+              <div>Trade / Sleeve</div>
+              <div style="display:flex;justify-content:space-between;">
+                <span>Dec 17 (ECB/BoE/EIA)</span>
+                <span>Dec 18 (BoJ + Triple Witch)</span>
+                <span>Dec 19–20 (Wknd)</span>
+                <span>Dec 21–22</span>
+                <span>Dec 23–24 (Exit)</span>
+              </div>
+            </div>
+            <div id="gantt-container"></div>
+          </div>
+          <div class="grid-3" id="catalyst-cards"></div>
+        </section>
+
+        <!-- TAB 3: 5-HEAD COUNCIL TRIBUNAL -->
+        <section class="view-panel" id="tab-council">
+          <div class="section-head">
+            <div>
+              <h1 class="section-title">The 5-Head Council Tribunal (Strict ≥ 3/5 Gate)</h1>
+              <p class="section-sub">Five distinct cross-provider senior decision-makers audited all 22 swarm candidates, passing 4 and quarantining 18 into the Graveyard.</p>
+            </div>
+            <div class="pill-bar" id="council-filter" style="margin:0;">
+              <button class="pill active" data-cfilter="all">All 22 Candidates</button>
+              <button class="pill" data-cfilter="approved">Approved (4)</button>
+              <button class="pill" data-cfilter="rejected">Rejected Graveyard (18)</button>
+            </div>
+          </div>
+          <div class="grid-5-auto" id="council-bios" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-bottom:18px;"></div>
+          <div class="card">
+            <div style="font-weight:700;font-size:15px;margin-bottom:10px;">Complete 22-Trade Council Vote Matrix (Click any row to read all 5 verdicts)</div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Trade</th>
+                    <th>Gate</th>
+                    <th>Score</th>
+                    <th>C01 Helena</th>
+                    <th>C02 Marcus</th>
+                    <th>C03 Kenji</th>
+                    <th>C04 Sofia</th>
+                    <th>C05 Viktor</th>
+                  </tr>
+                </thead>
+                <tbody id="council-matrix-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 4: 50-AGENT SWARM DIRECTORY -->
+        <section class="view-panel" id="tab-swarm">
+          <div class="section-head">
+            <div>
+              <h1 class="section-title">50-Agent Specialist Swarm Directory</h1>
+              <p class="section-sub">Every single analyst's human biography, family, job, war story, AI model family, live signals, and Dec 17–24 trade pitch.</p>
+            </div>
+          </div>
+          <div class="card" style="margin-bottom:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <input class="input" id="swarm-search" placeholder="Search agent name, city, ticker, family, thesis..." style="flex:1;min-width:220px;" />
+            <select id="swarm-div-filter">
+              <option value="all">All 10 Divisions</option>
+            </select>
+            <select id="swarm-prov-filter">
+              <option value="all">All AI Providers</option>
+              <option value="antigravity">Antigravity (17)</option>
+              <option value="claudeAgent">Claude (16)</option>
+              <option value="codex">Codex (17)</option>
+            </select>
+            <select id="swarm-dir-filter">
+              <option value="all">Both Directions</option>
+              <option value="LONG">LONG Pitches</option>
+              <option value="SHORT">SHORT Pitches</option>
+            </select>
+            <span class="mono muted" id="swarm-count-lbl">Showing 50 / 50</span>
+          </div>
+          <div class="grid-3" id="swarm-grid"></div>
+        </section>
+
+        <!-- TAB 5: HISTORICAL CYCLES & HIGH-X STRESS LAB -->
+        <section class="view-panel" id="tab-cycles">
+          <div class="section-head">
+            <div>
+              <h1 class="section-title">Historical Cycles (2021–2025), Backtests & High-X Leverage Lab</h1>
+              <p class="section-sub">Real 5-year Dec 17–24 seasonal performance, 2,000-day BTC Extreme Fear empirical proof, and interactive leverage scaling lab.</p>
+            </div>
+          </div>
+          <div class="grid-2" style="margin-bottom:16px;">
+            <div class="card">
+              <div style="font-weight:700;font-size:15px;margin-bottom:4px;">5-Year Dec 17–24 Seasonal Average Return (%)</div>
+              <div class="muted" style="font-size:12px;margin-bottom:12px;">Computed from Yahoo 5y & Binance 1000d daily OHLCV — notice NG=F, BZ=F & CL=F lead while SOL bleeds</div>
+              <div id="seasonality-chart" style="width:100%;height:290px;"></div>
+            </div>
+            <div class="card">
+              <div style="font-weight:700;font-size:15px;margin-bottom:4px;">Interactive High-X Leverage & Outcome Stress Lab</div>
+              <div class="muted" style="font-size:12px;margin-bottom:12px;">Test scaling leverage (0.5x to 2.5x of Council baseline) and see exact X-multiple vs liquidation safety</div>
+              <div style="margin-bottom:14px;">
+                <label style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:6px;">
+                  <span>Portfolio Leverage Multiplier</span>
+                  <strong class="mono pos" id="stress-lev-lbl">1.00x (Council Approved)</strong>
+                </label>
+                <input type="range" id="stress-lev-slider" min="0.5" max="2.5" step="0.1" value="1.0" style="width:100%;" />
+              </div>
+              <div id="stress-results"></div>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <div style="font-weight:700;font-size:15px;margin-bottom:8px;">Empirical BTC Extreme Fear Backtest (1,000-Day Sample · Today F&G = 8)</div>
+              <div id="fng-backtest-box"></div>
+            </div>
+            <div class="card">
+              <div style="font-weight:700;font-size:15px;margin-bottom:8px;">Top Quantitative Signal Scanner & Funding Squeeze Extremes</div>
+              <div id="quant-table-box"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 6: GITHUB REPOS & 10 LEGENDARY PLAYBOOKS -->
+        <section class="view-panel" id="tab-legends">
+          <div class="section-head">
+            <div>
+              <h1 class="section-title">Mined GitHub Quant Repositories & 10 Legendary Non-Luck Playbooks</h1>
+              <p class="section-sub">Open-source multi-agent/factor engineering mined directly via GitHub API paired with proven non-luck institutional playbooks.</p>
+            </div>
+          </div>
+          <h2 style="font-size:16px;margin:0 0 12px;">1. Mined Open-Source GitHub Repositories (Architecture Adopted)</h2>
+          <div class="grid-3" id="github-grid" style="margin-bottom:22px;"></div>
+          <h2 style="font-size:16px;margin:0 0 12px;">2. The 10 Legendary Non-Luck Trading Playbooks</h2>
+          <div class="grid-2" id="legends-grid"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Interactive Drawer for Trade Tickets, Council Votes & Agent Dossiers -->
+  <div class="drawer-backdrop" id="drawer-backdrop">
+    <div class="drawer" id="drawer-content"></div>
+  </div>
+
+  <script src="./portfolio_bundle.js"></script>
+  <script src="./pro.js"></script>
+</body>
+</html>
