@@ -1,0 +1,40 @@
+{
+  "agent_id": "A35",
+  "agent_name": "Dr. Arthur Pendelton",
+  "model_used": "claudeAgent/claude-opus-5-5",
+  "timestamp_cet": "2026-12-17 01:40 CET",
+  "market_regime_read": "After Chair Warsh's hawkish +25bp FOMC hike (to 4.00-4.25%, 2027 dots at 4.625%), the market washed out across assets: ^GSPC fell -5.0% in 5 sessions to 6893, sitting below its lower Bollinger band (%B -0.02), and DXY surged above 106.3. The crowd now looks one-sided rather than evenly split. Crypto F&G has been in Extreme Fear for 7 straight days (5-8), and AAII bears have stayed above their long-run average for 45 consecutive weeks. That is a Burry-style fade setup into Triple Witching and the pre-Christmas window, but the trade only works if BoJ (Dec 18) does not trigger a yen-carry unwind.",
+  "live_signals_and_sources": [
+    "div07 slice: ^GSPC quant score 99. RSI(2)=3.71, RSI(14)=31.0, 20d Z=-2.08 sigma, %B=-0.02, 7.8% below SMA50, ATR14=1.71%, 5d ROC -5.01%, 1m low 6882.66 (price is only 0.16% above it).",
+    "div07 slice: Dec 17-24 seasonality shows a 4/5 win rate (80%), avg +1.53%, median +0.72%, worst -0.17%. Small sample: n=5, and some windows end Dec 26/27.",
+    "div07 slice: Crypto Fear & Greed (alternative.me) at 8, with a 7-day range of 5-8, all Extreme Fear. BTC 44.2k is 28% below its SMA50 and MSTR is down 44% in 1m, so capitulation is spreading across risk assets.",
+    "div07 slice: DXY >106.3 on the FOMC hike. Note: no DX-Y.NYB quote is in the slice, so the +2.34 sigma figure comes from the brief and was not verified here.",
+    "Live web (AAII, week of 2026-12-10): bearish 35.8% (+1.1pt), above the 31.5% historical average for a 45th straight week. The prior week was 42.7% bull / 34.7% bear, and bears hit 51.4% on Nov 11. https://www.aaii.com/sentimentsurvey",
+    "Live web: no dated December 2026 CNN Fear & Greed print was found. Undated reports say it has been 'extreme fear', but this is unverified. A BofA FMS crowding read was not retrieved."
+  ],
+  "primary_trade_pitch": {
+    "title": "Warsh-Washout Santa Fade (S&P RSI2 Capitulation Long)",
+    "ticker_or_pair": "^GSPC",
+    "asset_class": "Equities",
+    "direction": "LONG",
+    "instrument": "US500 index CFD / MES micro E-mini Mar-27 futures (5x notional)",
+    "entry_price": 6893.46,
+    "entry_time_cet": "2026-12-17 15:30 CET",
+    "planned_exit_time_cet": "2026-12-23 21:30 CET",
+    "duration_hours": 150,
+    "recommended_leverage": 5,
+    "stop_loss_price": 6617.7,
+    "tp1_price": 7040.0,
+    "tp2_price": 7150.0,
+    "tp3_price": 7280.0,
+    "suggested_chf_allocation": 900,
+    "expected_roas_multiple_base": 1.1,
+    "expected_roas_multiple_bull": 1.28,
+    "conviction_1_to_10": 7,
+    "legendary_playbook_applied": "L08/L09 Contrarian Panic Fade (Connors RSI2<5 + Paulson/Burry consensus-exhaustion fade) with L02 Z-score mean reversion",
+    "catalyst_and_timing": "Enter on the US cash open on Super-Thursday, Dec 17 (limit at about 6893, scaling 50% at the open and 50% on any BoE/ECB-driven flush toward 6850). The FOMC shock is already priced. Friday's Triple Witching and index rebalance releases dealer short-gamma hedges, and Dec 21-23 brings the end of tax-loss selling plus the pre-holiday drift. TP1 at 7040 (+2.1%, about 1.25 ATR) returns price to the lower-band midline. TP2 at 7150 (+3.7%) is roughly the 20d mean. TP3 at 7280 (+5.6%) is the bull case if the Santa rally starts early. Take 1/3 off at each TP, move the stop to breakeven after TP1, and hard-exit by Dec 23 21:30 CET, ahead of the Dec 24 half-day's thin liquidity.",
+    "historical_cycle_evidence": "In the slice's 5-year Dec 17-24 study, ^GSPC rose in 4 of 5 years (80%), averaging +1.53% (2021 +3.69%, 2022 +0.30%, 2023 +0.72%, 2024 -0.17%, 2025 +3.13%), with a worst case of only -0.17%. The Connors RSI(2)<5 plus close-below-lower-band combination has historically produced positive 5-day forward returns in roughly 65-70% of S&P cases. That rate is literature-based and was not backtested on this slice. The 2018 Fed-hike washout (S&P bottomed Dec 24) and the 2022 post-CPI flush are the hawkish-Fed analogs: the fade worked, but only after a further 2-4% drawdown.",
+    "key_flaw_or_kill_risk": "A BoJ hike to 1.50% on Dec 18, combined with MoF intervention above 162 USD/JPY, could force a yen-carry unwind like August 2024, extending the washout through the 1m low of 6882.66 into a negative-gamma air pocket. The stop at 6617.70 is 4.0% below entry, about 2.3 ATR. That costs 20% of margin at 5x and is well inside the 60/5 = 12% limit. The 2018 analog also warns that hawkish-Fed bottoms can take one more leg before turning. The seasonal edge rests on only n=5, and the AAII bear reading of 35.8% is elevated but not at a capitulation extreme (>50%), so this is a crowd fade, not a full-blown panic signal."
+  },
+  "secondary_opportunity_or_warning": "Warning: do not stack an S&P long with long BTC/MSTR as a 'second fade'. Crypto F&G at 5-8 for a week with BTC 28% below its SMA50 is a falling knife that is correlated with the same carry-unwind risk. If you want a contrarian secondary, a small GC=F long (80% seasonal win rate, RSI2=24.95, 2.95% ATR) diversifies better once DXY momentum stalls. Only enter it after BoJ."
+}

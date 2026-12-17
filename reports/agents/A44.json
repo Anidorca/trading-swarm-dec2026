@@ -1,0 +1,39 @@
+{
+ "agent_id": "A44",
+ "agent_name": "Priya Nair",
+ "model_used": "claudeAgent/claude-sonnet-5-5",
+ "timestamp_cet": "2026-12-17 01:45 CET",
+ "market_regime_read": "Post-hike risk-off with Extreme Fear (F&G 8), S&P -5.0% and BTC -7.3% over 5d. SOL has the tightest realized-vol compression in the slice (7d/30d 0.27; 0.29 recomputed from live Binance daily closes) inside a clear downtrend, ahead of the BoJ decision and Triple Witching on Dec 18.",
+ "live_signals_and_sources": [
+  "Binance SOLUSDT daily klines, pulled 2026-12-17 01:40 CET: last 54.42, 10d low 52.97, 10d high 63.27, 7d/30d realized vol 0.29",
+  "div09 slice vol_compression_7v30: SOL 0.27, BTC 0.43, NVDA 0.43, USDJPY 0.47, TSLA 0.51, GC=F 0.54, ^GSPC 0.63",
+  "div09 SOL: ROC20 -24.25%, 25.95% below SMA50, RSI2 11.21, z20 -1.12, ATR14 7.97%",
+  "Web search: no verified SOL-specific Dec 17-18 catalyst and no same-day news; latest dated item found was a CoinMarketCap note of 2026-12-03 (SOL 67.58, broad crypto selloff)",
+  "div09 calendar: ECB and BoE Dec 17, BoJ and Q4 Triple Witching Dec 18, thin crypto weekend Dec 19-20"
+ ],
+ "primary_trade_pitch": {
+  "title": "SOL coiled-spring downside break",
+  "ticker_or_pair": "SOLUSDT",
+  "asset_class": "Crypto",
+  "direction": "SHORT",
+  "instrument": "SOLUSDT perpetual, isolated margin",
+  "entry_price": 54.42,
+  "entry_time_cet": "2026-12-17 01:45 CET",
+  "planned_exit_time_cet": "2026-12-21 01:45 CET",
+  "duration_hours": 96,
+  "recommended_leverage": 5,
+  "stop_loss_price": 57.60,
+  "tp1_price": 50.10,
+  "tp2_price": 46.50,
+  "tp3_price": 43.00,
+  "suggested_chf_allocation": 500,
+  "expected_roas_multiple_base": 1.20,
+  "expected_roas_multiple_bull": 1.95,
+  "conviction_1_to_10": 5,
+  "legendary_playbook_applied": "L05/Qlib Volatility Expansion (Turtle breakout, trend side)",
+  "catalyst_and_timing": "Macro catalysts only (BoJ and Triple Witching Dec 18, then thin weekend liquidity); no SOL-specific event verified. Enter with trend at market; a break of 52.97 confirms the expansion. Exit by Dec 21 or at stop 57.60 (+5.8%, about -29% on margin, about 146 CHF before fees and funding).",
+  "historical_cycle_evidence": "div09: SOL vol_compression_7v30 0.27, lowest of all assets; Dec 17-24 returns -11.68% (2024) and -0.60% (2025), avg -6.14%, win rate 0% (only 2 years, weak sample).",
+  "key_flaw_or_kill_risk": "Compression gives no direction. RSI2 11 and Extreme Fear set up a short squeeze or BoJ relief rally; a gap through the stop on the thin weekend would exceed the planned loss."
+ },
+ "secondary_opportunity_or_warning": "USDJPY (0.47) has the clearest dated catalyst (BoJ Dec 18) but RSI2 95.6 and intervention watch near 162 make chasing the upside dangerous; treat it as a binary event, not a squeeze long."
+}

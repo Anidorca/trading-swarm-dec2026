@@ -1,0 +1,38 @@
+{
+  "agent_id": "A18",
+  "agent_name": "Caleb 'Barrel' Vance",
+  "model_used": "codex/gpt-6.1-terra",
+  "timestamp_cet": "2026-12-17 01:34 CET",
+  "market_regime_read": "Physical disruption risk supports crude, but EIA projects substantial global inventory builds despite constrained Hormuz flows. The supplied WTI quote has bounced sharply while remaining down on the week; independently executable live pricing is not verified.",
+  "live_signals_and_sources": [
+    "Supplied div04 slice: CL=F $78.75, +3.509% daily, -3.975% over five days; BZ=F $84.87. These are supplied snapshots, not independently verified live quotes.",
+    "EIA December STEO estimates global inventories building by more than 1.2 million barrels per day in Q4 despite constrained Hormuz flows: https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+    "OPEC+ members previously kept November and December output steady amid concerns about attacks and shipping disruption: https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa",
+    "EIA weekly inventory data cited for the week ending December 4: commercial crude rose 2.4 million barrels to 424.6 million; newer report not independently verified: https://petroeyes.com/"
+  ],
+  "primary_trade_pitch": {
+    "title": "Conditional WTI physical-risk rebound",
+    "ticker_or_pair": "CL=F",
+    "asset_class": "Energy",
+    "direction": "LONG",
+    "instrument": "Crude Oil CFD / Futures",
+    "entry_price": 78.75,
+    "entry_time_cet": "2026-12-17 01:34 CET",
+    "planned_exit_time_cet": "2026-12-22 01:34 CET",
+    "duration_hours": 120,
+    "recommended_leverage": 6,
+    "stop_loss_price": 75.5,
+    "tp1_price": 81.0,
+    "tp2_price": 82.5,
+    "tp3_price": 84.0,
+    "suggested_chf_allocation": 800,
+    "expected_roas_multiple_base": 1.17,
+    "expected_roas_multiple_bull": 1.4,
+    "conviction_1_to_10": 4,
+    "legendary_playbook_applied": "L10 Marc Rich/Andrew Hall",
+    "catalyst_and_timing": "Conditional paper setup only: verify current executable quote and physical flows before entry; monitor weekly inventories and exit by scheduled time. Base and bull multiples assume full position exits at TP1 and TP3 respectively, ignoring costs.",
+    "historical_cycle_evidence": "Supplied slice reports five of five Dec 17–24 windows positive for WTI in 2021–2025, average +4.21%; small sample and some endpoints fall after Dec 24.",
+    "key_flaw_or_kill_risk": "Entry is a supplied snapshot, not a verified live executable price. Rising inventories or restored shipping can overwhelm disruption premium; 4.13% stop risks about 24.8% of allocated margin at 6x before gaps, financing and slippage."
+  },
+  "secondary_opportunity_or_warning": "No trade until live price and the latest EIA release are verified. Standard WTI futures contract size may exceed this budget; a suitably sized CFD has counterparty and gap risks."
+}

@@ -1,0 +1,38 @@
+{
+  "agent_id": "A33",
+  "agent_name": "Dmitri Petrov",
+  "model_used": "codex/gpt-6.1-terra",
+  "timestamp_cet": "2026-12-17 01:38 CET",
+  "market_regime_read": "The supplied slice shows extreme fear at 8 and BTC down 26.31% over 20 days, consistent with a fragile risk-off market. Exchange deposits warrant monitoring, but wallet transfers alone do not prove sales.",
+  "live_signals_and_sources": [
+    "Coinbase BTC-USD spot $44,361.74 at approximately 01:38 CET, December 17: https://api.coinbase.com/v2/prices/BTC-USD/spot",
+    "Lookonchain reports 8,410 BTC sent by Metaplanet to a Coinbase Prime deposit address on December 15; deposit is not proof of sale: https://lookonchain.com/token/bitcoin",
+    "Whale Alert recorded 121,501.5 BTC across 49 alerts on December 16; Strategy-linked transfers may reflect custody reshuffling, not selling: https://news.bitcoin.com/featured/strategy-shifts-1-18b-bitcoin-23-47b-moves-across-100-blocks/",
+    "Public Lookonchain channel mirror reports a possible 516.42 BTC to ETH swap across nine wallets; common ownership is unverified: https://telemoon.app/channel/lookonchainchannel/posts"
+  ],
+  "primary_trade_pitch": {
+    "title": "BTC defensive breakdown watch",
+    "ticker_or_pair": "BTC-USD",
+    "asset_class": "Crypto",
+    "direction": "SHORT",
+    "instrument": "BTC USD perpetual, indicative only; verify venue basis and quote",
+    "entry_price": 44361.74,
+    "entry_time_cet": "2026-12-17 01:38 CET",
+    "planned_exit_time_cet": "2026-12-21 01:38 CET",
+    "duration_hours": 96,
+    "recommended_leverage": 2,
+    "stop_loss_price": 47000.0,
+    "tp1_price": 42500.0,
+    "tp2_price": 40500.0,
+    "tp3_price": 39000.0,
+    "suggested_chf_allocation": 300,
+    "expected_roas_multiple_base": 1.09,
+    "expected_roas_multiple_bull": 1.24,
+    "conviction_1_to_10": 3,
+    "legendary_playbook_applied": "L03 Ed Thorp Signal Filter",
+    "catalyst_and_timing": "Conditional research scenario: monitor verified exchange flows and central-bank decisions; close by December 21. Spot quote is a reference, not an executable perpetual fill; returns are hypothetical before fees and funding.",
+    "historical_cycle_evidence": "Slice backtest: fear index <=10 produced a 3-day average BTC return of -0.09% over 47 samples and 51.1% positive outcomes; this offers little directional edge.",
+    "key_flaw_or_kill_risk": "Exchange inflows may be custody moves; a short squeeze or gap can exceed the 5.95% stop and create losses beyond the planned amount."
+  },
+  "secondary_opportunity_or_warning": "No verified directional whale edge supports an immediate leveraged trade; cash is preferable until independent confirmation. The slice calendar and historical backtest have not been independently validated."
+}

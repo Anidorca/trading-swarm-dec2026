@@ -1,0 +1,38 @@
+{
+  "agent_id": "A21",
+  "agent_name": "Devon 'Tape' Mercer",
+  "model_used": "codex/gpt-6.3-astra",
+  "timestamp_cet": "2026-12-17 01:37 CET",
+  "market_regime_read": "I favor a short on a failed rebound. Bitcoin has fallen 26.31% in 20 days, and seven straight Fear & Greed readings of 5–8 have yet to produce a sustained reversal. Early short liquidations make a squeeze above the prior high the main risk.",
+  "live_signals_and_sources": [
+    "Binance BTCUSDT perpetual last trade 44,356.60 USDT at 01:37:28 CET on Dec 17. This is the proposed limit, separate from the earlier spot quote. https://fapi.binance.com/fapi/v1/ticker/price?symbol=BTCUSDT",
+    "div05.json, Dec 17 at 01:30 CET. BTCUSDT spot $44,176.48, 24h range $42,507–$45,239.99, Fear & Greed 8, RSI(2) 17.01, ATR(14) 7.61%.",
+    "TFTC reported $250.8M in US spot BTC ETF outflows on Dec 15, the fourth straight outflow session. Dec 16 data were incomplete at review. https://www.tftc.io/bitcoin-etf-flows and https://bitcoinobservatory.net/en/bitcoin-etfs",
+    "RadarFlow recorded BTC at $44,151, $33.4M of net aggressive buying and $1.1M short versus $0.0M long liquidations from midnight to 00:25 CET Dec 17. This brief sample supports squeeze risk. https://radar-flow.app/today"
+  ],
+  "primary_trade_pitch": {
+    "title": "Fade a failed Bitcoin rebound",
+    "ticker_or_pair": "BTCUSDT",
+    "asset_class": "Crypto",
+    "direction": "SHORT",
+    "instrument": "BTCUSDT Perpetual Futures",
+    "entry_price": 44356.6,
+    "entry_time_cet": "2026-12-17 01:40 CET",
+    "planned_exit_time_cet": "2026-12-21 01:40 CET",
+    "duration_hours": 96,
+    "recommended_leverage": 3,
+    "stop_loss_price": 45700.0,
+    "tp1_price": 42550.0,
+    "tp2_price": 40900.0,
+    "tp3_price": 40000.0,
+    "suggested_chf_allocation": 500,
+    "expected_roas_multiple_base": 1.122,
+    "expected_roas_multiple_bull": 1.295,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L08 Connors / Niederhoffer requires RSI(2) below 12 for a washout long. At 17.01 the signal is absent. L04 PTJ reward to risk at TP2 is 2.57 to 1. Require at least 2.5 to 1.",
+    "catalyst_and_timing": "From 01:40 CET, require a 15-minute close below the entry and sell only a retest from below. Cancel if unfilled by 06:00 CET or if spot breaks $45,240 first. Watch Dec 17–18 central bank decisions for a retest of $42,507. Only hold for $40,900–$40,000 after an hourly close below that low. Exit by Dec 21 at 01:40 CET.",
+    "historical_cycle_evidence": "div05.json, 1,000-day BTC backtest with F&G <= 10. Across 43 seven-day observations the mean was -0.97%, median -1.73% and long win rate 41.9%. Three-day mean was -0.09% with 51.1% positive across 47 observations. Overlapping signals and the nearly flat three-day result limit confidence in a 96-hour short.",
+    "key_flaw_or_kill_risk": "Renewed ETF demand could force shorts to cover above the prior high. The stop is 3.03% away, inside one daily ATR. Estimated loss at the stop is CHF 45.43 on CHF 500 isolated margin before slippage, funding and fees."
+  },
+  "secondary_opportunity_or_warning": "Skip the short if the rebound holds above the prior high. Base and favorable multiples assume full exits at TP1 and TP3 respectively, before costs, and carry no probability weighting."
+}

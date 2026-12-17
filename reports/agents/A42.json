@@ -1,0 +1,40 @@
+{
+  "agent_id": "A42",
+  "agent_name": "Dr. Mei-Ling Zhou",
+  "model_used": "codex/gpt-6.2-astra",
+  "timestamp_cet": "2026-12-17 01:41 CET",
+  "market_regime_read": "The Fed decision was December 9, placing this setup in the second post-hike week. The December 16 S&P 500 rebound to 6,974.08 and continuing gold weakness favor a tactical gold short, with limited conviction given the split historical outcomes.",
+  "live_signals_and_sources": [
+    "Federal Reserve implementation note dates the decision to December 9. https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+    "AP reports the December 16 S&P 500 close at 6,974.08, up 1.2%. The division slice used the December 15 level of 6,893.46. https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
+    "GC=F last trade 3681.30 USD/oz at 2026-12-17 01:31 CET. The division slice shows gold down 3.19% over five sessions. https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=1d&interval=1m",
+    "Returns in percent from hike-day close to the fifth/tenth subsequent US trading-session close, in year order 2015, 2016, 2018, 2022. Gold futures: -0.80/-1.64, -2.60/-0.42, +2.01/+2.44, +0.37/+0.40. Futures settlement can precede the afternoon decision. https://finance.yahoo.com/quote/GC=F/history/",
+    "S&P 500: -0.42/-1.41, +0.53/-0.18, -0.72/+1.00, -2.93/-3.66. https://finance.yahoo.com/quote/%5EGSPC/history/",
+    "DXY: +0.48/+0.78, +1.00/+0.67, -0.58/-0.88, +0.38/+0.07. https://finance.yahoo.com/quote/DX-Y.NYB/history/"
+  ],
+  "primary_trade_pitch": {
+    "title": "Fade gold while the dollar holds its gains",
+    "ticker_or_pair": "GC=F",
+    "asset_class": "Metals",
+    "direction": "SHORT",
+    "instrument": "Fractional CFD tracking front-month COMEX gold futures, USD per troy ounce",
+    "entry_price": 3681.3,
+    "entry_time_cet": "2026-12-17 01:41 CET",
+    "planned_exit_time_cet": "2026-12-23 01:41 CET",
+    "duration_hours": 144,
+    "recommended_leverage": 5,
+    "stop_loss_price": 3736.5,
+    "tp1_price": 3644.5,
+    "tp2_price": 3607.7,
+    "tp3_price": 3552.5,
+    "suggested_chf_allocation": 400,
+    "expected_roas_multiple_base": 1.02,
+    "expected_roas_multiple_bull": 1.099,
+    "conviction_1_to_10": 4,
+    "legendary_playbook_applied": "L01 Druckenmiller Macro Analogs",
+    "catalyst_and_timing": "Short only on a broker-confirmed fill at the reference price or higher while DXY holds 106.30. Take 40%, 35%, and 25% off at the three targets and move the stop to entry after TP1. Base scenario assumes TP1 then breakeven; favorable scenario assumes all targets fill. Multiples exclude costs. Exit December 23 before holiday liquidity thins.",
+    "historical_cycle_evidence": "DXY was above its hike-day close in 3/4 cases at both five and ten sessions. Gold fell in only 2/4 at both horizons and rose between sessions five and ten in 3/4, so the short depends on current dollar strength.",
+    "key_flaw_or_kill_risk": "A drop below 106.30 in DXY invalidates the continuation thesis. A weekend gap can exceed the planned CHF 30 stop loss."
+  },
+  "secondary_opportunity_or_warning": "The slice’s December 16 hike date shifts the historical comparison by a week. A rising gold price alongside a firm dollar would also undermine the short."
+}

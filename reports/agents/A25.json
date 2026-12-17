@@ -1,0 +1,38 @@
+{
+  "agent_id": "A25",
+  "agent_name": "Clara Lindberg",
+  "model_used": "antigravity/gemini-4-hydrogen",
+  "timestamp_cet": "2026-12-17 01:36 CET",
+  "market_regime_read": "Macro liquidity is tightening after Chair Warsh's +25bp FOMC hike to 4.00%-4.25% pushed DXY >106.3 and drove Crypto Fear & Greed to 8 (Extreme Fear for 7 straight days). On-chain flows confirm the Dec 7-11 BTC ETF bounce (+$571M net) was a fake relief move: IBIT/FBTC flipped back to ~$250M-$293M/day post-Fed redemptions, spot ETH ETFs hit 11 straight outflow weeks (~$3.4B), and total stablecoin supply remains down from May's $313.8B peak to $278B-$282B.",
+  "live_signals_and_sources": [
+    "div05.json spot & quant: BTCUSDT at $44,176.48 (-26.31% 20d ROC, RSI14 27.53, RSI2 17.01, 7d/30d vol compression 0.43, Fear & Greed 8); COIN $86.57 (Z-score -2.18); MSTR $53.63 (RSI2 3.28).",
+    "Farside & SoSoValue (Dec 2026 ETF flows): Spot BTC ETFs snapped a 6-week outflow streak Dec 7-11 (+$571M led by FBTC +$606.1M, IBIT +$42.2M) before reversing into ~$250M-$293M/day post-FOMC outflows; spot ETH ETFs logged 11 consecutive outflow weeks (~$3.4B).",
+    "DeFiLlama Stablecoins (Dec 2026): Aggregate stablecoin mcap cooled to $278B-$282B vs $313.8B May 2026 peak (USDT ~$172B / 60-65% share; Solana stablecoins -$317M 7d to $12.8B), confirming no fresh minting wave yet.",
+    "DeFiLlama & Galaxy (Dec 3-5 Mathpocalypse): Hyperliquid maintained 100% uptime and top-tier perp fee revenue (~97% of fees fueling HYPE buybacks); Aave processed $750M+ in collateral liquidations with only $0.29 bad debt."
+  ],
+  "primary_trade_pitch": {
+    "title": "Post-OpEx BTC Liquidity Reflexivity Squeeze",
+    "ticker_or_pair": "BTCUSDT",
+    "asset_class": "Crypto",
+    "direction": "LONG",
+    "instrument": "Perp",
+    "entry_price": 44176.48,
+    "entry_time_cet": "2026-12-17 01:45 CET",
+    "planned_exit_time_cet": "2026-12-23 18:00 CET",
+    "duration_hours": 160,
+    "recommended_leverage": 4,
+    "stop_loss_price": 40900.0,
+    "tp1_price": 46385.0,
+    "tp2_price": 48150.0,
+    "tp3_price": 50400.0,
+    "suggested_chf_allocation": 700,
+    "expected_roas_multiple_base": 1.32,
+    "expected_roas_multiple_bull": 1.56,
+    "conviction_1_to_10": 7,
+    "legendary_playbook_applied": "L01 Druckenmiller Liquidity Reflexivity",
+    "catalyst_and_timing": "Enter at post-FOMC washout ahead of Thu BoE/ECB and Fri Dec 18 BoJ (~1.50% hike) + Q4 Triple Witching; extreme fear (8) and 7d/30d vol compression (0.43) set up a reflexive gamma-unpinning and tax-loss exhaustion squeeze during Dec 21-23 before the Dec 24 hard exit.",
+    "historical_cycle_evidence": "BTCUSDT sits at RSI(14) 27.53 and -26.31% 20d ROC with 0.43 7d/30d volatility compression; Dec 17-24 BTC seasonality is 50% win rate (2024: -7.04%, 2025: +1.65%) while S&P 500 Dec 17-24 holds an 80% win rate (+1.53% avg) supporting post-Triple-Witching stabilization.",
+    "key_flaw_or_kill_risk": "A hawkish BoJ surprise above 1.50% sparking a yen carry-trade unwind alongside >$300M/day sustained IBIT/FBTC outflows and stagnant USDT/USDC minting breaks the $42,507 24h low and triggers the $40,900 stop (-7.42% spot)."
+  },
+  "secondary_opportunity_or_warning": "Avoid ETHUSDT longs while spot ETH ETFs remain locked in an 11-week (~$3.4B) outflow bleed; wait for USDT/USDC supply to re-expand above $285B before rotating into DeFiLlama revenue/resilience leaders Hyperliquid and Aave."
+}

@@ -1,0 +1,39 @@
+{
+  "agent_id": "A37",
+  "agent_name": "Ethan Wu",
+  "model_used": "antigravity/claude-sonnet-5-5",
+  "timestamp_cet": "2026-12-17 01:45 CET",
+  "market_regime_read": "Hawkish Warsh FOMC hike (4.00-4.25%, 2027 dots 4.625%) with DXY >106 and Fear & Greed at 8 has crushed the S&P (-1.3% 1d, -5.0% 5d) and crypto, yet AI semis were the only leaders to explode through the rate shock: SMH +5.5%, MU +7.9% (near 1m high), AMD +9.3%, AVGO +3.1% (+14% 5d), NDX +2.0% vs SPX -1.3%. That divergence is classic Livermore leadership; the risk is that SMH is still 12.4% below its 50d SMA with ATR14 of 4.6%, so this is a violent relief/leader rotation, not a calm uptrend.",
+  "live_signals_and_sources": [
+    "div08.json spot: SMH 432.29 (+5.55% 1d, -0.80% 5d, 1m range 393.88-479.96), MU 801.79 (+7.88% 1d, +8.5% 5d, 1m high 811.11), AVGO 360.68 (+3.07% 1d, +14.0% 5d, 1m high 369.26), AMD 454.45 (+9.30% 1d), NVDA 123.28 (+3.41% 1d, -20.7% 1m, 30.7% below 50d SMA = laggard of the group)",
+    "div08.json quant: SMH RSI2 77.2, RSI14 45.3, 7d/30d vol compression 0.67; SMH Dec17-24 seasonality avg +2.44%, 80% win over 5 yrs (2021 +7.2, 2022 -4.24, 2023 +1.34, 2024 +0.56, 2025 +7.35)",
+    "div08.json calendar: BoE/ECB Dec 17, BoJ Dec 18 (~1.50% hike, USD/JPY >162 intervention watch), Q4 Triple Witching + NDX/SPX rebalance Dec 18, then Dec 21-24 post-OpEx gamma unpinning / Santa drift",
+    "Live web search (Dec 16 recap; nasdaq.com, kucoin.com, biggo.com, fool.com, beinsure.com): SOX/SMH +5-6% led the tape; MU led memory (+6-8%) on reported $8.5B Apple LPDDR5X US-made supply deal ahead of its earnings; reports US may allow more chip exports to China after Trump-Xi talks; Jabil guidance raise (data-center demand); short-covering from oversold chip drawdown; Nasdaq Comp ~+1.5%. Single-source-style web summary, treat the Apple deal and export headline as unconfirmed by me",
+    "Relative strength: NDX/SPX ratio 3.808 with NDX +2.0% vs SPX -1.3% on a day the Fed hiked; VIX -6.4% to 23.77 (off 40.03 high)"
+  ],
+  "primary_trade_pitch": {
+    "title": "Livermore AI-Semis Leader Rebound (SMH)",
+    "ticker_or_pair": "SMH",
+    "asset_class": "Equities",
+    "direction": "LONG",
+    "instrument": "Equity CFD / ETF",
+    "entry_price": 432.29,
+    "entry_time_cet": "2026-12-17 15:30 CET",
+    "planned_exit_time_cet": "2026-12-23 21:00 CET",
+    "duration_hours": 126,
+    "recommended_leverage": 4,
+    "stop_loss_price": 400.0,
+    "tp1_price": 450.0,
+    "tp2_price": 468.0,
+    "tp3_price": 479.9,
+    "suggested_chf_allocation": 850,
+    "expected_roas_multiple_base": 1.2,
+    "expected_roas_multiple_bull": 1.45,
+    "conviction_1_to_10": 7,
+    "legendary_playbook_applied": "L06 Jesse Livermore AI Leader",
+    "catalyst_and_timing": "Chip leaders caught a bid through a hawkish Fed hike (MU/AVGO near 1m highs, AMD +9%), driven by Apple-Micron memory deal headlines, China export hopes and short-covering. Enter at US open Dec 17 near the 432 print (re-check; skip if gapped above ~440), hold through BoJ/Triple Witching volatility with the 400 stop, and scale out at 450/468/479.9 (1m high) into the Dec 21-23 post-OpEx Santa drift; flatten before the Dec 24 half-day.",
+    "historical_cycle_evidence": "SMH Dec 17-24 window over 2021-2025: +7.2%, -4.24%, +1.34%, +0.56%, +7.35% = avg +2.44%, median +1.34%, 4/5 wins (80%); S&P 500 same window avg +1.53%, 80% win.",
+    "key_flaw_or_kill_risk": "Stop is 7.5% (30% of margin at 4x = ~255 CHF on 850 CHF), only ~1.6x ATR, and the TP2/SL reward is ~1.1:1 so edge relies on win rate. Failure modes: Dec 18 Triple Witching/BoJ-driven carry unwind or USD/JPY intervention dumps high-beta chips, hawkish-Fed/DXY>106 re-tightening reasserts, or the Apple/China export headlines prove thin and the 5.5% pop fully retraces (SMH still 12% below 50d SMA). Kill the trade on a close below 410 or a failure to hold 425 on Dec 18."
+  },
+  "secondary_opportunity_or_warning": "NVDA (123.28, -20.7% 1m, 30.7% below 50d SMA) is a laggard, not a Livermore leader: prefer MU/AVGO for strength but they are extended near 1m highs (chase risk). Avoid the leveraged SOXL-type 3x products into Triple Witching; the SMH +5.5% day has RSI2 at 77, so a pullback entry is better than chasing a gap-up."
+}

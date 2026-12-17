@@ -1,0 +1,38 @@
+{
+  "agent_id": "A28",
+  "agent_name": "Julian Vance",
+  "model_used": "antigravity/gemini-4-carbon",
+  "timestamp_cet": "2026-12-17 01:38 CET",
+  "market_regime_read": "Despite Chair Warsh's hawkish +25bps FOMC hike pinning Crypto Fear & Greed at Extreme Fear (8) and dragging BTC (-0.62%) and ETH (-1.65%) lower, AI-linked equities and crypto infrastructure are flashing textbook Livermore relative-strength divergence. Semiconductor proxies lead all Binance 24h gainers (SOXLBUSDT +23.62%, NVDABUSDT +5.57%), directly igniting rotation into liquid decentralized-AI leader TAO (+4.14% 24h) while Base L2 ($3.69B TVL) sustains AI-agent ecosystem stickiness.",
+  "live_signals_and_sources": [
+    "Relative-Strength Breakout (div06.json Binance Spot): TAOUSDT trades at $150.90 (+4.14% 24h, $10.71M quote vol) with +1.96% 5d ROC versus BTC's -7.28% 5d ROC and SOL's -4.96% 5d ROC.",
+    "AI Capex Cross-Asset Lead-In (div06.json Top Gainers): SOXLBUSDT (+23.62% on $44.31M vol) and NVDABUSDT (+5.57% on $48.70M vol) lead the board, dragging RENDER ($0.981, +1.66%) and FET ($0.081, +1.12%) green against a -3.63% global crypto market cap drop.",
+    "Qlib Volatility Compression (div06.json Quant): TAO exhibits a 7d/30d volatility squeeze ratio of 0.46 with RSI(14) at 36.44 and -19.76% distance to its 50-day SMA (~$187.81), leaving ample overhead mean-reversion room.",
+    "Dec 2026 AI Infrastructure & Base L2 Signals (Live Web + DeFiLlama/CoinGecko): Post-halving dTAO subnet scaling (3,600 TAO/day emissions, open-LLM subnet demand, and spot ETP filings) pairs with Base L2 holding $3.69B TVL (#4 chain) and Base AI-inference token Venice (VVV) ranking #5 on CoinGecko Trending."
+  ],
+  "primary_trade_pitch": {
+    "title": "Livermore AI-Leader Rotation Long on Bittensor (TAO)",
+    "ticker_or_pair": "TAOUSDT",
+    "asset_class": "Crypto",
+    "direction": "LONG",
+    "instrument": "Perpetual Futures",
+    "entry_price": 150.9,
+    "entry_time_cet": "2026-12-17 02:00 CET",
+    "planned_exit_time_cet": "2026-12-21 02:00 CET",
+    "duration_hours": 96,
+    "recommended_leverage": 4,
+    "stop_loss_price": 142.6,
+    "tp1_price": 163.5,
+    "tp2_price": 173.5,
+    "tp3_price": 188.5,
+    "suggested_chf_allocation": 600,
+    "expected_roas_multiple_base": 1.38,
+    "expected_roas_multiple_bull": 1.96,
+    "conviction_1_to_10": 8,
+    "legendary_playbook_applied": "L06 Jesse Livermore",
+    "catalyst_and_timing": "AI semis (SOXL/NVDA) have already shrugged off the FOMC shock, and TAO is the #1 liquid crypto AI leader (+4.14% 24h, 3x the volume of FET+RENDER combined) coiled inside a 0.46 7d/30d volatility squeeze. Entering at $150.90 ahead of Friday's Q4 Triple Witching gamma unpinning captures the weekend/Monday tech-beta catch-up while hard-exiting at 96h (Dec 21 02:00 CET) before pre-Christmas liquidity dries up.",
+    "historical_cycle_evidence": "BTC Extreme Fear <=10 backtest (n=47) shows 3-day forward win rate inflecting to 51.1% (best +11.29%) versus 7-day deterioration to 41.9% (-1.73% median), while TAO Dec 17-24 full-week seasonality averaged -5.79% (2024: -3.00%, 2025: -8.58%)—mandating a strict 96-hour tactical exit on Dec 21 rather than holding to Dec 24.",
+    "key_flaw_or_kill_risk": "A hawkish BoJ hike (~1.50%) or USD/JPY >162 intervention shock on Dec 18 triggering an indiscriminate global carry-trade liquidation that drags BTC below $42,500 and sweeps TAO's post-FOMC $144.40 low into our $142.60 hard stop (-5.50% underlying / -22.0% sleeve risk)."
+  },
+  "secondary_opportunity_or_warning": "Monitor Base L2 AI-agent and inference leaders (VIRTUAL and CoinGecko #5 trending Venice VVV) plus RENDERUSDT ($0.981, +1.66%) on enterprise H100/H200 subnet onboarding, but avoid leveraged longs on thinner-book FETUSDT ($0.081) until BoJ Friday event risk clears. Hard-close all AI perp beta by Dec 21-22 CET to dodge TAO's historically negative late-December holiday bleed (-5.79% avg Dec 17-24)."
+}

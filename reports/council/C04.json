@@ -1,0 +1,208 @@
+{
+  "council_id": "C04",
+  "name": "Sofia Delgado-Reyes",
+  "model_used": "claudeAgent/claude-opus-5-5",
+  "opening_statement": "The highest X-multiple on 5,000 CHF over 1-7 days comes from putting the risk budget into three or four of the strongest catalysts, not spreading it across 22 ideas: Friday's BoJ break (T01), AI-leader reflexivity (T03) and Brent's war-risk seasonal (T04). These trades have clean stops, reward-to-risk of about 2.5:1 or better, and a dated trigger inside the window. I'm vetoing everything that is dead money (TLT and EURUSD at 1.08x, the S&P long built on stale Dec 15 data), can't be executed from Switzerland (the Polymarket trade, blocked and on a stale quote), or looks like a rug (VTHO after +19.9% with no verified OI). I'm also vetoing negative-convexity short-vol, since it sells the BoJ tail instead of owning it. My book uses 85% of the CHF 1,000 posted capital for about CHF 4,300 gross exposure and about CHF 95 total stop risk, which fits the A50 caps. That leaves 15% in reserve to add Turtle-style to winners after TP1, because the convexity comes from adding to what works, not from leverage on the losers.",
+  "votes": [
+    {
+      "trade_id": "T01",
+      "vote": "APPROVE",
+      "score_1_to_10": 8,
+      "recommended_leverage": 8,
+      "recommended_weight_pct": 26,
+      "critique": "This is the cleanest convex catalyst on the board: RSI2 95.6 exhaustion at 162.13 into Friday's BoJ decision, with the MoF intervention tail just above, a 0.68% stop and 2.57:1 to TP2. Caveat: a 96-99% hike is already priced (Polymarket's 84.5% is stale), so the hike alone won't pay. The edge is hawkish Ueda guidance or intervention, and that tail is exactly what you want to own. At 8x the stop costs about CHF 14, which is very capital-efficient for a 1.4x moonshot.",
+      "condition_or_exit_adjustment": "Run 8x on 260 CHF margin (2,080 notional). If A50's 5x cap binds, keep the same 2,080 notional at 5x with 416 CHF margin; the CHF at stop is identical. Bank 40% at TP1 160.90 on the BoJ print and move the stop to breakeven. Trail the rest toward TP3 157.66 on any MoF headline. Exit immediately if Ueda signals a long pause and USDJPY reclaims 162.50."
+    },
+    {
+      "trade_id": "T02",
+      "vote": "APPROVE",
+      "score_1_to_10": 6,
+      "recommended_leverage": 6,
+      "recommended_weight_pct": 8,
+      "critique": "This is a useful second expression of dollar exhaustion: RSI2 94.8, Z +1.89, an 80% Dec 17-24 short win rate and 2.35:1 reward-to-risk, plus a natural long-CHF fit for a franc-based account. Upside is modest (1.25x base, 1.48x moonshot), and it is correlated with T01's USD leg, so it stays a satellite. The SNB jawboning tail caps how far it can run.",
+      "condition_or_exit_adjustment": "Treat it as part of T01's USD cluster for stop accounting (combined stop about CHF 18). Take TP1 0.8628 in full if T01 is already stopped, and move the stop to breakeven after the ECB on Dec 17."
+    },
+    {
+      "trade_id": "T03",
+      "vote": "APPROVE",
+      "score_1_to_10": 8,
+      "recommended_leverage": 4.5,
+      "recommended_weight_pct": 18,
+      "critique": "Buy the strongest leader: NVDA confirmed a capitulation floor at $118.25 with a +3.41% anti-FOMC reversal while the rest of the tape bled. It has 2.62:1 to TP2, a 4.71% stop, a 1.83x moonshot, and +7.5% median Dec 17-24 seasonality. This is the most explosive clean-stop equity setup in the brief. The real hazard is Micron's report tonight at 22:30 CET plus Friday's BoJ and triple witching, which together create double gap risk on a CFD stop.",
+      "condition_or_exit_adjustment": "Split entry: 50% at the Dec 17 15:30 CET open and 50% after the MU print on Dec 18, only if NVDA holds above $120. Margin 180 CHF at 4.5x (810 notional) keeps the stop near CHF 38, inside the CHF 50 AI/crypto cluster cap together with T06. Scale out 40/35/25 at TP1/TP2/TP3 and pyramid from reserve above $131.24."
+    },
+    {
+      "trade_id": "T04",
+      "vote": "APPROVE",
+      "score_1_to_10": 8,
+      "recommended_leverage": 3.5,
+      "recommended_weight_pct": 18,
+      "critique": "This combines geopolitical convexity with the best seasonal in the dataset: Brent was up in 5 of 5 Dec 17-24 windows (+4.28% average), lags WTI's +3.51% bounce, and sits just above its $82.60 1m low. It has a 2.52:1 reward-to-risk and a 1.81x moonshot if Hormuz tanker risk reprices. It is clearly better than T13 as the oil expression. The risk is a weekend US-Iran de-escalation headline that gaps through the stop.",
+      "condition_or_exit_adjustment": "Run 3.5x on 180 CHF (630 notional, about CHF 20.5 at stop). Before the Friday Dec 18 close, either bank TP1 $88.10 on half or tighten the stop to $83.40, so the weekend gap risk is pre-funded. Use the Feb contract (no expiry roll). Hard exit Dec 23 14:00 CET."
+    },
+    {
+      "trade_id": "T05",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "This shorts a market that is already down 26% in 20 days with Fear & Greed at 5-8 for seven straight days. It has the lowest conviction in the brief (4.0), a 1.2x base ROAS and a 1.36x moonshot. A short-squeeze above the prior high hits a 4% stop inside one ATR. Weak ROAS combined with pain-trade exposure.",
+      "condition_or_exit_adjustment": "Revisit only as a breakdown short after a daily close below $42,378 with the stop above $44,200. Never use it as a 'failed rebound' fade at extreme fear."
+    },
+    {
+      "trade_id": "T06",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 2,
+      "recommended_weight_pct": 7,
+      "critique": "This is the Livermore leader of crypto AI: +4.14% on the day BTC and ETH bled, three times the volume of FET and RENDER combined, coiled in a 0.46 volatility squeeze. It carries the board's 2.0x moonshot and 2.72:1 to TP2. Against it: one supporter only, a bad seasonal print (0% win, -5.79%, thin sample) and 8% ATR. That earns a convex satellite lottery ticket, not a core position.",
+      "condition_or_exit_adjustment": "2x on 70 CHF (stop about CHF 7.7), sharing the AI/crypto cluster budget with T03. Use a 72h time stop because the 3-day F&G backtest beats 7-day. Pyramid only on a reclaim of $163.50 TP1, and cut on any loss of $146 after BoJ."
+    },
+    {
+      "trade_id": "T07",
+      "vote": "REJECT",
+      "score_1_to_10": 6,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The thesis is solid (2.57:1, a yen-carry unwind if BoJ is hawkish), but it duplicates the BoJ bet in T01 with a wider 1.6% stop, index gap risk on the Ueda presser and no hedge credit under A50. USDJPY is the purer and cheaper expression of the same catalyst, so this trade would just double the cluster's risk.",
+      "condition_or_exit_adjustment": "Swap in for T01 only if USDJPY spread or financing is worse at the broker, and never run both together."
+    },
+    {
+      "trade_id": "T08",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "This is a microcap funding-squeeze story after +19.9% in 24h, with OI up 200% that its own authors admit is unverified, an empty quant snapshot and a 1.96:1 reward-to-risk on a 7.33% stop. That fits the DexScreener-style wash trap the forensic layer just quarantined. The 2.03x moonshot isn't real if the exit liquidity isn't.",
+      "condition_or_exit_adjustment": "No trade. 650 CHF of isolated margin on VTHO is a direct breach of the cluster and rug rules."
+    },
+    {
+      "trade_id": "T09",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The entry is built on stale data: the 6893 entry and RSI2 3.71 are from the Dec 15 close, while the live Dec 16 close was 6974, so the panic signal is mostly spent. At 1.04:1 to TP2 and a 1.11x base ROAS it is the definition of dead money.",
+      "condition_or_exit_adjustment": "Re-underwrite only on a fresh RSI2 below 5 from a live close. Otherwise express equity beta through T03."
+    },
+    {
+      "trade_id": "T10",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "A 1.08x base and 1.15x moonshot after a post-ECB confirmation wait is the timid FX fade I'm not here for. It also fights a fresh Turtle-style DXY breakout, so most of the move is gone by the time the confirmation arrives.",
+      "condition_or_exit_adjustment": "None. The dollar-exhaustion view is already better expressed through T01 and T02."
+    },
+    {
+      "trade_id": "T11",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "SOL is the laggard and 2.48:1 looks attractive, but shorting RSI2 11.2 at Fear & Greed 8 with the tightest volatility coil on the board (0.27) is selling into a squeeze. It also nets against my TAO long inside the same no-hedge-credit cluster, so it burns stop budget for negative convexity.",
+      "condition_or_exit_adjustment": "Revisit only on a 4h close below $52.00 with the stop above $54.50, after BoJ."
+    },
+    {
+      "trade_id": "T12",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "A 2x miner ETP after a -19.6% five-day flush with 2.02:1 has real snapback potential if BoJ dents the dollar. But the 8.43% stop on a daily-reset ETP, the volatility decay and the empty quant snapshot mean about CHF 10 of stop buys only a 1.48x moonshot. It doesn't earn a slot from the CHF 100 total stop budget.",
+      "condition_or_exit_adjustment": "Reserve candidate: fund from the 15% reserve only if T01 hits TP1 (dollar breaking) and GC=F holds $3,600."
+    },
+    {
+      "trade_id": "T13",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The 5/5 seasonal is real, but this is the same oil cluster as T04 at half the payoff (1.33:1 against 2.52:1) and with a wider 4.38% stop. Running both doubles one exposure with no extra edge.",
+      "condition_or_exit_adjustment": "Use only as a substitute for T04 if the broker lacks Brent; then cap at 3.5x and apply the same weekend stop-tightening rule."
+    },
+    {
+      "trade_id": "T14",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 2,
+      "recommended_weight_pct": 8,
+      "critique": "A true Taleb tail: Henry Hub is decoupling upward on physical winter demand and has the board's biggest right-tail seasonal (+19.3% in 2024, 80% win rate), with a 2.04x moonshot and a same-day EIA catalyst. It has already run +25.9% in a month (Z +1.47) and storage is +4.6% over the 5-year average, so size it as convexity, not conviction.",
+      "condition_or_exit_adjustment": "Enter after today's 16:30 CET EIA print, only on a draw of 43 Bcf or more. 2x on 80 CHF (stop about CHF 10.6). Bank half at TP1 $4.16 and let the rest ride the weekend GFS/ECMWF runs toward TP3 $4.95 with the stop at breakeven."
+    },
+    {
+      "trade_id": "T15",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "TLT at a 1.08x base and 1.16x moonshot, conditional on borrow, with 1.38:1 and a thesis built on a misdated FOMC, is dead money. A flight-to-quality bid on a BoJ shock hits this exactly when the rest of the book is stressed.",
+      "condition_or_exit_adjustment": "None."
+    },
+    {
+      "trade_id": "T16",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The 2.62:1 and 1.88x moonshot are tempting, but ETH is the laggard. ETH/BTC is weak, the seasonal is -3.12% and RSI2 17 is not a washout. Momentum money buys the leader (TAO, NVDA), not the mean-reversion hope, and the AI/crypto cluster has only CHF 50 of stop budget.",
+      "condition_or_exit_adjustment": "Swap in for T06 only if ETH reclaims $1,468 (TP1) on rising volume while TAO fails $146."
+    },
+    {
+      "trade_id": "T17",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "This deliberately exits at 03:30 CET, before the BoJ, so it gives up the one catalyst that creates convexity. For its first 26 hours it is long JPY-carry, directly offsetting my T01 short. It has a decent panic signal (RSI2 8, Z -2.39) but no reason to own it here.",
+      "condition_or_exit_adjustment": "None. It conflicts with T01 and A50 gives no hedge credit."
+    },
+    {
+      "trade_id": "T18",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "It can't be executed: Polymarket is ISP-blocked in Switzerland and the direct API timed out. The 0.845 entry is stale against 96-99% on Kalshi and in swaps, so the 'arb' doesn't exist. Even taking the numbers at face value it offers a 1.11x base and 0.79:1 reward-to-risk with a 17% stop.",
+      "condition_or_exit_adjustment": "None. The BoJ view is better owned through T01's FX convexity."
+    },
+    {
+      "trade_id": "T19",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "I like silver as a beta break, but this setup is a counter-trend ratio bet 14% below the 50-day SMA with a 6.6% stop for 1.08:1 to TP2. That is poor risk-reward for a 1.41x moonshot, and silver's 2x beta works against you if the dollar keeps running.",
+      "condition_or_exit_adjustment": "Flip to a momentum entry: buy only a reclaim of $43.50 after BoJ with the stop at $41.60, which roughly doubles the reward-to-risk. Fund from the 15% reserve."
+    },
+    {
+      "trade_id": "T20",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Shorting UVXY into a BoJ decision plus triple witching is classic negative convexity: you collect small gains and risk a VVIX spike, with a 13.8% stop on a product that can gap 30%. A 1.25:1 reward-to-risk doesn't pay for selling the exact tail a Spitznagel book should own.",
+      "condition_or_exit_adjustment": "Acceptable only as the defined-risk Dec 24 bear put spread, with the debit at or below CHF 25, entered after the BoJ print."
+    },
+    {
+      "trade_id": "T21",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "BTC is the laggard in a 50%-seasonal window, with three opposing agents, a 7.42% stop and only 1.21:1 to TP2. The reflexivity story needs ETF inflows that aren't showing up, and the AI/crypto cluster budget is better spent on NVDA and TAO.",
+      "condition_or_exit_adjustment": "Revisit only on a reclaim of $46,385 with positive ETF flow prints, with the stop at $44,000."
+    },
+    {
+      "trade_id": "T22",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The right sector but the wrong ticket: SMH duplicates the NVDA leader trade with a 7.47% stop for 1.11:1, and it carries the full Micron gap risk tonight. T03 gives more than twice the payoff on the same theme.",
+      "condition_or_exit_adjustment": "Use only as a substitute for T03 if NVDA CFDs are unavailable, at 3x with the stop raised to $415 after a clean MU print."
+    }
+  ],
+  "top_3_picks": ["T03", "T01", "T04"],
+  "hardest_veto": "T18 — it can't be executed: Polymarket is ISP-blocked in Switzerland and the API timed out, and the 0.845 'discount' is a stale quote against 96-99% real pricing. The supposed arb is a phantom with 0.79:1 reward-to-risk and a 1.11x ceiling, the opposite of convexity."
+}

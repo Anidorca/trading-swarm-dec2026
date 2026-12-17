@@ -1,0 +1,40 @@
+{
+  "agent_id": "A23",
+  "agent_name": "Mateo Silva",
+  "model_used": "claudeAgent/claude-sonnet-5-5",
+  "timestamp_cet": "2026-12-17 01:45 CET",
+  "market_regime_read": "Risk-off after the hawkish FOMC hike: F&G is 8, BTC is -26% over 20 days, and SOL (-24% over 20 days) has made lower daily highs since 13 Dec. TAO is the relative-strength leader (+2% over 5 days against SOL -5% and SUI -9%), while SOL is the major L1 to short on the line of least resistance, despite being short-term oversold.",
+  "live_signals_and_sources": [
+    "Binance futures, about 01:40 CET: SOL mark 54.42, funding +0.0011%/8h; 16 Dec range 52.91-56.20; daily highs fell from 58.70 (13 Dec) to 56.20 (16 Dec).",
+    "Binance futures: TAO 151.06, range high 160.17 on 14 Dec; SUI 0.5269 with funding -0.0154%/8h; BTC 44,404.",
+    "Slice: SOL RSI2 11.21, RSI14 27.9, 7d/30d volatility 0.27, ATR14 7.97%, 50-day SMA distance -25.95%.",
+    "US spot SOL ETFs: about +0.5M USD on 14 Dec, but -14.1M USD net over the prior five sessions (https://www.tokenpost.com/news/investing/75045).",
+    "SOL printed about 52.00 on 4 Dec, its lowest since Nov 2023, per search results (https://invezz.com/news/2026/12/02/solana-price-faces-a-december-curse-could-sol-crash-below-50/ and related coverage; exact source page not verified).",
+    "TAO: about 1,000 TAO/day burn and a post-quantum consensus key change due 17 Dec (https://www.tokenpost.com/news/technology/76934). No December Sui or Hyperliquid flow data was found."
+  ],
+  "primary_trade_pitch": {
+    "title": "SOL Pivot-Break Short",
+    "ticker_or_pair": "SOLUSDT",
+    "asset_class": "Crypto",
+    "direction": "SHORT",
+    "instrument": "Perpetual Futures",
+    "entry_price": 54.40,
+    "entry_time_cet": "2026-12-17 01:45 CET",
+    "planned_exit_time_cet": "2026-12-21 01:45 CET",
+    "duration_hours": 96,
+    "recommended_leverage": 4,
+    "stop_loss_price": 57.00,
+    "tp1_price": 51.00,
+    "tp2_price": 48.00,
+    "tp3_price": 45.50,
+    "suggested_chf_allocation": 700,
+    "expected_roas_multiple_base": 1.25,
+    "expected_roas_multiple_bull": 1.43,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L06 Jesse Livermore",
+    "catalyst_and_timing": "Short the weak tape before ECB/BoE on 17 Dec and BoJ plus Triple Witching on 18 Dec. Add nothing unless 52.00 breaks. Scale out 40/35/25% at TP1/TP2/TP3, move the stop to breakeven after TP1, and close by 21 Dec 01:45 CET before any post-OpEx Santa drift. Stop is 4.8% away (about 19% of margin, about 133 CHF before fees and slippage). Base multiple is return on margin if the whole position exits at TP1; bull is all three tiers filled.",
+    "historical_cycle_evidence": "SOL 17-24 Dec: 2024 -11.68%, 2025 -0.60%; 0 of 2 up years, average -6.14% (only 2 samples). BTC 7-day forward with F&G <=10: 41.9% win rate, average -0.97%, median -1.73% (43 samples).",
+    "key_flaw_or_kill_risk": "Short squeeze from oversold: RSI2 11.21 is a Connors long signal, the volatility squeeze can resolve upward, and the 57.00 stop is inside one daily ATR (7.97%), so noise or a BoJ relief rally can stop it out. A weekend gap can slip the stop."
+  },
+  "secondary_opportunity_or_warning": "TAO leads, but its 17-24 Dec record is 0 of 2 (average -5.79%), so buy it only on a daily close above 160.20. Do not short SUI here: RSI2 is 1.53 and negative funding shows shorts are already paying."
+}

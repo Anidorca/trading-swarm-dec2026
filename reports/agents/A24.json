@@ -1,0 +1,37 @@
+{
+  "agent_id": "A24",
+  "agent_name": "Vikram Kapoor",
+  "model_used": "codex/gpt-6.2-sol",
+  "timestamp_cet": "2026-12-17 01:36 CET",
+  "market_regime_read": "The 01:30 CET division snapshot put Fear & Greed at 8, with NEAR down 3.431%, SOL down 1.701% and BTC down 0.623% while ENA and ZEC gained 6.563% and 5.389%. VTHO showed relative strength in the live perp tape, but a fresh selloff in the majors could overwhelm the funding carry.",
+  "live_signals_and_sources": [
+    "Binance USD-M 24h ticker at 01:36 CET showed VTHOUSDT last at 0.0003556 USDT, up 10.229% on 81.02 million USDT of quote turnover. https://fapi.binance.com/fapi/v1/ticker/24hr?symbol=VTHOUSDT",
+    "Binance premium index at 01:36 CET showed a published funding rate of -0.508609% ahead of the 05:00 CET settlement. Mark 0.00035599 versus index 0.00036272 implied a 1.86% discount. https://fapi.binance.com/fapi/v1/premiumIndex?symbol=VTHOUSDT",
+    "Binance 4h open-interest history showed 8.273 billion VTHO open at 01:00 CET, up 200.65% in 24 hours and 8.89% below the prior day's 13:00 CET reading. Aggregate OI measures outstanding contracts on both sides. https://fapi.binance.com/futures/data/openInterestHist?symbol=VTHOUSDT&period=4h&limit=7"
+  ],
+  "primary_trade_pitch": {
+    "title": "VTHO funding squeeze",
+    "ticker_or_pair": "VTHOUSDT",
+    "asset_class": "Crypto",
+    "direction": "LONG",
+    "instrument": "Perpetual Futures",
+    "entry_price": 0.0003556,
+    "entry_time_cet": "2026-12-17 01:36 CET",
+    "planned_exit_time_cet": "2026-12-20 01:36 CET",
+    "duration_hours": 72,
+    "recommended_leverage": 4,
+    "stop_loss_price": 0.000339,
+    "tp1_price": 0.00037,
+    "tp2_price": 0.0003867,
+    "tp3_price": 0.0004578,
+    "suggested_chf_allocation": 650,
+    "expected_roas_multiple_base": 1.35,
+    "expected_roas_multiple_bull": 2.15,
+    "conviction_1_to_10": 6,
+    "legendary_playbook_applied": "L03 Ed Thorp Funding Edge",
+    "catalyst_and_timing": "The 05:00 CET funding settlement is the first catalyst. A rising price alongside falling OI and a narrowing discount would support the short-covering thesis. Use 650 CHF of isolated margin and close by the 72-hour deadline. The base and bull multiples are gross margin values at TP2 and TP3 before funding, fees and slippage.",
+    "historical_cycle_evidence": "Binance's prior 24-hour positioning cycle lifted VTHO open interest from 2,751,719,837 to 8,272,911,692 units (+200.65%) through 01:00 CET on Dec 17. The available sample contains no verified multi-cycle squeeze win rate.",
+    "key_flaw_or_kill_risk": "The discount can close through a falling index while funding resets. The stop is 4.67% below entry, implying about 121 CHF loss at a clean fill before costs. A gap or thin book can increase the loss."
+  },
+  "secondary_opportunity_or_warning": "ARKUSDT showed -0.381173% displayed funding and 67.87 million USDT in 24-hour turnover. Its open interest fell 5.65% in 24 hours, so wait for positioning to rebuild before treating it as a second squeeze candidate."
+}

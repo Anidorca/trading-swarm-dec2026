@@ -1,0 +1,38 @@
+{
+  "agent_id": "A19",
+  "agent_name": "Svenja Lindholm",
+  "model_used": "antigravity/gemini-4-carbon",
+  "timestamp_cet": "2026-12-17 01:35 CET",
+  "market_regime_read": "Chair Warsh's hawkish +25bps FOMC hike (4.00%-4.25%) and DXY >106.3 surge crushed macro beta into Extreme Fear (8), yet Henry Hub Natural Gas (NG=F $3.93, +2.03% 1d, +7.73% 5d, +25.88% 1m) decoupled upward on physical winter tightness. Critically depleted European storage (<60% full in mid-December, ~20 percentage points below the 5-year average ahead of the Jan 1, 2027 EU Russian LNG ban) is pulling record ~20.5 Bcf/d US LNG feedgas, creating an asymmetric right-tail powder keg beneath NG=F ahead of Thursday's EIA draw and weekend weather runs.",
+  "live_signals_and_sources": [
+    "Slice div04.json (2026-12-17 01:30 CET): NG=F trading at $3.93 (+7.73% 5d, +22.51% 20d ROC, Z-score +1.47, RSI14 65.2, ATR14 5.31%), coiled 4.1% below its 1-month high of $4.10 while crude and metals slumped on FOMC USD strength.",
+    "EIA Weekly Natural Gas Storage & Consensus (eia.gov / Investing.com, Dec 17, 2026): Today's 16:30 CET report for week ending Dec 11 expects an accelerated -43 to -50 Bcf withdrawal (nearly double prior week's -23 Bcf draw from 3,811 Bcf working gas, +4.6% vs 5-yr avg of 3,642 Bcf).",
+    "US LNG & Weather Outlook (NGI / TradingNews, Dec 17, 2026): Record US LNG export feedgas near ~20.5 Bcf/d anchors a hard physical floor against ~114 Bcf/d domestic output, leaving front-month futures hyper-convex to late-December/January El Nino polar-vortex cold revisions.",
+    "EU GIE AGSI+ / ENTSOG Winter Tracker (Dec 2026): European UGS entered winter at a multi-year low (~72% on Oct 1) and dropped below 60% by mid-December (Germany mid-40%s, TTF ~EUR 70/MWh), forcing relentless transatlantic LNG competition ahead of the Jan 1, 2027 Russian LNG phase-out."
+  ],
+  "primary_trade_pitch": {
+    "title": "Henry Hub $4.10 Winter Breakout & Transatlantic LNG Squeeze",
+    "ticker_or_pair": "NG=F",
+    "asset_class": "Energy",
+    "direction": "LONG",
+    "instrument": "Natural Gas CFD",
+    "entry_price": 3.93,
+    "entry_time_cet": "2026-12-17 02:00 CET",
+    "planned_exit_time_cet": "2026-12-21 18:00 CET",
+    "duration_hours": 112,
+    "recommended_leverage": 4,
+    "stop_loss_price": 3.67,
+    "tp1_price": 4.16,
+    "tp2_price": 4.36,
+    "tp3_price": 4.95,
+    "suggested_chf_allocation": 650,
+    "expected_roas_multiple_base": 1.44,
+    "expected_roas_multiple_bull": 2.04,
+    "conviction_1_to_10": 8,
+    "legendary_playbook_applied": "L07 Taleb Asymmetric Tail",
+    "catalyst_and_timing": "Enter NG=F at $3.93 in overnight Globex ahead of European gas desk open (08:00 CET) and Thursday's 16:30 CET EIA storage draw (-43 to -50 Bcf consensus), holding across the Friday-to-Monday GFS/ECMWF late-December/January weather model updates where a breakout above $4.10 forces CTA/short-covering gamma air-pockets; exit Monday Dec 21 at 18:00 CET after midday 12z US weather runs before holiday liquidity thins.",
+    "historical_cycle_evidence": "NG=F Dec 17-24 5-year seasonality (2021-2025) posts an 80.0% win rate with +5.38% mean (+5.42% median) return and explosive right-tail winter bursts of +19.29% in 2024 and +10.03% in 2021 (worst -9.72% in 2022).",
+    "key_flaw_or_kill_risk": "US underground storage still holds a +4.6% surplus over the 5-year average (3,811 vs 3,642 Bcf) with ~114 Bcf/d output; a sub-38 Bcf EIA draw today combined with warmer weekend GFS/ECMWF HDD revisions would reject $4.10 resistance and trigger our hard -6.62% stop at $3.67 (-26.5% sleeve loss at 4x)."
+  },
+  "secondary_opportunity_or_warning": "Avoid substituting 2x ETF BOIL ($18.86) for multi-day holds—severe daily volatility drag and futures contango bled BOIL to just +3.97% over 1m while spot NG=F surged +25.88%. Only deploy unlevered intraday BOIL calls on a confirmed >$4.12 hourly close, and monitor European TTF (~EUR 70/MWh) for an even sharper squeeze if late-December Northwest Europe wind/temperature forecasts deteriorate."
+}

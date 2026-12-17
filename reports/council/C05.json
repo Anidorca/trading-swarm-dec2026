@@ -1,0 +1,212 @@
+{
+  "council_id": "C05",
+  "name": "Viktor Novak",
+  "model_used": "codex/gpt-6.2-astra",
+  "opening_statement": "For December 17–24, four desks have offered me the same yen trade, and every one of them needs the Bank of Japan to surprise people who already expect a hike. I would sooner own Brent when a refiner has to replace a delayed cargo, or Henry Hub when a cold revision forces utilities to draw more gas than dealers expected. Until the physical bids appear, cash can wait through another five-year seasonal pitch.",
+  "votes": [
+    {
+      "trade_id": "T01",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Four desks want to buy yen ahead of a hike the brief says swaps already price at 93–95%. USD/JPY rose in four of the five comparison weeks, and the 2022 policy shock is a poor analogue for a well-telegraphed move.",
+      "condition_or_exit_adjustment": "Reassess after the decision only if guidance lifts the expected rate path and the yen holds its initial gain."
+    },
+    {
+      "trade_id": "T02",
+      "vote": "APPROVE",
+      "score_1_to_10": 6,
+      "recommended_leverage": 2,
+      "recommended_weight_pct": 3,
+      "critique": "The Fed decision was December 9, so a fresh dollar shock cannot justify this entry. The franc has a second source of demand if European sovereign spreads widen, and USD/CHF fell in four of the five sample weeks.",
+      "condition_or_exit_adjustment": "Require widening French–German yield spreads and a failed USD/CHF rally through 0.8727 after the ECB press conference. Keep 0.8805 as the stop and skip a materially worse fill."
+    },
+    {
+      "trade_id": "T03",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "NVDA has already bounced 3.41%, leaving the next buyer to take Micron earnings risk for a sector rally already under way. The proposed 4.71% stop is inside NVDA’s 5.80% daily ATR and offers little protection against an overnight gap.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T04",
+      "vote": "APPROVE",
+      "score_1_to_10": 8,
+      "recommended_leverage": 2,
+      "recommended_weight_pct": 4,
+      "critique": "A refiner short a Gulf cargo may have to bid for a replacement even while financial buyers are selling crude. A tanker incident becomes a Brent trade when prompt barrels command a higher premium, and five positive Decembers alone cannot establish that premium.",
+      "condition_or_exit_adjustment": "Require fresh evidence of delayed loadings and a strengthening front-month Brent spread near the proposed entry. Exit on restored loadings or 82.10, and close before the weekend."
+    },
+    {
+      "trade_id": "T05",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The failed-retest rule gives the BTC seller a defensible entry after a 26% slide. At the consolidated prices the second target pays 2.18 times stop risk, below the proposal’s own 2.5 minimum, and a 4% stop is barely half a daily ATR.",
+      "condition_or_exit_adjustment": "Let the 06:00 CET entry deadline expire without a qualifying retest and payoff."
+    },
+    {
+      "trade_id": "T06",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "TAO leading a weak crypto tape merits attention, but one day of turnover cannot establish durable demand for the token. A buyer chasing 4.14% strength takes 8.04% daily ATR against a 5.50% stop, while the seasonal sample averaged a loss.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T07",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Selling the Nikkei adds another bet on the yen carry unwind behind T01. The brief’s 2022 surprise drove a 3.05% fall, yet the average comparison week was almost flat and a widely anticipated hike gives exporters room for a relief rally.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T08",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "VTHO has already risen nearly 20% in a day, and the two accounts disagree on whether open interest expansion was verified. A long can collect funding and still lose on price if spot falls toward the discounted perpetual, especially when depth disappears at the stop.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T09",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The 6,893.46 entry and RSI of 3.71 belong to December 15. At the brief’s next close of 6,974.08 the unchanged second target offers roughly 130 points against 283 to the stop, so a late buyer pays away most of the rebound.",
+      "condition_or_exit_adjustment": "Require a new oversold signal and rebuild the levels from the same timestamp."
+    },
+    {
+      "trade_id": "T10",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Waiting for the ECB press conference improves the entry discipline, but the cited RSI below 10 setup has not fired at 10.61. The 0.59% stop sits inside a daily ATR and the long repeats the short-dollar exposure of T02 without its separate franc catalyst.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T11",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The proposal sells SOL at 54.31 before the 52 pivot breaks, after a 24% decline in twenty days. Two losing December windows offer little basis for taking squeeze risk with RSI at 11 and a stop inside one daily ATR.",
+      "condition_or_exit_adjustment": "Reassess only after a break and failed retest of 52, subject to the shared crypto loss budget."
+    },
+    {
+      "trade_id": "T12",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "A five-day fall of nearly 20% in NUGT puts the rebound buyer on the other side of a real liquidation, but the cited seasonal evidence measures bullion. Miners carry equity and operating risk, daily leverage changes the multi-day payoff, and the proposed catalyst uses the stale 84.5% BoJ quote.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T13",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "WTI’s five winning weeks include one that gained only 0.03% before costs. A second crude long doubles exposure to restored shipping, while the proposed second target pays only 1.33 times stop risk and the February contract needs its own executable quote.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T14",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 1,
+      "recommended_weight_pct": 3,
+      "critique": "A gas utility drawing down storage on a cold forecast has a reason to buy prompt gas regardless of the dollar. The brief also shows a 4.6% storage surplus and a 26% monthly rally, so a routine winter withdrawal is already expensive to chase.",
+      "condition_or_exit_adjustment": "Require a draw exceeding the brief’s 50 Bcf upper estimate, colder forecast revisions and a fill near 3.93. Keep the 3.6698 stop and exit before the weekend model runs."
+    },
+    {
+      "trade_id": "T15",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "A short in long Treasuries needs a fresh rise in long yields a week after the Fed decision. At 81.64 the second target offers only 1.38 times stop risk before borrow, while a growth scare could pull long yields down even with policy rates high.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T16",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "ETH can outperform BTC while both fall, leaving the outright ETH perpetual buyer with a loss on a correct relative-value call. ETH’s comparison windows averaged −3.12%, and the brief offers no convergence trigger to compensate for taking outright market risk.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T17",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Buying AUD/JPY near its monthly low is a credible way to fade crowded yen demand. The second target is roughly four and a half daily ATRs away in a 26-hour holding period, and the proposed 03:30 exit touches the earliest decision estimate in the brief.",
+      "condition_or_exit_adjustment": "Reconsider with a confirmed reversal above the entry and a firm exit on December 17 ahead of the Tokyo decision session."
+    },
+    {
+      "trade_id": "T18",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The brief’s Swiss venue check found an ISP block and an API timeout, leaving no executable 0.845 offer. Higher odds elsewhere supply neither a fill nor a locked-in offset, and holding YES to a losing resolution costs the full premium.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T19",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The gold/silver ratio can fall through cheaper gold while an outright silver buyer loses money. The reported 1.08 times stop risk at the second target leaves little margin for that outcome, and four positive seasonal weeks say little about industrial demand today.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T20",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The short relies on the stale December 15 equity panic reading after UVXY has already fallen 5.46%. Spot VIX seasonality cannot price the futures exposure or an overnight jump through 25.60, and the alternative put spread supplies neither strikes nor a debit.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T21",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Three opposing desks make the BTC long unpopular in this room, but equity expiry alone buys no spot bitcoin. At the proposed levels the second target pays only 1.21 times stop risk and the cited fear sample has a negative seven-day median.",
+      "condition_or_exit_adjustment": ""
+    },
+    {
+      "trade_id": "T22",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "A buyer at 432.29 pays for semiconductor leadership before Micron has delivered the earnings that could sustain it. The proposed 850 CHF margin at four times leverage risks about 254 CHF at the stop, already above the entire portfolio loss budget before a gap.",
+      "condition_or_exit_adjustment": ""
+    }
+  ],
+  "top_3_picks": [
+    "T04",
+    "T14",
+    "T02"
+  ],
+  "hardest_veto": "T18 — The 0.845 offer was stale and the Swiss access check failed, so the quoted discount could not be bought and no offset was locked in."
+}

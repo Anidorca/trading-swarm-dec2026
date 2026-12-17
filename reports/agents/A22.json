@@ -1,0 +1,39 @@
+{
+  "agent_id": "A22",
+  "agent_name": "Yuki Tanaka",
+  "model_used": "antigravity/gemini-4-neon",
+  "timestamp_cet": "2026-12-17 01:37 CET",
+  "market_regime_read": "Post-hawkish Warsh FOMC (+25bps to 4.00%-4.25%, 2027 dot 4.625%), crypto sits in acute Extreme Fear (F&G=8, up from 5) as DXY surges to +2.34 sigma (RSI2=89.19) and total crypto mcap slides -3.63% to $1.657T. ETH/BTC has compressed to 0.03089 with ETH dominance dipping just below 10% (9.98%) amid choppy US spot ETH ETF outflows (~$10.5B-$10.7B cumulative) and staking exit queues, yet ETH has quietly outperformed BTC by +834 bps over 20d (-17.97% vs -26.31%) while ecosystem beta ENAUSDT leads Binance gainers (+6.56%). The tape is coiled in a classic pre-BoJ/Triple-Witching volatility squeeze (ETH 7d/30d=0.58) primed for a post-Dec 18 cross-asset mean-reversion snapback once FX/equity event risk clears.",
+  "live_signals_and_sources": [
+    "div05.json spot & quant (2026-12-17 01:30 CET): ETHUSDT $1,364.75 (-1.645% 24h, 24h low $1,304.55, vol $500.8M), RSI(14)=29.96, RSI(2)=17.36, 20d Z-score=-1.10, BB %B=0.22, dist_sma50=-23.42%, 7d/30d vol squeeze=0.58; 20d ROC -17.97% outperforms BTCUSDT -26.31% by +834 bps.",
+    "div05.json cross-asset & sentiment: Crypto F&G=8 (Extreme Fear, recovering off 5); ETH dominance=9.98% vs BTC=53.13% (ETH/BTC=0.03089); DXY stretched to +2.34 sigma (RSI2=89.19, 80% Dec 17-24 drop rate) while S&P 500 sits at -2.08 sigma (RSI2=3.71, 80% Dec 17-24 win rate, avg +1.53%).",
+    "div05.json lead-lag divergence: ENAUSDT surged +6.563% to $0.1023 ($32.97M Binance vol, #2 top gainer) alongside AVAX (+3.26%) and TAO (+4.14%) while ETH lagged -1.65%—a Medallion cross-asset beta lead signal.",
+    "Web search (CoinGabbar/CryptoTicker/FinanceFeeds, Dec 2026): US spot ETH ETF flows remain choppy/outflow-dominant (~$10.5B-$10.7B cumulative net inflows; sporadic ~$14M inflow days offset by ETHA/FETH redemptions) alongside heavy validator staking exit queues capping immediate upside.",
+    "Web search (CoinMarketCap/Binance/CoinDesk, Dec 2026): L2 governance tokens remain structurally heavy—ARB ~$0.096-$0.10 (RSI ~32 despite crossing $500B cumulative Uniswap vol as fees accrue to ETH) and OP ~$0.058-$0.062 (unlock overhang ahead of Jan 11, 2027 Lagoon hard fork); ENA ~$0.097-$0.102 remains below USDe's $7.5B buyback trigger; AAVE shows relative blue-chip resilience at $85-$87."
+  ],
+  "primary_trade_pitch": {
+    "title": "ETH Post-FOMC Cross-Asset Stat-Arb Mean Reversion",
+    "ticker_or_pair": "ETHUSDT",
+    "asset_class": "Crypto",
+    "direction": "LONG",
+    "instrument": "Perpetual Futures",
+    "entry_price": 1364.75,
+    "entry_time_cet": "2026-12-17 02:00 CET",
+    "planned_exit_time_cet": "2026-12-23 02:00 CET",
+    "duration_hours": 144,
+    "recommended_leverage": 4,
+    "stop_loss_price": 1292.0,
+    "tp1_price": 1468.0,
+    "tp2_price": 1555.0,
+    "tp3_price": 1665.0,
+    "suggested_chf_allocation": 600,
+    "expected_roas_multiple_base": 1.35,
+    "expected_roas_multiple_bull": 1.88,
+    "conviction_1_to_10": 7,
+    "legendary_playbook_applied": "L02 Jim Simons Stat-Arb",
+    "catalyst_and_timing": "Enter at $1,364.75 into post-FOMC Extreme Fear exhaustion (ETH RSI14=29.96, Z=-1.10, vol squeeze 0.58) with a hard stop at $1,292 (-5.33%, safely beneath the $1,304.55 24h washout low and well inside 60/4=15% liquidation cap). Scale out 40%/35%/25% across TP1-TP3 as BoE/ECB (Dec 17) and BoJ/Q4 Triple Witching (Dec 18) clear, triggering DXY mean reversion from +2.34 sigma, S&P gamma unpinning, and ETH catch-up to leading DeFi beta (ENA +6.56%); hard time-stop exit Dec 23 02:00 CET ahead of Dec 24 illiquidity.",
+    "historical_cycle_evidence": "In div05.json backtests (2021-2025), Dec 17-24 shows an 80% win rate for S&P 500 (avg +1.53%) and an 80% pullback rate for DXY (avg -0.24%, 4 of 5 years negative), while BTC F&G<=10 historically shifts from negative 1d drift (42.9% win) to positive median 3d mean reversion (51.1% win, best +11.29%) and ETH rallied +4.02% in Dec 17-24, 2025 after stabilizing.",
+    "key_flaw_or_kill_risk": "A hawkish Dec 18 BoJ hike above 1.50% sparking a violent JPY carry unwind (USD/JPY collapse from >162) or accelerated spot ETH ETF redemptions + staking unbond liquidations could mirror Dec 2024's -10.27% ETH Dec 17-24 drawdown and sweep the $1,292 stop."
+  },
+  "secondary_opportunity_or_warning": "Avoid leveraged longs in L2 governance tokens ARB (~$0.098) and OP (~$0.060), where gas value still accrues to ETH and OP faces looming supply unlocks ahead of the Jan 11 Lagoon fork; instead, if ENA's +6.56% spike stalls with USDe still below its $7.5B buyback threshold, a market-neutral Long AAVE ($85-$87) / Short OP or tactical ENA fade offers cleaner DeFi-vs-L2 relative value."
+}

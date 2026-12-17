@@ -1,0 +1,3211 @@
+{
+  "computed_utc": "2026-12-17T00:29:08.726828+00:00",
+  "assets": {
+    "^TNX": {
+      "last_date": "2026-12-16",
+      "price": 4.895,
+      "roc_5d_pct": -0.85,
+      "roc_20d_pct": -4.08,
+      "rsi2": 69.43,
+      "rsi14": 43.39,
+      "atr14": 0.070857,
+      "atr14_pct": 1.45,
+      "zscore_20d": -0.79,
+      "bb_pct_b": 0.3,
+      "sma20": 4.95685,
+      "sma50": 5.01534,
+      "sma200": 4.67663,
+      "dist_sma50_pct": -2.4,
+      "dist_sma200_pct": 4.67,
+      "donchian_20_high": 5.152,
+      "donchian_20_low": 4.801,
+      "vol7_ann_pct": 11.6,
+      "vol30_ann_pct": 18.5,
+      "vol_compression_7v30": 0.63,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 3.21,
+        "median_ret_pct": 4.7,
+        "win_rate_pct": 60.0,
+        "best_pct": 7.79,
+        "worst_pct": -1.72,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 5.63
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 7.79
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": -1.72
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 4.7
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.36
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.63)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "^N225": {
+      "last_date": "2026-12-17",
+      "price": 58794.628906,
+      "roc_5d_pct": -0.94,
+      "roc_20d_pct": -0.11,
+      "rsi2": 62.28,
+      "rsi14": 46.09,
+      "atr14": 1327.319754,
+      "atr14_pct": 2.26,
+      "zscore_20d": -0.22,
+      "bb_pct_b": 0.44,
+      "sma20": 59071.567187,
+      "sma50": 61935.402109,
+      "sma200": 62599.04082,
+      "dist_sma50_pct": -5.07,
+      "dist_sma200_pct": -6.08,
+      "donchian_20_high": 62157.839844,
+      "donchian_20_low": 56436.648438,
+      "vol7_ann_pct": 27.9,
+      "vol30_ann_pct": 36.1,
+      "vol_compression_7v30": 0.77,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 0.03,
+        "median_ret_pct": 0.83,
+        "win_rate_pct": 60.0,
+        "best_pct": 1.68,
+        "worst_pct": -3.05,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-24",
+            "ret_pct": 0.83
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-26",
+            "ret_pct": -3.05
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-25",
+            "ret_pct": 1.51
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.83
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.68
+          }
+        ]
+      },
+      "legendary_triggers": [],
+      "quant_opportunity_score": 50.0
+    },
+    "USDJPY=X": {
+      "last_date": "2026-12-17",
+      "price": 162.134003,
+      "roc_5d_pct": 0.65,
+      "roc_20d_pct": 1.73,
+      "rsi2": 95.57,
+      "rsi14": 71.93,
+      "atr14": 0.800789,
+      "atr14_pct": 0.49,
+      "zscore_20d": 1.71,
+      "bb_pct_b": 0.93,
+      "sma20": 160.41795,
+      "sma50": 159.14942,
+      "sma200": 159.25011,
+      "dist_sma50_pct": 1.88,
+      "dist_sma200_pct": 1.81,
+      "donchian_20_high": 162.190002,
+      "donchian_20_low": 158.544998,
+      "vol7_ann_pct": 2.1,
+      "vol30_ann_pct": 4.4,
+      "vol_compression_7v30": 0.47,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 0.15,
+        "median_ret_pct": 0.7,
+        "win_rate_pct": 80.0,
+        "best_pct": 2.0,
+        "worst_pct": -2.85,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-24",
+            "ret_pct": 0.7
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-26",
+            "ret_pct": -2.85
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-25",
+            "ret_pct": 0.02
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 2.0
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 0.9
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L04/L08 Overbought Exhaustion (RSI2=95.57)",
+        "L02 Simons Stat-Arb Z-Score Stretch (1.71\u03c3)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.47)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 0.15%)"
+      ],
+      "quant_opportunity_score": 82.0
+    },
+    "^NDX": {
+      "last_date": "2026-12-16",
+      "price": 26252.681641,
+      "roc_5d_pct": -2.23,
+      "roc_20d_pct": -2.77,
+      "rsi2": 68.65,
+      "rsi14": 44.06,
+      "atr14": 589.748884,
+      "atr14_pct": 2.25,
+      "zscore_20d": -0.48,
+      "bb_pct_b": 0.38,
+      "sma20": 26554.137695,
+      "sma50": 28002.505039,
+      "sma200": 28214.274355,
+      "dist_sma50_pct": -6.25,
+      "dist_sma200_pct": -6.95,
+      "donchian_20_high": 27749.349609,
+      "donchian_20_low": 24910.480469,
+      "vol7_ann_pct": 26.9,
+      "vol30_ann_pct": 40.8,
+      "vol_compression_7v30": 0.66,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.31,
+        "median_ret_pct": 0.89,
+        "win_rate_pct": 60.0,
+        "best_pct": 4.85,
+        "worst_pct": -2.36,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 4.85
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -2.36
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.89
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.92
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 4.09
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.66)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "^SSMI": {
+      "last_date": "2026-12-15",
+      "price": 14753.219727,
+      "roc_5d_pct": -2.49,
+      "roc_20d_pct": -1.49,
+      "rsi2": 0.62,
+      "rsi14": 43.78,
+      "atr14": 131.159459,
+      "atr14_pct": 0.89,
+      "zscore_20d": -0.84,
+      "bb_pct_b": 0.29,
+      "sma20": 14904.486865,
+      "sma50": 14709.770937,
+      "sma200": 13953.374067,
+      "dist_sma50_pct": 0.3,
+      "dist_sma200_pct": 5.73,
+      "donchian_20_high": 15230.740234,
+      "donchian_20_low": 14535.480469,
+      "vol7_ann_pct": 6.9,
+      "vol30_ann_pct": 12.7,
+      "vol_compression_7v30": 0.54,
+      "seasonality_dec17_24": {
+        "years": 4,
+        "avg_ret_pct": 0.03,
+        "median_ret_pct": 0.12,
+        "win_rate_pct": 50.0,
+        "best_pct": 1.19,
+        "worst_pct": -1.29,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 1.19
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.61
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-27",
+            "ret_pct": -0.37
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-27",
+            "ret_pct": -1.29
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (0.62)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.54)"
+      ],
+      "quant_opportunity_score": 78.0
+    },
+    "DX-Y.NYB": {
+      "last_date": "2026-12-16",
+      "price": 106.585999,
+      "roc_5d_pct": 1.85,
+      "roc_20d_pct": 2.99,
+      "rsi2": 89.19,
+      "rsi14": 75.22,
+      "atr14": 0.612142,
+      "atr14_pct": 0.57,
+      "zscore_20d": 2.34,
+      "bb_pct_b": 1.08,
+      "sma20": 104.7353,
+      "sma50": 103.22272,
+      "sma200": 100.63133,
+      "dist_sma50_pct": 3.26,
+      "dist_sma200_pct": 5.92,
+      "donchian_20_high": 106.110001,
+      "donchian_20_low": 103.360001,
+      "vol7_ann_pct": 7.0,
+      "vol30_ann_pct": 6.0,
+      "vol_compression_7v30": 1.17,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": -0.24,
+        "median_ret_pct": -0.5,
+        "win_rate_pct": 20.0,
+        "best_pct": 1.22,
+        "worst_pct": -1.01,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": -0.5
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -0.52
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": -1.01
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 1.22
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.4
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L04/L08 Overbought Exhaustion (RSI2=89.19)",
+        "L05 Turtle 20d Donchian LONG Breakout",
+        "L02 Simons Stat-Arb Z-Score Stretch (2.34\u03c3)",
+        "L02 Dec 17-24 Seasonality (20.0% win, avg -0.24%)"
+      ],
+      "quant_opportunity_score": 86.0
+    },
+    "^VIX": {
+      "last_date": "2026-12-16",
+      "price": 23.77,
+      "roc_5d_pct": 14.66,
+      "roc_20d_pct": -3.22,
+      "rsi2": 34.87,
+      "rsi14": 51.58,
+      "atr14": 3.380715,
+      "atr14_pct": 14.22,
+      "zscore_20d": -0.12,
+      "bb_pct_b": 0.47,
+      "sma20": 24.251,
+      "sma50": 21.1926,
+      "sma200": 18.90015,
+      "dist_sma50_pct": 12.16,
+      "dist_sma200_pct": 25.77,
+      "donchian_20_high": 40.029999,
+      "donchian_20_low": 15.39,
+      "vol7_ann_pct": 187.4,
+      "vol30_ann_pct": 279.1,
+      "vol_compression_7v30": 0.67,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": -10.33,
+        "median_ret_pct": -10.08,
+        "win_rate_pct": 20.0,
+        "best_pct": 3.42,
+        "worst_pct": -23.55,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": -18.03
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -3.43
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 3.42
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -10.08
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -23.55
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.67)",
+        "L02 Dec 17-24 Seasonality (20.0% win, avg -10.33%)"
+      ],
+      "quant_opportunity_score": 70.0
+    },
+    "^RUT": {
+      "last_date": "2026-12-16",
+      "price": 2606.770996,
+      "roc_5d_pct": -4.68,
+      "roc_20d_pct": -3.52,
+      "rsi2": 41.77,
+      "rsi14": 36.29,
+      "atr14": 40.807739,
+      "atr14_pct": 1.57,
+      "zscore_20d": -1.4,
+      "bb_pct_b": 0.15,
+      "sma20": 2694.952063,
+      "sma50": 2750.819824,
+      "sma200": 2817.468602,
+      "dist_sma50_pct": -5.24,
+      "dist_sma200_pct": -7.48,
+      "donchian_20_high": 2791.600098,
+      "donchian_20_low": 2577.090088,
+      "vol7_ann_pct": 19.2,
+      "vol30_ann_pct": 26.7,
+      "vol_compression_7v30": 0.72,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.52,
+        "median_ret_pct": 2.24,
+        "win_rate_pct": 80.0,
+        "best_pct": 4.03,
+        "worst_pct": -3.18,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 4.03
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.63
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 3.87
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -3.18
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 2.24
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.72)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.52%)"
+      ],
+      "quant_opportunity_score": 70.0
+    },
+    "^GDAXI": {
+      "last_date": "2026-12-15",
+      "price": 25141.769531,
+      "roc_5d_pct": -2.4,
+      "roc_20d_pct": -3.47,
+      "rsi2": 9.74,
+      "rsi14": 41.92,
+      "atr14": 321.032645,
+      "atr14_pct": 1.28,
+      "zscore_20d": -0.9,
+      "bb_pct_b": 0.27,
+      "sma20": 25456.730078,
+      "sma50": 25644.655273,
+      "sma200": 25051.710332,
+      "dist_sma50_pct": -1.96,
+      "dist_sma200_pct": 0.36,
+      "donchian_20_high": 26440.609375,
+      "donchian_20_low": 24698.220703,
+      "vol7_ann_pct": 11.6,
+      "vol30_ann_pct": 19.8,
+      "vol_compression_7v30": 0.58,
+      "seasonality_dec17_24": {
+        "years": 4,
+        "avg_ret_pct": 0.4,
+        "median_ret_pct": 0.46,
+        "win_rate_pct": 75.0,
+        "best_pct": 1.95,
+        "worst_pct": -1.29,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 1.95
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.37
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-27",
+            "ret_pct": 0.55
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-27",
+            "ret_pct": -1.29
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (9.74)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.58)",
+        "L02 Dec 17-24 Seasonality (75.0% win, avg 0.4%)"
+      ],
+      "quant_opportunity_score": 88.0
+    },
+    "^GSPC": {
+      "last_date": "2026-12-15",
+      "price": 6893.459961,
+      "roc_5d_pct": -5.01,
+      "roc_20d_pct": -7.05,
+      "rsi2": 3.71,
+      "rsi14": 31.02,
+      "atr14": 117.746408,
+      "atr14_pct": 1.71,
+      "zscore_20d": -2.08,
+      "bb_pct_b": -0.02,
+      "sma20": 7212.530957,
+      "sma50": 7477.303584,
+      "sma200": 7374.638662,
+      "dist_sma50_pct": -7.81,
+      "dist_sma200_pct": -6.52,
+      "donchian_20_high": 7515.600098,
+      "donchian_20_low": 6882.660156,
+      "vol7_ann_pct": 17.3,
+      "vol30_ann_pct": 27.6,
+      "vol_compression_7v30": 0.63,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.53,
+        "median_ret_pct": 0.72,
+        "win_rate_pct": 80.0,
+        "best_pct": 3.69,
+        "worst_pct": -0.17,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 3.69
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.3
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.72
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.17
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 3.13
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (3.71)",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.08\u03c3)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.63)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.53%)"
+      ],
+      "quant_opportunity_score": 99
+    },
+    "AUDJPY=X": {
+      "last_date": "2026-12-17",
+      "price": 103.696999,
+      "roc_5d_pct": -2.48,
+      "roc_20d_pct": -3.07,
+      "rsi2": 8.04,
+      "rsi14": 29.84,
+      "atr14": 1.047356,
+      "atr14_pct": 1.01,
+      "zscore_20d": -2.39,
+      "bb_pct_b": -0.1,
+      "sma20": 105.5428,
+      "sma50": 108.11296,
+      "sma200": 111.419811,
+      "dist_sma50_pct": -4.08,
+      "dist_sma200_pct": -6.93,
+      "donchian_20_high": 107.412003,
+      "donchian_20_low": 103.410004,
+      "vol7_ann_pct": 10.2,
+      "vol30_ann_pct": 8.6,
+      "vol_compression_7v30": 1.19,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 0.56,
+        "median_ret_pct": 1.51,
+        "win_rate_pct": 60.0,
+        "best_pct": 1.92,
+        "worst_pct": -2.04,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-24",
+            "ret_pct": 1.51
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-26",
+            "ret_pct": -2.04
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-25",
+            "ret_pct": 1.58
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.17
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.92
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (8.04)",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.39\u03c3)"
+      ],
+      "quant_opportunity_score": 80.0
+    },
+    "GC=F": {
+      "last_date": "2026-12-17",
+      "price": 3680.5,
+      "roc_5d_pct": -3.19,
+      "roc_20d_pct": -4.75,
+      "rsi2": 24.95,
+      "rsi14": 41.54,
+      "atr14": 108.450003,
+      "atr14_pct": 2.95,
+      "zscore_20d": -0.14,
+      "bb_pct_b": 0.47,
+      "sma20": 3692.005005,
+      "sma50": 3912.047998,
+      "sma200": 4325.753998,
+      "dist_sma50_pct": -5.92,
+      "dist_sma200_pct": -14.92,
+      "donchian_20_high": 3894.0,
+      "donchian_20_low": 3425.199951,
+      "vol7_ann_pct": 16.3,
+      "vol30_ann_pct": 30.2,
+      "vol_compression_7v30": 0.54,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.0,
+        "median_ret_pct": 1.41,
+        "win_rate_pct": 80.0,
+        "best_pct": 2.95,
+        "worst_pct": -1.0,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 0.22
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 1.41
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 1.44
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -1.0
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 2.95
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.54)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.0%)"
+      ],
+      "quant_opportunity_score": 70.0
+    },
+    "SI=F": {
+      "last_date": "2026-12-17",
+      "price": 42.665001,
+      "roc_5d_pct": -6.16,
+      "roc_20d_pct": -9.78,
+      "rsi2": 42.68,
+      "rsi14": 39.46,
+      "atr14": 1.849429,
+      "atr14_pct": 4.33,
+      "zscore_20d": -0.47,
+      "bb_pct_b": 0.38,
+      "sma20": 43.42965,
+      "sma50": 49.71436,
+      "sma200": 64.18715,
+      "dist_sma50_pct": -14.18,
+      "dist_sma200_pct": -33.53,
+      "donchian_20_high": 47.615002,
+      "donchian_20_low": 40.051998,
+      "vol7_ann_pct": 35.4,
+      "vol30_ann_pct": 53.7,
+      "vol_compression_7v30": 0.66,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 2.62,
+        "median_ret_pct": 2.1,
+        "win_rate_pct": 80.0,
+        "best_pct": 7.24,
+        "worst_pct": -1.96,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 2.1
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 4.39
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 1.31
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -1.96
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 7.24
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.66)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 2.62%)"
+      ],
+      "quant_opportunity_score": 70.0
+    },
+    "USDCHF=X": {
+      "last_date": "2026-12-17",
+      "price": 0.87264,
+      "roc_5d_pct": 2.25,
+      "roc_20d_pct": 3.46,
+      "rsi2": 94.83,
+      "rsi14": 76.77,
+      "atr14": 0.007302,
+      "atr14_pct": 0.84,
+      "zscore_20d": 1.89,
+      "bb_pct_b": 0.97,
+      "sma20": 0.850214,
+      "sma50": 0.836673,
+      "sma200": 0.810369,
+      "dist_sma50_pct": 4.3,
+      "dist_sma200_pct": 7.68,
+      "donchian_20_high": 0.87325,
+      "donchian_20_low": 0.82858,
+      "vol7_ann_pct": 8.3,
+      "vol30_ann_pct": 6.7,
+      "vol_compression_7v30": 1.23,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": -0.49,
+        "median_ret_pct": -0.18,
+        "win_rate_pct": 20.0,
+        "best_pct": 0.5,
+        "worst_pct": -1.79,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-24",
+            "ret_pct": -0.03
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-26",
+            "ret_pct": -0.18
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-25",
+            "ret_pct": -1.79
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 0.5
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.97
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L04/L08 Overbought Exhaustion (RSI2=94.83)",
+        "L02 Simons Stat-Arb Z-Score Stretch (1.89\u03c3)",
+        "L02 Dec 17-24 Seasonality (20.0% win, avg -0.49%)"
+      ],
+      "quant_opportunity_score": 72.0
+    },
+    "CL=F": {
+      "last_date": "2026-12-17",
+      "price": 78.75,
+      "roc_5d_pct": -3.98,
+      "roc_20d_pct": -8.44,
+      "rsi2": 67.25,
+      "rsi14": 38.9,
+      "atr14": 3.015,
+      "atr14_pct": 3.83,
+      "zscore_20d": -1.17,
+      "bb_pct_b": 0.21,
+      "sma20": 82.004501,
+      "sma50": 89.6086,
+      "sma200": 89.6517,
+      "dist_sma50_pct": -12.12,
+      "dist_sma200_pct": -12.16,
+      "donchian_20_high": 88.089996,
+      "donchian_20_low": 75.57,
+      "vol7_ann_pct": 41.7,
+      "vol30_ann_pct": 44.3,
+      "vol_compression_7v30": 0.94,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 4.21,
+        "median_ret_pct": 4.31,
+        "win_rate_pct": 100.0,
+        "best_pct": 6.65,
+        "worst_pct": 0.03,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 6.65
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 5.77
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 4.28
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 0.03
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 4.31
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L02 Dec 17-24 Seasonality (100.0% win, avg 4.21%)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "HG=F": {
+      "last_date": "2026-12-17",
+      "price": 5.347,
+      "roc_5d_pct": -4.15,
+      "roc_20d_pct": -10.53,
+      "rsi2": 66.14,
+      "rsi14": 36.44,
+      "atr14": 0.13125,
+      "atr14_pct": 2.45,
+      "zscore_20d": -1.07,
+      "bb_pct_b": 0.23,
+      "sma20": 5.47955,
+      "sma50": 6.05053,
+      "sma200": 6.190438,
+      "dist_sma50_pct": -11.63,
+      "dist_sma200_pct": -13.62,
+      "donchian_20_high": 5.9795,
+      "donchian_20_low": 5.191,
+      "vol7_ann_pct": 26.6,
+      "vol30_ann_pct": 31.3,
+      "vol_compression_7v30": 0.85,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.62,
+        "median_ret_pct": 1.33,
+        "win_rate_pct": 80.0,
+        "best_pct": 4.06,
+        "worst_pct": -1.03,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 4.06
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 1.33
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 1.23
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -1.03
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 2.52
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.62%)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "EURUSD=X": {
+      "last_date": "2026-12-17",
+      "price": 1.067464,
+      "roc_5d_pct": -2.0,
+      "roc_20d_pct": -2.71,
+      "rsi2": 10.61,
+      "rsi14": 25.99,
+      "atr14": 0.007473,
+      "atr14_pct": 0.7,
+      "zscore_20d": -2.2,
+      "bb_pct_b": -0.05,
+      "sma20": 1.086306,
+      "sma50": 1.104254,
+      "sma200": 1.142398,
+      "dist_sma50_pct": -3.33,
+      "dist_sma200_pct": -6.56,
+      "donchian_20_high": 1.1012,
+      "donchian_20_low": 1.067327,
+      "vol7_ann_pct": 8.2,
+      "vol30_ann_pct": 6.3,
+      "vol_compression_7v30": 1.3,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 0.25,
+        "median_ret_pct": 0.39,
+        "win_rate_pct": 60.0,
+        "best_pct": 1.21,
+        "worst_pct": -1.06,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-24",
+            "ret_pct": -0.06
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-26",
+            "ret_pct": 0.78
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-25",
+            "ret_pct": 1.21
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -1.06
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 0.39
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (10.61)",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.2\u03c3)"
+      ],
+      "quant_opportunity_score": 80.0
+    },
+    "BZ=F": {
+      "last_date": "2026-12-17",
+      "price": 84.870003,
+      "roc_5d_pct": -5.38,
+      "roc_20d_pct": -8.88,
+      "rsi2": 53.18,
+      "rsi14": 33.7,
+      "atr14": 3.041429,
+      "atr14_pct": 3.58,
+      "zscore_20d": -1.59,
+      "bb_pct_b": 0.1,
+      "sma20": 90.789,
+      "sma50": 98.948,
+      "sma200": 96.2587,
+      "dist_sma50_pct": -14.23,
+      "dist_sma200_pct": -11.83,
+      "donchian_20_high": 98.0,
+      "donchian_20_low": 82.599998,
+      "vol7_ann_pct": 38.9,
+      "vol30_ann_pct": 44.1,
+      "vol_compression_7v30": 0.88,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 4.28,
+        "median_ret_pct": 4.29,
+        "win_rate_pct": 100.0,
+        "best_pct": 6.91,
+        "worst_pct": 0.53,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 6.91
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 5.68
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 4.0
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 0.53
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 4.29
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L02 Dec 17-24 Seasonality (100.0% win, avg 4.28%)"
+      ],
+      "quant_opportunity_score": 72.0
+    },
+    "NG=F": {
+      "last_date": "2026-12-17",
+      "price": 3.93,
+      "roc_5d_pct": 7.73,
+      "roc_20d_pct": 22.51,
+      "rsi2": 65.8,
+      "rsi14": 65.2,
+      "atr14": 0.208643,
+      "atr14_pct": 5.31,
+      "zscore_20d": 1.47,
+      "bb_pct_b": 0.87,
+      "sma20": 3.56895,
+      "sma50": 3.24934,
+      "sma200": 3.013085,
+      "dist_sma50_pct": 20.95,
+      "dist_sma200_pct": 30.43,
+      "donchian_20_high": 4.1,
+      "donchian_20_low": 3.053,
+      "vol7_ann_pct": 54.2,
+      "vol30_ann_pct": 57.9,
+      "vol_compression_7v30": 0.94,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 5.38,
+        "median_ret_pct": 5.42,
+        "win_rate_pct": 80.0,
+        "best_pct": 19.29,
+        "worst_pct": -9.72,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 10.03
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -9.72
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 1.88
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 19.29
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 5.42
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 5.38%)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "NVDA": {
+      "last_date": "2026-12-16",
+      "price": 123.279999,
+      "roc_5d_pct": -7.18,
+      "roc_20d_pct": -20.7,
+      "rsi2": 53.91,
+      "rsi14": 32.94,
+      "atr14": 7.150713,
+      "atr14_pct": 5.8,
+      "zscore_20d": -1.25,
+      "bb_pct_b": 0.19,
+      "sma20": 140.289001,
+      "sma50": 177.917602,
+      "sma200": 199.3668,
+      "dist_sma50_pct": -30.71,
+      "dist_sma200_pct": -38.16,
+      "donchian_20_high": 171.5,
+      "donchian_20_low": 119.110001,
+      "vol7_ann_pct": 49.2,
+      "vol30_ann_pct": 115.1,
+      "vol_compression_7v30": 0.43,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 2.9,
+        "median_ret_pct": 7.54,
+        "win_rate_pct": 60.0,
+        "best_pct": 11.31,
+        "worst_pct": -13.12,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 11.31
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -13.12
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": -1.59
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 7.54
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 10.34
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.43)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "TSLA": {
+      "last_date": "2026-12-16",
+      "price": 363.559998,
+      "roc_5d_pct": 4.17,
+      "roc_20d_pct": -4.35,
+      "rsi2": 59.53,
+      "rsi14": 44.33,
+      "atr14": 18.159282,
+      "atr14_pct": 4.99,
+      "zscore_20d": -0.67,
+      "bb_pct_b": 0.33,
+      "sma20": 381.180501,
+      "sma50": 381.2752,
+      "sma200": 379.284449,
+      "dist_sma50_pct": -4.65,
+      "dist_sma200_pct": -4.15,
+      "donchian_20_high": 430.5,
+      "donchian_20_low": 343.600006,
+      "vol7_ann_pct": 35.8,
+      "vol30_ann_pct": 70.7,
+      "vol_compression_7v30": 0.51,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": -1.58,
+        "median_ret_pct": 1.8,
+        "win_rate_pct": 60.0,
+        "best_pct": 17.3,
+        "worst_pct": -27.2,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 17.3
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -27.2
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 1.8
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -3.66
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 3.88
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.51)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "PLTR": {
+      "last_date": "2026-12-16",
+      "price": 182.960007,
+      "roc_5d_pct": -2.89,
+      "roc_20d_pct": 16.86,
+      "rsi2": 79.6,
+      "rsi14": 55.46,
+      "atr14": 7.844158,
+      "atr14_pct": 4.29,
+      "zscore_20d": 0.87,
+      "bb_pct_b": 0.72,
+      "sma20": 172.5255,
+      "sma50": 180.434,
+      "sma200": 157.390124,
+      "dist_sma50_pct": 1.4,
+      "dist_sma200_pct": 16.25,
+      "donchian_20_high": 192.220001,
+      "donchian_20_low": 142.279999,
+      "vol7_ann_pct": 41.8,
+      "vol30_ann_pct": 64.3,
+      "vol_compression_7v30": 0.65,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 2.64,
+        "median_ret_pct": -0.63,
+        "win_rate_pct": 40.0,
+        "best_pct": 10.74,
+        "worst_pct": -5.51,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": -0.63
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -5.51
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": -0.9
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 10.74
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 9.52
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.65)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "MSTR": {
+      "last_date": "2026-12-16",
+      "price": 53.630001,
+      "roc_5d_pct": -23.5,
+      "roc_20d_pct": -44.42,
+      "rsi2": 3.28,
+      "rsi14": 23.76,
+      "atr14": 5.849999,
+      "atr14_pct": 10.91,
+      "zscore_20d": -1.75,
+      "bb_pct_b": 0.06,
+      "sma20": 72.777501,
+      "sma50": 110.704399,
+      "sma200": 126.66105,
+      "dist_sma50_pct": -51.56,
+      "dist_sma200_pct": -57.66,
+      "donchian_20_high": 103.760002,
+      "donchian_20_low": 56.59,
+      "vol7_ann_pct": 82.9,
+      "vol30_ann_pct": 90.1,
+      "vol_compression_7v30": 0.92,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": -1.91,
+        "median_ret_pct": -1.04,
+        "win_rate_pct": 40.0,
+        "best_pct": 6.42,
+        "worst_pct": -13.2,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 6.42
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -13.2
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 5.59
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -7.31
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -1.04
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (3.28)",
+        "L05 Turtle 20d Donchian SHORT Breakdown",
+        "L02 Simons Stat-Arb Z-Score Stretch (-1.75\u03c3)"
+      ],
+      "quant_opportunity_score": 94.0
+    },
+    "SMH": {
+      "last_date": "2026-12-16",
+      "price": 432.290009,
+      "roc_5d_pct": -0.8,
+      "roc_20d_pct": -6.04,
+      "rsi2": 77.18,
+      "rsi14": 45.34,
+      "atr14": 19.971429,
+      "atr14_pct": 4.62,
+      "zscore_20d": -0.18,
+      "bb_pct_b": 0.45,
+      "sma20": 435.876003,
+      "sma50": 493.608001,
+      "sma200": 527.417701,
+      "dist_sma50_pct": -12.42,
+      "dist_sma200_pct": -18.04,
+      "donchian_20_high": 479.959991,
+      "donchian_20_low": 393.880005,
+      "vol7_ann_pct": 55.5,
+      "vol30_ann_pct": 82.8,
+      "vol_compression_7v30": 0.67,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 2.44,
+        "median_ret_pct": 1.34,
+        "win_rate_pct": 80.0,
+        "best_pct": 7.35,
+        "worst_pct": -4.24,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 7.2
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -4.24
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 1.34
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 0.56
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 7.35
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.67)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 2.44%)"
+      ],
+      "quant_opportunity_score": 70.0
+    },
+    "COIN": {
+      "last_date": "2026-12-16",
+      "price": 86.57,
+      "roc_5d_pct": -19.39,
+      "roc_20d_pct": -24.73,
+      "rsi2": 4.27,
+      "rsi14": 30.84,
+      "atr14": 7.22285,
+      "atr14_pct": 8.34,
+      "zscore_20d": -2.18,
+      "bb_pct_b": -0.05,
+      "sma20": 101.3915,
+      "sma50": 133.8162,
+      "sma200": 166.72295,
+      "dist_sma50_pct": -35.31,
+      "dist_sma200_pct": -48.08,
+      "donchian_20_high": 121.610001,
+      "donchian_20_low": 88.849998,
+      "vol7_ann_pct": 74.4,
+      "vol30_ann_pct": 76.5,
+      "vol_compression_7v30": 0.97,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.61,
+        "median_ret_pct": -1.83,
+        "win_rate_pct": 40.0,
+        "best_pct": 15.17,
+        "worst_pct": -10.27,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 15.17
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -7.17
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 12.14
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -10.27
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -1.83
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (4.27)",
+        "L05 Turtle 20d Donchian SHORT Breakdown",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.18\u03c3)"
+      ],
+      "quant_opportunity_score": 94.0
+    },
+    "LMT": {
+      "last_date": "2026-12-16",
+      "price": 578.299988,
+      "roc_5d_pct": -7.0,
+      "roc_20d_pct": -2.04,
+      "rsi2": 0.63,
+      "rsi14": 40.95,
+      "atr14": 13.615705,
+      "atr14_pct": 2.35,
+      "zscore_20d": -1.17,
+      "bb_pct_b": 0.21,
+      "sma20": 600.473999,
+      "sma50": 587.150601,
+      "sma200": 564.118352,
+      "dist_sma50_pct": -1.51,
+      "dist_sma200_pct": 2.51,
+      "donchian_20_high": 628.76001,
+      "donchian_20_low": 563.210022,
+      "vol7_ann_pct": 21.1,
+      "vol30_ann_pct": 34.0,
+      "vol_compression_7v30": 0.62,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.02,
+        "median_ret_pct": 0.77,
+        "win_rate_pct": 80.0,
+        "best_pct": 2.31,
+        "worst_pct": -0.51,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 1.78
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.77
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.73
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.51
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 2.31
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (0.63)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.62)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.02%)"
+      ],
+      "quant_opportunity_score": 88.0
+    },
+    "XBI": {
+      "last_date": "2026-12-16",
+      "price": 156.5,
+      "roc_5d_pct": -2.5,
+      "roc_20d_pct": 7.72,
+      "rsi2": 63.64,
+      "rsi14": 50.69,
+      "atr14": 3.68857,
+      "atr14_pct": 2.36,
+      "zscore_20d": 0.06,
+      "bb_pct_b": 0.51,
+      "sma20": 156.117,
+      "sma50": 153.4852,
+      "sma200": 146.2159,
+      "dist_sma50_pct": 1.96,
+      "dist_sma200_pct": 7.03,
+      "donchian_20_high": 166.619995,
+      "donchian_20_low": 139.869995,
+      "vol7_ann_pct": 24.0,
+      "vol30_ann_pct": 40.6,
+      "vol_compression_7v30": 0.59,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.28,
+        "median_ret_pct": -0.38,
+        "win_rate_pct": 40.0,
+        "best_pct": 6.05,
+        "worst_pct": -2.76,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": -0.38
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -0.96
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 6.05
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -2.76
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 4.43
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.59)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "TLT": {
+      "last_date": "2026-12-16",
+      "price": 81.639999,
+      "roc_5d_pct": 0.7,
+      "roc_20d_pct": 2.63,
+      "rsi2": 24.25,
+      "rsi14": 54.68,
+      "atr14": 0.771427,
+      "atr14_pct": 0.94,
+      "zscore_20d": 0.66,
+      "bb_pct_b": 0.67,
+      "sma20": 81.1,
+      "sma50": 80.6222,
+      "sma200": 83.4315,
+      "dist_sma50_pct": 1.26,
+      "dist_sma200_pct": -2.15,
+      "donchian_20_high": 82.809998,
+      "donchian_20_low": 79.239998,
+      "vol7_ann_pct": 8.9,
+      "vol30_ann_pct": 12.0,
+      "vol_compression_7v30": 0.75,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": -1.72,
+        "median_ret_pct": -1.29,
+        "win_rate_pct": 40.0,
+        "best_pct": 0.41,
+        "worst_pct": -4.91,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": -1.29
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -4.91
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.41
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -3.06
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 0.26
+          }
+        ]
+      },
+      "legendary_triggers": [],
+      "quant_opportunity_score": 60.0
+    },
+    "BTCUSDT": {
+      "last_date": "2026-12-17",
+      "price": 44156.88,
+      "roc_5d_pct": -7.28,
+      "roc_20d_pct": -26.31,
+      "rsi2": 17.01,
+      "rsi14": 27.53,
+      "atr14": 3359.659286,
+      "atr14_pct": 7.61,
+      "zscore_20d": -0.97,
+      "bb_pct_b": 0.26,
+      "sma20": 49901.5635,
+      "sma50": 61531.8464,
+      "sma200": 69179.5237,
+      "dist_sma50_pct": -28.24,
+      "dist_sma200_pct": -36.17,
+      "donchian_20_high": 62248.91,
+      "donchian_20_low": 40832.87,
+      "vol7_ann_pct": 28.5,
+      "vol30_ann_pct": 66.4,
+      "vol_compression_7v30": 0.43,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -2.7,
+        "median_ret_pct": -2.7,
+        "win_rate_pct": 50.0,
+        "best_pct": 1.65,
+        "worst_pct": -7.04,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -7.04
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.65
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.43)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "ETHUSDT": {
+      "last_date": "2026-12-17",
+      "price": 1363.8,
+      "roc_5d_pct": -6.48,
+      "roc_20d_pct": -17.97,
+      "rsi2": 17.36,
+      "rsi14": 29.96,
+      "atr14": 104.831429,
+      "atr14_pct": 7.69,
+      "zscore_20d": -1.1,
+      "bb_pct_b": 0.22,
+      "sma20": 1488.5015,
+      "sma50": 1780.891,
+      "sma200": 2044.7183,
+      "dist_sma50_pct": -23.42,
+      "dist_sma200_pct": -33.3,
+      "donchian_20_high": 1755.22,
+      "donchian_20_low": 1243.2,
+      "vol7_ann_pct": 34.0,
+      "vol30_ann_pct": 58.8,
+      "vol_compression_7v30": 0.58,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -3.12,
+        "median_ret_pct": -3.12,
+        "win_rate_pct": 50.0,
+        "best_pct": 4.02,
+        "worst_pct": -10.27,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -10.27
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 4.02
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.58)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "SOLUSDT": {
+      "last_date": "2026-12-17",
+      "price": 54.28,
+      "roc_5d_pct": -4.96,
+      "roc_20d_pct": -24.25,
+      "rsi2": 11.21,
+      "rsi14": 27.92,
+      "atr14": 4.326429,
+      "atr14_pct": 7.97,
+      "zscore_20d": -1.12,
+      "bb_pct_b": 0.22,
+      "sma20": 61.605,
+      "sma50": 73.3022,
+      "sma200": 85.40255,
+      "dist_sma50_pct": -25.95,
+      "dist_sma200_pct": -36.44,
+      "donchian_20_high": 74.25,
+      "donchian_20_low": 52.0,
+      "vol7_ann_pct": 17.1,
+      "vol30_ann_pct": 63.3,
+      "vol_compression_7v30": 0.27,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -6.14,
+        "median_ret_pct": -6.14,
+        "win_rate_pct": 0.0,
+        "best_pct": -0.6,
+        "worst_pct": -11.68,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -11.68
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.6
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (11.21)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.27)"
+      ],
+      "quant_opportunity_score": 88.0
+    },
+    "DOGEUSDT": {
+      "last_date": "2026-12-17",
+      "price": 0.04409,
+      "roc_5d_pct": -7.34,
+      "roc_20d_pct": -23.65,
+      "rsi2": 7.32,
+      "rsi14": 28.7,
+      "atr14": 0.003441,
+      "atr14_pct": 7.8,
+      "zscore_20d": -1.13,
+      "bb_pct_b": 0.22,
+      "sma20": 0.050079,
+      "sma50": 0.059035,
+      "sma200": 0.075615,
+      "dist_sma50_pct": -25.32,
+      "dist_sma200_pct": -41.69,
+      "donchian_20_high": 0.06083,
+      "donchian_20_low": 0.04156,
+      "vol7_ann_pct": 31.6,
+      "vol30_ann_pct": 66.8,
+      "vol_compression_7v30": 0.47,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -6.35,
+        "median_ret_pct": -6.35,
+        "win_rate_pct": 50.0,
+        "best_pct": 1.77,
+        "worst_pct": -14.47,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -14.47
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.77
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (7.32)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.47)"
+      ],
+      "quant_opportunity_score": 78.0
+    },
+    "PEPEUSDT": {
+      "last_date": "2026-12-17",
+      "price": 4e-06,
+      "roc_5d_pct": 3.12,
+      "roc_20d_pct": 2.54,
+      "rsi2": 78.05,
+      "rsi14": 51.12,
+      "atr14": 0.0,
+      "atr14_pct": 8.38,
+      "zscore_20d": 0.75,
+      "bb_pct_b": 0.69,
+      "sma20": 3e-06,
+      "sma50": 4e-06,
+      "sma200": 3e-06,
+      "dist_sma50_pct": -7.97,
+      "dist_sma200_pct": 4.14,
+      "donchian_20_high": 4e-06,
+      "donchian_20_low": 3e-06,
+      "vol7_ann_pct": 41.4,
+      "vol30_ann_pct": 80.5,
+      "vol_compression_7v30": 0.51,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -6.19,
+        "median_ret_pct": -6.19,
+        "win_rate_pct": 50.0,
+        "best_pct": 1.79,
+        "worst_pct": -14.17,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -14.17
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.79
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.51)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "XRPUSDT": {
+      "last_date": "2026-12-17",
+      "price": 0.7315,
+      "roc_5d_pct": -5.93,
+      "roc_20d_pct": -22.91,
+      "rsi2": 5.59,
+      "rsi14": 27.57,
+      "atr14": 0.0499,
+      "atr14_pct": 6.82,
+      "zscore_20d": -1.03,
+      "bb_pct_b": 0.24,
+      "sma20": 0.81274,
+      "sma50": 0.964626,
+      "sma200": 1.171397,
+      "dist_sma50_pct": -24.17,
+      "dist_sma200_pct": -37.55,
+      "donchian_20_high": 0.9874,
+      "donchian_20_low": 0.6461,
+      "vol7_ann_pct": 29.0,
+      "vol30_ann_pct": 54.7,
+      "vol_compression_7v30": 0.53,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -4.74,
+        "median_ret_pct": -4.74,
+        "win_rate_pct": 50.0,
+        "best_pct": 0.01,
+        "worst_pct": -9.48,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -9.48
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 0.01
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (5.59)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.53)"
+      ],
+      "quant_opportunity_score": 78.0
+    },
+    "TAOUSDT": {
+      "last_date": "2026-12-17",
+      "price": 150.7,
+      "roc_5d_pct": 1.96,
+      "roc_20d_pct": -19.45,
+      "rsi2": 78.11,
+      "rsi14": 36.44,
+      "atr14": 12.114286,
+      "atr14_pct": 8.04,
+      "zscore_20d": -0.48,
+      "bb_pct_b": 0.38,
+      "sma20": 158.2,
+      "sma50": 187.81,
+      "sma200": 222.556,
+      "dist_sma50_pct": -19.76,
+      "dist_sma200_pct": -32.29,
+      "donchian_20_high": 190.5,
+      "donchian_20_low": 131.4,
+      "vol7_ann_pct": 30.9,
+      "vol30_ann_pct": 67.2,
+      "vol_compression_7v30": 0.46,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -5.79,
+        "median_ret_pct": -5.79,
+        "win_rate_pct": 0.0,
+        "best_pct": -3.0,
+        "worst_pct": -8.58,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -3.0
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -8.58
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.46)"
+      ],
+      "quant_opportunity_score": 70.0
+    },
+    "SUIUSDT": {
+      "last_date": "2026-12-17",
+      "price": 0.5256,
+      "roc_5d_pct": -9.16,
+      "roc_20d_pct": -21.95,
+      "rsi2": 1.53,
+      "rsi14": 25.7,
+      "atr14": 0.039164,
+      "atr14_pct": 7.45,
+      "zscore_20d": -1.45,
+      "bb_pct_b": 0.14,
+      "sma20": 0.594345,
+      "sma50": 0.705152,
+      "sma200": 0.791325,
+      "dist_sma50_pct": -25.46,
+      "dist_sma200_pct": -33.58,
+      "donchian_20_high": 0.6931,
+      "donchian_20_low": 0.498,
+      "vol7_ann_pct": 31.3,
+      "vol30_ann_pct": 57.1,
+      "vol_compression_7v30": 0.55,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -0.66,
+        "median_ret_pct": -0.66,
+        "win_rate_pct": 0.0,
+        "best_pct": -0.57,
+        "worst_pct": -0.75,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.75
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.57
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (1.53)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.55)"
+      ],
+      "quant_opportunity_score": 88.0
+    },
+    "AVAXUSDT": {
+      "last_date": "2026-12-17",
+      "price": 5.694,
+      "roc_5d_pct": -0.44,
+      "roc_20d_pct": -13.91,
+      "rsi2": 72.41,
+      "rsi14": 37.86,
+      "atr14": 0.363,
+      "atr14_pct": 6.38,
+      "zscore_20d": -0.44,
+      "bb_pct_b": 0.39,
+      "sma20": 5.86265,
+      "sma50": 6.95416,
+      "sma200": 7.57449,
+      "dist_sma50_pct": -18.12,
+      "dist_sma200_pct": -24.83,
+      "donchian_20_high": 6.822,
+      "donchian_20_low": 5.0,
+      "vol7_ann_pct": 30.3,
+      "vol30_ann_pct": 52.8,
+      "vol_compression_7v30": 0.58,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -5.99,
+        "median_ret_pct": -5.99,
+        "win_rate_pct": 50.0,
+        "best_pct": 1.94,
+        "worst_pct": -13.92,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -13.92
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.94
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.58)"
+      ],
+      "quant_opportunity_score": 60.0
+    }
+  },
+  "top_quant_ranked": [
+    {
+      "symbol": "^GSPC",
+      "score": 99,
+      "rsi2": 3.71,
+      "z20": -2.08,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (3.71)",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.08\u03c3)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.63)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.53%)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": 1.53,
+        "median_ret_pct": 0.72,
+        "win_rate_pct": 80.0,
+        "best_pct": 3.69,
+        "worst_pct": -0.17,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 3.69
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.3
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.72
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.17
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 3.13
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "MSTR",
+      "score": 94.0,
+      "rsi2": 3.28,
+      "z20": -1.75,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (3.28)",
+        "L05 Turtle 20d Donchian SHORT Breakdown",
+        "L02 Simons Stat-Arb Z-Score Stretch (-1.75\u03c3)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": -1.91,
+        "median_ret_pct": -1.04,
+        "win_rate_pct": 40.0,
+        "best_pct": 6.42,
+        "worst_pct": -13.2,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 6.42
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -13.2
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 5.59
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -7.31
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -1.04
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "COIN",
+      "score": 94.0,
+      "rsi2": 4.27,
+      "z20": -2.18,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (4.27)",
+        "L05 Turtle 20d Donchian SHORT Breakdown",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.18\u03c3)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": 1.61,
+        "median_ret_pct": -1.83,
+        "win_rate_pct": 40.0,
+        "best_pct": 15.17,
+        "worst_pct": -10.27,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 15.17
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -7.17
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 12.14
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -10.27
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -1.83
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "^GDAXI",
+      "score": 88.0,
+      "rsi2": 9.74,
+      "z20": -0.9,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (9.74)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.58)",
+        "L02 Dec 17-24 Seasonality (75.0% win, avg 0.4%)"
+      ],
+      "seasonality": {
+        "years": 4,
+        "avg_ret_pct": 0.4,
+        "median_ret_pct": 0.46,
+        "win_rate_pct": 75.0,
+        "best_pct": 1.95,
+        "worst_pct": -1.29,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 1.95
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.37
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-27",
+            "ret_pct": 0.55
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-27",
+            "ret_pct": -1.29
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "LMT",
+      "score": 88.0,
+      "rsi2": 0.63,
+      "z20": -1.17,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (0.63)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.62)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.02%)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": 1.02,
+        "median_ret_pct": 0.77,
+        "win_rate_pct": 80.0,
+        "best_pct": 2.31,
+        "worst_pct": -0.51,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 1.78
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.77
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.73
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.51
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 2.31
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SOLUSDT",
+      "score": 88.0,
+      "rsi2": 11.21,
+      "z20": -1.12,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (11.21)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.27)"
+      ],
+      "seasonality": {
+        "years": 2,
+        "avg_ret_pct": -6.14,
+        "median_ret_pct": -6.14,
+        "win_rate_pct": 0.0,
+        "best_pct": -0.6,
+        "worst_pct": -11.68,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -11.68
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.6
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SUIUSDT",
+      "score": 88.0,
+      "rsi2": 1.53,
+      "z20": -1.45,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (1.53)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.55)"
+      ],
+      "seasonality": {
+        "years": 2,
+        "avg_ret_pct": -0.66,
+        "median_ret_pct": -0.66,
+        "win_rate_pct": 0.0,
+        "best_pct": -0.57,
+        "worst_pct": -0.75,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.75
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.57
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "score": 86.0,
+      "rsi2": 89.19,
+      "z20": 2.34,
+      "triggers": [
+        "L04/L08 Overbought Exhaustion (RSI2=89.19)",
+        "L05 Turtle 20d Donchian LONG Breakout",
+        "L02 Simons Stat-Arb Z-Score Stretch (2.34\u03c3)",
+        "L02 Dec 17-24 Seasonality (20.0% win, avg -0.24%)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": -0.24,
+        "median_ret_pct": -0.5,
+        "win_rate_pct": 20.0,
+        "best_pct": 1.22,
+        "worst_pct": -1.01,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": -0.5
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -0.52
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": -1.01
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 1.22
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.4
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "USDJPY=X",
+      "score": 82.0,
+      "rsi2": 95.57,
+      "z20": 1.71,
+      "triggers": [
+        "L04/L08 Overbought Exhaustion (RSI2=95.57)",
+        "L02 Simons Stat-Arb Z-Score Stretch (1.71\u03c3)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.47)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 0.15%)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": 0.15,
+        "median_ret_pct": 0.7,
+        "win_rate_pct": 80.0,
+        "best_pct": 2.0,
+        "worst_pct": -2.85,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-24",
+            "ret_pct": 0.7
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-26",
+            "ret_pct": -2.85
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-25",
+            "ret_pct": 0.02
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 2.0
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "AUDJPY=X",
+      "score": 80.0,
+      "rsi2": 8.04,
+      "z20": -2.39,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (8.04)",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.39\u03c3)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": 0.56,
+        "median_ret_pct": 1.51,
+        "win_rate_pct": 60.0,
+        "best_pct": 1.92,
+        "worst_pct": -2.04,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-24",
+            "ret_pct": 1.51
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-26",
+            "ret_pct": -2.04
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-25",
+            "ret_pct": 1.58
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.17
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.92
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "EURUSD=X",
+      "score": 80.0,
+      "rsi2": 10.61,
+      "z20": -2.2,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (10.61)",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.2\u03c3)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": 0.25,
+        "median_ret_pct": 0.39,
+        "win_rate_pct": 60.0,
+        "best_pct": 1.21,
+        "worst_pct": -1.06,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-24",
+            "ret_pct": -0.06
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-26",
+            "ret_pct": 0.78
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-25",
+            "ret_pct": 1.21
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -1.06
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 0.39
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "^SSMI",
+      "score": 78.0,
+      "rsi2": 0.62,
+      "z20": -0.84,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (0.62)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.54)"
+      ],
+      "seasonality": {
+        "years": 4,
+        "avg_ret_pct": 0.03,
+        "median_ret_pct": 0.12,
+        "win_rate_pct": 50.0,
+        "best_pct": 1.19,
+        "worst_pct": -1.29,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 1.19
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.61
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-27",
+            "ret_pct": -0.37
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-27",
+            "ret_pct": -1.29
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "score": 78.0,
+      "rsi2": 7.32,
+      "z20": -1.13,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (7.32)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.47)"
+      ],
+      "seasonality": {
+        "years": 2,
+        "avg_ret_pct": -6.35,
+        "median_ret_pct": -6.35,
+        "win_rate_pct": 50.0,
+        "best_pct": 1.77,
+        "worst_pct": -14.47,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -14.47
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.77
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "XRPUSDT",
+      "score": 78.0,
+      "rsi2": 5.59,
+      "z20": -1.03,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (5.59)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.53)"
+      ],
+      "seasonality": {
+        "years": 2,
+        "avg_ret_pct": -4.74,
+        "median_ret_pct": -4.74,
+        "win_rate_pct": 50.0,
+        "best_pct": 0.01,
+        "worst_pct": -9.48,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -9.48
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 0.01
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "USDCHF=X",
+      "score": 72.0,
+      "rsi2": 94.83,
+      "z20": 1.89,
+      "triggers": [
+        "L04/L08 Overbought Exhaustion (RSI2=94.83)",
+        "L02 Simons Stat-Arb Z-Score Stretch (1.89\u03c3)",
+        "L02 Dec 17-24 Seasonality (20.0% win, avg -0.49%)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": -0.49,
+        "median_ret_pct": -0.18,
+        "win_rate_pct": 20.0,
+        "best_pct": 0.5,
+        "worst_pct": -1.79,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-24",
+            "ret_pct": -0.03
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-26",
+            "ret_pct": -0.18
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-25",
+            "ret_pct": -1.79
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 0.5
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.97
+          }
+        ]
+      }
+    }
+  ],
+  "btc_extreme_fear_backtest": {
+    "fng_le_10": {
+      "1d_forward": {
+        "samples": 49,
+        "win_rate_pct": 42.9,
+        "avg_pct": -0.12,
+        "median_pct": -0.27,
+        "best_pct": 7.78,
+        "worst_pct": -6.97
+      },
+      "3d_forward": {
+        "samples": 47,
+        "win_rate_pct": 51.1,
+        "avg_pct": -0.09,
+        "median_pct": 0.02,
+        "best_pct": 11.29,
+        "worst_pct": -7.49
+      },
+      "7d_forward": {
+        "samples": 43,
+        "win_rate_pct": 41.9,
+        "avg_pct": -0.97,
+        "median_pct": -1.73,
+        "best_pct": 10.55,
+        "worst_pct": -27.44
+      }
+    },
+    "fng_le_15": {
+      "1d_forward": {
+        "samples": 125,
+        "win_rate_pct": 43.2,
+        "avg_pct": -0.26,
+        "median_pct": -0.26,
+        "best_pct": 12.19,
+        "worst_pct": -14.02
+      },
+      "3d_forward": {
+        "samples": 123,
+        "win_rate_pct": 52.8,
+        "avg_pct": -0.51,
+        "median_pct": 0.16,
+        "best_pct": 11.8,
+        "worst_pct": -26.9
+      },
+      "7d_forward": {
+        "samples": 119,
+        "win_rate_pct": 46.2,
+        "avg_pct": -0.97,
+        "median_pct": -0.43,
+        "best_pct": 10.55,
+        "worst_pct": -27.44
+      }
+    },
+    "fng_le_20": {
+      "1d_forward": {
+        "samples": 166,
+        "win_rate_pct": 48.2,
+        "avg_pct": -0.1,
+        "median_pct": -0.05,
+        "best_pct": 12.19,
+        "worst_pct": -14.02
+      },
+      "3d_forward": {
+        "samples": 164,
+        "win_rate_pct": 53.7,
+        "avg_pct": -0.43,
+        "median_pct": 0.29,
+        "best_pct": 11.8,
+        "worst_pct": -26.9
+      },
+      "7d_forward": {
+        "samples": 160,
+        "win_rate_pct": 45.6,
+        "avg_pct": -1.22,
+        "median_pct": -0.58,
+        "best_pct": 10.55,
+        "worst_pct": -27.44
+      }
+    }
+  },
+  "cross_asset_ratios": {
+    "gold_silver_ratio": 86.27,
+    "btc_gold_ratio_oz": 12.0,
+    "ndx_spx_ratio": 3.808,
+    "copper_gold_x1000": 1.453
+  },
+  "funding_squeeze_targets": {
+    "most_negative_short_squeeze_fuel": [
+      {
+        "symbol": "FRHCUSDT",
+        "mark_price": 181.53480886,
+        "index_price": 183.42361694,
+        "funding_rate_8h_pct": -0.56244,
+        "funding_annualized_pct": -615.87
+      },
+      {
+        "symbol": "VTHOUSDT",
+        "mark_price": 0.0003553,
+        "index_price": 0.0003645,
+        "funding_rate_8h_pct": -0.4757,
+        "funding_annualized_pct": -520.89
+      },
+      {
+        "symbol": "ARKUSDT",
+        "mark_price": 0.1418,
+        "index_price": 0.14677345,
+        "funding_rate_8h_pct": -0.35377,
+        "funding_annualized_pct": -387.38
+      },
+      {
+        "symbol": "EIDOUSDT",
+        "mark_price": 9.759,
+        "index_price": 9.80012322,
+        "funding_rate_8h_pct": -0.27588,
+        "funding_annualized_pct": -302.09
+      },
+      {
+        "symbol": "ANUUUSDT",
+        "mark_price": 31.2527045,
+        "index_price": 31.4266889,
+        "funding_rate_8h_pct": -0.27424,
+        "funding_annualized_pct": -300.29
+      },
+      {
+        "symbol": "ARTYUSDT",
+        "mark_price": 53.67,
+        "index_price": 53.84231218,
+        "funding_rate_8h_pct": -0.26448,
+        "funding_annualized_pct": -289.61
+      },
+      {
+        "symbol": "EQTUSDT",
+        "mark_price": 45.52997367,
+        "index_price": 45.84231714,
+        "funding_rate_8h_pct": -0.25478,
+        "funding_annualized_pct": -278.99
+      },
+      {
+        "symbol": "CFGUSDT",
+        "mark_price": 0.05029,
+        "index_price": 0.05057765,
+        "funding_rate_8h_pct": -0.2505,
+        "funding_annualized_pct": -274.3
+      },
+      {
+        "symbol": "MIRAUSDT",
+        "mark_price": 0.02595661,
+        "index_price": 0.02646259,
+        "funding_rate_8h_pct": -0.24992,
+        "funding_annualized_pct": -273.67
+      },
+      {
+        "symbol": "BARDUSDT",
+        "mark_price": 0.07776,
+        "index_price": 0.08069038,
+        "funding_rate_8h_pct": -0.2327,
+        "funding_annualized_pct": -254.81
+      }
+    ],
+    "most_positive_overcrowded_longs": [
+      {
+        "symbol": "GUAUSDT",
+        "mark_price": 0.00343,
+        "index_price": 0.00280415,
+        "funding_rate_8h_pct": 2.0,
+        "funding_annualized_pct": 2190.0
+      },
+      {
+        "symbol": "FOLKSUSDT",
+        "mark_price": 2.14671456,
+        "index_price": 2.12760092,
+        "funding_rate_8h_pct": 0.44592,
+        "funding_annualized_pct": 488.28
+      },
+      {
+        "symbol": "EBAYUSDT",
+        "mark_price": 100.31050205,
+        "index_price": 99.67278701,
+        "funding_rate_8h_pct": 0.42833,
+        "funding_annualized_pct": 469.02
+      },
+      {
+        "symbol": "RUMUSDT",
+        "mark_price": 4.273,
+        "index_price": 4.23681844,
+        "funding_rate_8h_pct": 0.26908,
+        "funding_annualized_pct": 294.65
+      },
+      {
+        "symbol": "ZMUSDT",
+        "mark_price": 89.11052349,
+        "index_price": 88.87345807,
+        "funding_rate_8h_pct": 0.16209,
+        "funding_annualized_pct": 177.49
+      },
+      {
+        "symbol": "PLAYUSDT",
+        "mark_price": 0.005446,
+        "index_price": 0.00541167,
+        "funding_rate_8h_pct": 0.13203,
+        "funding_annualized_pct": 144.57
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+        "mark_price": 0.4809,
+        "index_price": 0.47932833,
+        "funding_rate_8h_pct": 0.12244,
+        "funding_annualized_pct": 134.07
+      },
+      {
+        "symbol": "EWTUSDT",
+        "mark_price": 75.24,
+        "index_price": 75.30056138,
+        "funding_rate_8h_pct": 0.11179,
+        "funding_annualized_pct": 122.4
+      },
+      {
+        "symbol": "DISUSDT",
+        "mark_price": 125.99,
+        "index_price": 125.52492289,
+        "funding_rate_8h_pct": 0.10064,
+        "funding_annualized_pct": 110.2
+      },
+      {
+        "symbol": "HANAUSDT",
+        "mark_price": 0.01435,
+        "index_price": 0.01427742,
+        "funding_rate_8h_pct": 0.09966,
+        "funding_annualized_pct": 109.13
+      }
+    ]
+  }
+}

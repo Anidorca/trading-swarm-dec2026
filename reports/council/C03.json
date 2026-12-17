@@ -1,0 +1,212 @@
+{
+  "council_id": "C03",
+  "name": "Dr. Kenji Takahashi",
+  "model_used": "antigravity/gemini-4-neon",
+  "opening_statement": "Base rates and data hygiene eliminate over half this slate on sight: crude oil (5/5 = 100% Dec 17-24 win rate), natural gas (80% win, +5.38% avg), short USD/CHF (80% short win, RSI2=94.83, Z=+1.89σ), and short volatility (^VIX 80% crush, -10.33% avg) carry verifiable multi-factor alpha. Conversely, the swarm fell into severe data-hygiene traps—most egregiously T18's phantom 0.845 Polymarket BoJ quote on a Swiss ISP-blocked venue (vs 96-99% Kalshi/swaps) and T09's stale Dec 15 S&P close (6893.46 vs live Dec 16 6974.08). Finally, our empirical 1,000-day BTC Fear & Greed <= 10 backtest proves a negative 7-day long expectancy (only 41.9% win rate, -1.73% median), forcing ruthless rejection of narrative crypto longs (T06, T16, T21) while favoring disciplined, ATR-calibrated mean-reversion and seasonal drift.",
+  "votes": [
+    {
+      "trade_id": "T01",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 6,
+      "recommended_weight_pct": 9,
+      "critique": "Live Dec 17 data confirms a triple-factor stat-arb short setup (Q-score 82): RSI(2)=95.57, Z20=+1.71σ, BB %B=0.93, and tight 7d/30d vol compression (0.47), backed by DXY exhaustion (+2.34σ, 80% Dec 17-24 short rate) and a 2.57 TP2/SL ratio. The statistical drag is fighting USD/JPY's 80% Dec 17-24 upside base rate (avg +0.15%, median +0.70%), where only the 2022 BoJ shock (-2.85%) printed red. With Kalshi/swaps already pricing 93-99% BoJ hike odds, cap size below T02 and de-lever from 15x to 6x.",
+      "condition_or_exit_adjustment": "Cut leverage to 6x, widen stop slightly to 1.5x ATR (163.35) to survive pre-BoJ stop runs, and enforce a hard post-presser time-stop at Dec 18 10:00 CET if spot fails to break below 161.20."
+    },
+    {
+      "trade_id": "T02",
+      "vote": "APPROVE",
+      "score_1_to_10": 9,
+      "recommended_leverage": 8,
+      "recommended_weight_pct": 15,
+      "critique": "Cleanest FX factor convergence in the universe: live Dec 17 RSI(2)=94.83, Z20=+1.89σ, and BB %B=0.97 align directly with USD/CHF's 80% Dec 17-24 short base rate (4/5 years down, avg -0.49%, median -0.18%) and DXY's 80% seasonal pullback (+2.34σ, RSI2=89.19). Unlike T01, you are riding rather than fighting the seasonal calendar while capturing a 2.35 TP2/SL ratio. Note minor calendar hygiene slip in the pitch (FOMC hiked Dec 9, not Dec 16), though all price and factor inputs are live Dec 17.",
+      "condition_or_exit_adjustment": "Reduce leverage from 15x to 8x and widen stop from 1.06x ATR (0.8805) to 1.25x ATR (0.8820) to absorb ECB/SNB noise; trail stop to breakeven at TP1 (0.8628)."
+    },
+    {
+      "trade_id": "T03",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Although 7d/30d vol compression (0.43) and Dec 17-24 median drift (+7.54%, 60% win rate) are constructive, RSI(2)=53.91 confirms yesterday's +3.41% bounce already spent the short-term oversold edge and Z20=-1.25σ is not statistically extreme (Q-score 60). Worse, the proposed 4.71% stop sits at just 0.81x daily ATR (5.80%) directly ahead of tonight's Dec 17 22:30 CET Micron (MU) earnings overnight gap. Entering sub-ATR risk into a binary semiconductor print fails stochastic survival hygiene.",
+      "condition_or_exit_adjustment": "Re-evaluate only after MU earnings (Dec 18 open) if NVDA flushes to RSI(2)<15 or Z20<-1.8σ with a >=1.25x ATR stop."
+    },
+    {
+      "trade_id": "T04",
+      "vote": "APPROVE",
+      "score_1_to_10": 9,
+      "recommended_leverage": 4,
+      "recommended_weight_pct": 16,
+      "critique": "Top risk-adjusted statistical edge on the board: BZ=F is one of only two assets with a 100% (5/5) Dec 17-24 seasonal win rate (+4.28% avg, +4.29% median, worst year still +0.53% in 2024) on clean Dec 17 data. Compared to CL=F (T13), Brent enters with a deeper mean-reversion discount (Z20=-1.59σ, BB %B=0.10), non-exhausted RSI(2)=53.18, higher Q-score (72 vs 60), and nearly double the TP2/SL payoff (2.52 vs 1.33). Even shrinking the n=5 sample conservatively toward a 70% true win rate yields strong positive expectancy.",
+      "condition_or_exit_adjustment": "Cut leverage from 6.5x to 4x, widen stop from 0.91x ATR ($82.10) to 1.2x ATR ($81.20) to avoid intraday noise, and scale out 50% by Dec 18 20:00 CET to cap weekend geopolitical gap risk."
+    },
+    {
+      "trade_id": "T05",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 2,
+      "recommended_weight_pct": 8,
+      "critique": "One of the few crypto pitches that respects empirical base rates: our 1,000-day BTC F&G<=10 backtest shows only a 41.9% 7-day long win rate (n=43, avg -0.97%, median -1.73%, worst -27.44%), giving shorts a verified 58.1% 7-day edge reinforced by -2.70% Dec 17-24 avg drift. Critically, RSI(2)=17.01 avoids triggering a Connors <12 long bounce while 0.43 vol compression warns of imminent expansion. The sole flaw is the 4.0% stop (0.53x of 7.61% daily ATR), which risks whipsaw against the 51.1% 3-day bounce rate.",
+      "condition_or_exit_adjustment": "Strictly require the failed-retest entry trigger, reduce leverage from 3x to 2x, and widen stop to 1.0x ATR (~7.6%, $47,530) so short-term noise cannot stop out the 7-day negative-drift edge."
+    },
+    {
+      "trade_id": "T06",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Pure momentum storytelling that fights every empirical base rate: TAO enters overbought at RSI(2)=78.11 (Z20=-0.48σ, zero mean-reversion margin) with a 0% Dec 17-24 record (0/2, avg -5.79%). Holding a high-beta altcoin long for 96h directly bucks the 1,000-day BTC F&G<=10 7-day drag (41.9% win rate, -1.73% median), and a 5.5% stop is just 0.68x daily ATR (8.04%). High probability of getting stopped out by normal volatility even if AI narratives persist.",
+      "condition_or_exit_adjustment": "Reject outright; do not chase RSI(2)>75 altcoins during F&G<=10 regimes."
+    },
+    {
+      "trade_id": "T07",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Zero statistical factor backing: ^N225 carries a dead-neutral Q-score of 50 with zero legendary triggers, neutral RSI(2)=62.28, negligible Z20=-0.22σ, and no vol compression (0.77). The short actively fights ^N225's 60% Dec 17-24 upside base rate (median +0.83%), leaning on a single 2022 YCC shock outlier (-3.05%). Risking a tight 1.60% stop (0.71x of 2.26% ATR) at 10x leverage into a 93-99% priced BoJ hike is textbook negative-EV 'sell-the-rumor, buy-the-fact' squeeze fuel.",
+      "condition_or_exit_adjustment": "Reject; express BoJ/yen positioning via FX (T02/T01) where RSI(2)>94 and Z20>+1.7σ actually exist."
+    },
+    {
+      "trade_id": "T08",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Fails minimum quant data hygiene: VTHOUSDT has no verified series in quant_signals.json (no RSI2, Z20, ATR14, vol squeeze, or seasonal base-rate distribution). Chasing a thin altcoin after it already surged +19.9% in 24h solely for -0.4757%/8h funding (-2.52% perp discount) ignores that negative funding after vertical spikes often closes via spot dumping to perp. Without verified volatility parameters, a 7.33% stop at 1.96 R:R is blind gambling.",
+      "condition_or_exit_adjustment": "Reject until full OHLCV/ATR/OI decay backtests exist; never chase +20% 24h altcoin funding squeezes."
+    },
+    {
+      "trade_id": "T09",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Classic stale-quote data-hygiene trap: quant_signals.json ranked ^GSPC #1 (score 99) using a stale Dec 15 close (6893.46, RSI2=3.71, Z20=-2.08σ), whereas live Dec 16 closed +1.17% higher at 6974.08—meaning the Connors panic signal is already spent and the 6893.46 entry price does not exist. While Dec 17-24 S&P seasonality is genuinely strong (80% win, +1.53% avg), entering at an anemic 1.04 TP2/SL ratio ahead of Dec 18 BoJ and Triple Witching destroys risk-adjusted expectancy.",
+      "condition_or_exit_adjustment": "Reject as pitched; only reconsider on refreshed Dec 17 live quotes if a pullback fills near 6885 with TP2/SL R:R >= 1.8."
+    },
+    {
+      "trade_id": "T10",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 5,
+      "recommended_weight_pct": 8,
+      "critique": "Strong multi-factor mean-reversion signal on fresh Dec 17 FX data (Q-score 80): EUR/USD triggers both Connors RSI(2)=10.61 and Simons Z20=-2.20σ (BB %B=-0.05), reinforced by DXY's +2.34σ stretch and 80% Dec 17-24 DXY pullback rate. Dec 17-24 EUR/USD seasonality is supportive (60% win, avg +0.25%, median +0.39%), though vol_sq=1.30 indicates expanding trend risk and the 0.59% stop sits inside one daily ATR (0.70%). Size modestly alongside T02 to cap correlated USD-short exposure.",
+      "condition_or_exit_adjustment": "Enforce strict post-ECB entry after 14:45 CET Dec 17, trim leverage from 9x to 5x, and widen stop to 1.15x ATR (1.0590) to prevent intraday stop-hunting."
+    },
+    {
+      "trade_id": "T11",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Dangerous direction inversion of Qlib signals: SOL's 88 quant score is triggered by Connors RSI(2)=11.21 extreme panic and the tightest 7d/30d volatility coil in the dataset (0.27), which statistically favors an explosive upward snapback rather than fresh downside continuation. Shorting into RSI(2)=11.21 with a 5.31% stop (only 0.67x of 7.97% daily ATR) on the back of an insignificant n=2 seasonal sample (0/2, -6.14%) invites immediate short-squeeze liquidation. T05 (BTC short at RSI2=17.01) is strictly superior for crypto downside.",
+      "condition_or_exit_adjustment": "Reject; never short into RSI(2)<12 inside a 0.27 vol squeeze with a sub-ATR stop."
+    },
+    {
+      "trade_id": "T12",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Multiple data-hygiene and structural flaws: NUGT is absent from quant_signals.json (no verified RSI2, Z20, ATR, or NUGT-specific seasonality), forcing the pitch to proxy bullion GC=F/SI=F base rates onto a 2x daily leveraged miner ETP. Worse, underlying GC=F shows no statistical stretch (Z20=-0.14σ, RSI2=24.95) and the catalyst relies on the stale 84.5% Polymarket BoJ quote (vs 96-99% live Kalshi/swaps). Holding a 2x daily compounding-decay vehicle through BoE/ECB/BoJ volatility without asset-level backtests is unquantifiable.",
+      "condition_or_exit_adjustment": "Reject; express metals seasonality cleanly via underlying futures (T19 SI=F) rather than 2x daily miner ETP decay."
+    },
+    {
+      "trade_id": "T13",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 4,
+      "recommended_weight_pct": 7,
+      "critique": "Shares the universe's elite 100% (5/5) Dec 17-24 seasonal base rate (+4.21% avg, +4.31% median, worst +0.03%) on clean Dec 17 data with a healthy 1.14x ATR stop (4.38% vs 3.83% ATR) and smart Feb-27 contract roll hygiene. However, CL=F trails Brent (T04) on tactical entry quality: RSI(2)=67.25 reflects an already-fired bounce, Z20=-1.17σ is shallower than Brent's -1.59σ, and TP2/SL R:R is only 1.33 vs 2.52. Approve strictly as a smaller complementary crude slice subordinated to T04 due to >0.95 correlation.",
+      "condition_or_exit_adjustment": "Cap leverage at 4x, limit entry to a pullback <=$77.90 (improving TP2/SL R:R above 1.7), and treat T04 + T13 as one combined energy risk cluster."
+    },
+    {
+      "trade_id": "T14",
+      "vote": "APPROVE",
+      "score_1_to_10": 8,
+      "recommended_leverage": 3,
+      "recommended_weight_pct": 13,
+      "critique": "Standout orthogonal alpha: NG=F delivers an 80% (4/5) Dec 17-24 win rate with the highest seasonal mean (+5.38%) and median (+5.42%) return in the entire universe, plus convex right-tail bursts (+19.29% in 2024). Live Dec 17 momentum is constructive without extreme exhaustion (RSI2=65.80, Z20=+1.47σ), and the 6.62% stop sits properly outside daily noise at 1.25x ATR (5.31%). Low correlation to central-bank FX/equity beta makes this an ideal portfolio diversifier.",
+      "condition_or_exit_adjustment": "Trim leverage from 4x to 3x ahead of today's 16:30 CET EIA storage draw (given the +4.6% storage surplus risk), and move stop to breakeven once $4.16 (TP1) prints."
+    },
+    {
+      "trade_id": "T15",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Commendable data hygiene for catching the misdated FOMC (Dec 9, not Dec 16) and sizing a clean 1.64x ATR stop (1.54% vs 0.94% ATR), backed by a modest 60% Dec 17-24 TLT short rate (-1.72% avg; ^TNX 60% up, +3.21% avg). However, quant edge density is too thin: zero Qlib triggers (score 60), mild Z20=+0.66σ, low RSI(2)=24.25 (selling into short-term weakness), and a weak 1.38 TP2/SL ratio (1.08 base ROAS). Capital is far better deployed in T02/T04/T14 where factor alignment is 2-3x stronger.",
+      "condition_or_exit_adjustment": "Reject at 81.64; only reconsider shorting TLT on a counter-trend rally into RSI(2)>75 and Z20>+1.5σ near 82.80."
+    },
+    {
+      "trade_id": "T16",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Misuses the 'Jim Simons Stat-Arb' banner while violating every core statistical rule: holding ETH long for 144h directly fights our 1,000-day BTC F&G<=10 empirical backtest (41.9% 7-day win rate, -1.73% median) and ETH's negative Dec 17-24 record (50% win, -3.12% avg across n=2). Neither mean-reversion gate fires (RSI2=17.36 fails <12; Z20=-1.10σ fails |Z|>1.7σ), leaving only directionless 0.58 vol compression. A 5.33% stop inside daily noise (0.69x of 7.69% ATR) guarantees negative expected value.",
+      "condition_or_exit_adjustment": "Reject outright; require RSI(2)<8, Z20<-2.0σ, and a >=1.25x ATR stop before touching long crypto in Extreme Fear."
+    },
+    {
+      "trade_id": "T17",
+      "vote": "APPROVE",
+      "score_1_to_10": 8,
+      "recommended_leverage": 5,
+      "recommended_weight_pct": 11,
+      "critique": "Textbook Connors/Simons quantitative snapback (Q-score 80): live Dec 17 data prints RSI(2)=8.04 and Z20=-2.39σ (BB %B=-0.10)—the deepest negative Z-score stretch in the entire 22-trade slate—paired with a +1.51% Dec 17-24 median return (60% win) and a robust 1.77x ATR stop (1.79% vs 1.01% ATR). Crucially, the mandatory Dec 18 03:30 CET time-stop amputates the 2022-style BoJ shock tail (-2.04%), while partially hedging T01's JPY exposure during Dec 17. Trim leverage from 8x to 5x given vol_sq=1.19 expansion.",
+      "condition_or_exit_adjustment": "Reduce leverage to 5x, take 70% profit at TP1 (105.78) given the tight 26h horizon, and enforce a non-negotiable flat exit at Dec 18 03:30 CET prior to the BoJ headline."
+    },
+    {
+      "trade_id": "T18",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Severe data-hygiene disqualifier: forensic audit (A47) proved Polymarket is ISP-blocked in Switzerland with timed-out API access, and the pitched 0.845 BoJ YES quote is completely stale versus 96-99% live Kalshi and 93-95% swaps pricing. The entire Ed Thorp Kelly calculation (f*=0.48 at p=0.92 vs 0.845) is mathematically fabricated on a non-existent price; executing at true 0.96+ odds turns expected value strictly negative with 100% binary left-tail loss. Zero quant_signals coverage and 0.79 R:R even on the phantom quote.",
+      "condition_or_exit_adjustment": "Hard veto; ban all stale or geo-blocked prediction-market quotes from council scoring."
+    },
+    {
+      "trade_id": "T19",
+      "vote": "APPROVE",
+      "score_1_to_10": 6,
+      "recommended_leverage": 3,
+      "recommended_weight_pct": 6,
+      "critique": "Backed by verifiable Dec 17-24 seasonal drift (80% win rate, 4/5 up, +2.62% avg, +2.10% median), Qlib volatility compression (vol_sq=0.66, Q-score 70), an elevated 86.27 Gold/Silver dislocation, and a disciplined 1.52x ATR stop (6.60% vs 4.33% ATR). However, short-term mean-reversion triggers are absent (RSI2=42.68, Z20=-0.47σ) and the raw 1.08 TP2/SL ratio compresses expectancy after shrinkage. Approve only as a small metals diversifier contingent on improved entry or target geometry.",
+      "condition_or_exit_adjustment": "Reduce leverage to 3x, scale in only on a dip <=$42.00 (or lift TP2 to $46.40) to establish TP2/SL R:R >= 1.5, and skip the Turtle add-on until post-BoJ."
+    },
+    {
+      "trade_id": "T20",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 2,
+      "recommended_weight_pct": 7,
+      "critique": "Although UVXY lacks a direct row in quant_signals.json and the pitch sloppily cites the stale Dec 15 S&P RSI2=3.71 reading, the live Dec 16 ^VIX benchmark (23.77, Q-score 70) confirms one of the strongest seasonal base rates on earth: ^VIX fell in 4/5 Dec 17-24 cycles (80% short win rate, avg -10.33%, median -10.08%, worst year only +3.42%). Paired with 0.67 vol compression, post-Triple-Witching holiday decay, and structural UVXY drag, the statistical drift is heavily short-biased—provided tail convexity is capped.",
+      "condition_or_exit_adjustment": "Execute strictly via defined-risk Dec 24 bear put spreads (never uncapped naked short UVXY) or wait until post-BoJ Dec 18 08:00 CET; strip the stale Dec 15 SPX trigger from execution rules."
+    },
+    {
+      "trade_id": "T21",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Direct statistical suicide against our flagship 1,000-day BTC F&G<=10 empirical backtest: across n=43 seven-day windows, longs won only 41.9% of the time with -0.97% avg, -1.73% median, and -27.44% worst tail—yielding strictly negative expectancy (-0.074R pre-fees) at the pitched 1.21 TP2/SL ratio. Neither Connors RSI(2)<12 (at 17.01) nor Simons |Z|>1.7σ (at -0.97σ) has triggered, Dec 17-24 BTC seasonality averages -2.70%, and the 7.42% stop sits inside one daily ATR (7.61%). Reject with extreme prejudice.",
+      "condition_or_exit_adjustment": "Hard reject; follow the empirical 58.1% 7-day short base rate via T05 instead."
+    },
+    {
+      "trade_id": "T22",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "While SMH holds an 80% Dec 17-24 seasonal win rate (+2.44% avg, +1.34% median) and 0.67 vol compression (Q-score 70), buying after a +5% surge at RSI(2)=77.18 and neutral Z20=-0.18σ destroys mean-reversion edge. Pairing an overbought entry with a weak 1.11 TP2/SL ratio (risking 7.47% at 4x leverage) directly ahead of tonight's 22:30 CET Micron (MU) earnings gap invites asymmetric gap-through-stop loss. Good seasonal asset, terrible tactical timing and payoff geometry.",
+      "condition_or_exit_adjustment": "Reject pre-MU earnings; revisit only post-earnings on a pullback toward $415-$418 where RSI(2)<25 and TP2/SL R:R >= 1.8."
+    }
+  ],
+  "top_3_picks": [
+    "T04",
+    "T02",
+    "T14"
+  ],
+  "hardest_veto": "T18 — Phantom arbitrage built on a stale 0.845 Polymarket BoJ quote on a Swiss ISP-blocked venue (live pricing is 96-99% on Kalshi and 93-95% in swaps), making its Ed Thorp Kelly calculation (f*=0.48) completely fabricated and negative-EV at executable prices."
+}

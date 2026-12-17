@@ -1,0 +1,40 @@
+{
+  "agent_id": "A01",
+  "agent_name": "Tariq Al-Mansoor",
+  "model_used": "antigravity/gemini-4-neon",
+  "timestamp_cet": "2026-12-17 01:32 CET",
+  "market_regime_read": "Macro markets are digesting the hawkish Warsh Fed +25bps hike (DXY stretched to 106.59 at +2.34 sigma, Crypto F&G at 8 Extreme Fear) ahead of Super-Thursday BoE/ECB and Friday BoJ/Triple Witching. That dollar surge temporarily masked an acute kinetic flare-up in the Strait of Hormuz where four tankers were hit by explosions/fires, leaving seaborne Brent deeply oversold (-14.23% vs 50d SMA) just as physical chokepoint risk re-accelerates. Expect DXY exhaustion and weekend maritime risk premia to reprice Brent sharply higher through Dec 23.",
+  "live_signals_and_sources": [
+    "BZ=F spot $84.87 (+2.04% 1d, -5.39% 5d, -8.19% 1m; 1m range $82.60-$98.00) lagging WTI CL=F $78.75 (+3.51% 1d) despite deeper oversold readings (RSI14 33.7, Z-score -1.59, BB %B 0.10) [div01.json live quotes].",
+    "IRGC Navy announced 4 oil tankers hit by explosions and fires east/west of the Strait of Hormuz (2 mine strikes under US escort, 2 STS transfer fires) and declared a 'new phase of management and control' over Gulf shipping [Anadolu Agency / FT / Internazionale, Dec 2026].",
+    "Iran SNSC Secretary Mohsen Rezaei ordered armed forces to break the US naval blockade on Iranian ports and threatened strikes on approaching US warships, creating an immediate 12-72h maritime clash window [Al-Monitor / Al Arabiya, Dec 2026].",
+    "Polymarket prices 'Strait of Hormuz full maritime closure Dec 2026' at only 12.0% YES despite active tanker attacks, mispricing near-term war-risk insurance and cargo rerouting premia [div01.json polymarket_top].",
+    "DX-Y.NYB at 106.586 triggers Overbought Exhaustion (RSI2 89.19, Z +2.34 sigma) with 20% Dec 17-24 win rate (-0.24% avg), signaling an imminent USD relief tailwind for dollar-denominated crude [div01.json quant_and_seasonality].",
+    "Russia-Ukraine winter grid missile/drone attritional war and elevated PLA Taiwan Strait patrols sustain a high geopolitical floor under gold (GC=F $3,680.60) and defense primes (LMT $578.30, RSI2 0.63) [Russia Matters / IEA / div01.json]."
+  ],
+  "primary_trade_pitch": {
+    "title": "Hormuz Tanker Chokepoint Brent Dislocation Long",
+    "ticker_or_pair": "BZ=F",
+    "asset_class": "Energy",
+    "direction": "LONG",
+    "instrument": "ICE Brent Crude Futures CFD / Perp",
+    "entry_price": 84.87,
+    "entry_time_cet": "2026-12-17 02:00 CET",
+    "planned_exit_time_cet": "2026-12-23 14:00 CET",
+    "duration_hours": 156,
+    "recommended_leverage": 8,
+    "stop_loss_price": 81.90,
+    "tp1_price": 88.50,
+    "tp2_price": 92.30,
+    "tp3_price": 96.50,
+    "suggested_chf_allocation": 750,
+    "expected_roas_multiple_base": 1.52,
+    "expected_roas_multiple_bull": 2.10,
+    "conviction_1_to_10": 8,
+    "legendary_playbook_applied": "L10 Marc Rich/Andrew Hall",
+    "catalyst_and_timing": "Enter immediately on Globex at $84.87 while Brent lags WTI's +3.51% bounce and sits just above its $82.60 1m low; physical shipowner war-risk repricing after the 4-tanker explosions, SNSC blockade-breaking orders, weekend kinetic headline risk, and post-FOMC DXY mean reversion drive upside into Dec 21-23. Scale out 40% at TP1 ($88.50, trailing stop to breakeven), 35% at TP2 ($92.30, 2.50:1 R:R), and 25% at TP3 ($96.50) with a hard time-stop Dec 23 14:00 CET ahead of thin Dec 24 Christmas Eve liquidity.",
+    "historical_cycle_evidence": "BZ=F exhibits a 100.0% win rate (5/5 years, 2021-2025) over the Dec 17-24 window with +4.28% average return, +4.29% median return, +6.91% best (2021), and +0.53% worst (2024); combined with RSI14 33.7 and Z-score -1.59, quant_opportunity_score stands at 72.0.",
+    "key_flaw_or_kill_risk": "My own hawkish blind spot: unannounced Oman/Qatar US-Iran backchannel de-escalation halting IRGC naval harassment, or a Dec 18 BoJ 1.50% rate-hike carry-trade liquidation shock dragging commodities down together and breaking the $82.60 1m low; hard stop at $81.90 (-3.50% spot, safely inside 7.5% liquidation threshold at 8x) caps total portfolio loss at 210 CHF (4.2% of 5,000 CHF)."
+  },
+  "secondary_opportunity_or_warning": "Watch Lockheed Martin (LMT $578.30, quant score 88.0) as a high-conviction secondary kinetic bounce play: RSI(2) hit 0.63 Extreme Panic with 7d/30d vol compression at 0.62 and 80% Dec 17-24 win rate (+1.02% avg), primed to snap back once Dec 18 Triple Witching clears. Conversely, avoid chasing Gold (GC=F $3,680.60) until BoJ Dec 18 USD/JPY volatility finishes flushing leveraged longs."
+}

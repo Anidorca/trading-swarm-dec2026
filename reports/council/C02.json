@@ -1,0 +1,212 @@
+{
+  "council_id": "C02",
+  "name": "Marcus 'Iron-Tape' Thorne",
+  "model_used": "codex/gpt-6.3-astra",
+  "opening_statement": "To compound CHF 5,000, keep at least CHF 4,000 off venue and treat the three approved weights as conditional posted margin totaling CHF 400 at 2× isolated, with no Kelly increase on unverified hit rates. Stay flat through the BoJ decision, Friday’s Triple Witching OpEx and the weekend, then require fresh quotes and broker-confirmed closeout levels because the brief estimates liquidation distance as 90% divided by leverage. The revised stops plus cost allowances risk about CHF 13.75 on CHF 800 gross at constant FX, but gaps can exceed that sum, so enforce CHF 50 per correlated cluster, CHF 100 total planned risk and a CHF 150 portfolio drawdown exit.",
+  "votes": [
+    {
+      "trade_id": "T01",
+      "vote": "APPROVE",
+      "score_1_to_10": 8,
+      "recommended_leverage": 2,
+      "recommended_weight_pct": 3,
+      "critique": "At 162.13, the 163.23 stop is 0.68% or 1.38 ATR away and 159.29 pays 2.58R in quote terms. The 15× model leaves 5.32 percentage points beyond the stop, but a BoJ surprise can widen the ask through both 163.23 and the conflicting 163.55 level. At 2× on CHF 300 gross, a clean stop plus 10 bp costs about CHF 2.34.",
+      "condition_or_exit_adjustment": "Only after the BoJ press conference and weekend, sell a failed retest of 162.13 on Dec 21 via a fractional USD/JPY CFD. Require isolated 2×, confirmed closeout distance above 10% and all-in costs ≤10 bp. Buy-stop on ask at 163.23, cover all at 159.29 or Dec 22 14:00 CET, whichever comes first."
+    },
+    {
+      "trade_id": "T02",
+      "vote": "APPROVE",
+      "score_1_to_10": 8,
+      "recommended_leverage": 2,
+      "recommended_weight_pct": 3,
+      "critique": "The 0.8805 stop is 0.89% or 1.06 ATR above 0.8727, with 2.33R to 0.8545. The 15× estimate leaves 5.11 percentage points past the stop and the proposed weekend hold exposes both dollar shorts to the same gap. At 2× the revised 0.8819 stop allows 1.25 ATR and still pays about 1.72R after 10 bp, risking CHF 3.46 on CHF 300 gross.",
+      "condition_or_exit_adjustment": "On Dec 21 only, sell a failed retest of 0.8727 after spreads normalize. Use isolated 2× with confirmed closeout distance above 10% and all-in costs ≤10 bp, buy-stop on ask at 0.8819 and cover all at 0.8545 or Dec 23 17:00 CET. Count T01 and T02 together without offsets."
+    },
+    {
+      "trade_id": "T03",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "NVDA offers 2.62R, but 117.47 sits only 4.71% or 0.81 ATR below entry. A clean stop consumes 21.21% of 4.5× margin, and even the modeled 15.29 percentage points beyond it cannot ensure a fill on a Micron earnings gap. An equity perpetual can diverge from the cash stock while its primary market is shut.",
+      "condition_or_exit_adjustment": "Cancel the Dec 17 open order. Reassess only after Micron and expiry in cash shares, with a fresh stop at least one current ATR below entry and net reward ≥1.5R."
+    },
+    {
+      "trade_id": "T04",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 2,
+      "recommended_weight_pct": 2,
+      "critique": "Brent pays 2.52R to 91.85, but the 3.26% stop at 82.10 is only 0.91 ATR away. The 6.5× model leaves 10.59 percentage points beyond it, yet the brief's 7% gap would burn 45.5% of margin. At 2× on CHF 200 gross, 81.75 allows 1.03 ATR and leaves 1.99R after 30 bp, with CHF 7.95 planned loss.",
+      "condition_or_exit_adjustment": "Skip the weekend and require a Dec 21 retest of 84.87 on the same dated Brent CFD, with no roll before exit. Use isolated 2× only if the minimum lot fits, closeout is over 10% away and total costs ≤30 bp. Sell-stop at 81.75, take all at 91.85 or exit Dec 23 14:00 CET."
+    },
+    {
+      "trade_id": "T05",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The BTC short pays 2.18R, but 45,943.54 is only 4.00% or 0.53 ATR away. The 3× proxy leaves 26 percentage points beyond the stop, yet a squeeze can trigger the mark stop while the offer book thins. A50 already represents this same trade, so adding it again would duplicate the exposure.",
+      "condition_or_exit_adjustment": "No duplicate order. Cancel the setup if spot reaches 45,240 first or the Dec 17 06:00 CET deadline passes. A one-ATR stop at the same entry cuts TP2 to about 1.14R."
+    },
+    {
+      "trade_id": "T06",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "TAO pays 2.72R to 173.50, but the 5.50% stop at 142.60 covers only 0.68 ATR. At 4× the modeled cushion past the stop is 17 percentage points, while a two-ATR decline would cost 64.32% of margin before fees. Turnover alone cannot establish executable weekend bid depth.",
+      "condition_or_exit_adjustment": "Cancel the 4× order. Reassess only at 1× after the weekend with a fresh depth check and a stop near 138.77 at the original entry, targeting 173.50."
+    },
+    {
+      "trade_id": "T07",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The Nikkei short offers 2.57R, with 59,737.55 only 1.60% or 0.71 ATR away. At 10× just 7.40 modeled percentage points remain beyond the stop, and a dovish BoJ repricing can move the CFD ask sharply while the underlying market is closed.",
+      "condition_or_exit_adjustment": "Cancel the pre-decision short and Monday reopening exit. Require a new Tokyo cash-session setup after the press conference with ≤2× isolated leverage and at least one ATR to the stop."
+    },
+    {
+      "trade_id": "T08",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "VTHO's listed stop is 7.33% away and TP2 pays 1.96R, but ATR is missing and the narrative assumes a 4.67% stop. At CHF 650 and 3× the listed stop costs about CHF 143 before slippage despite 22.67 modeled percentage points to spare. A funding reset can erase the carry as the discount closes through a falling index.",
+      "condition_or_exit_adjustment": "Cancel the CHF 650 order. Require verified ATR, tick size, mark/index basis and executable bid depth before reconsidering, with no funding credit in the payoff."
+    },
+    {
+      "trade_id": "T09",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The stale 6,893.46 entry gives a 2.93% stop, 1.71 ATR and just 1.04R. At the brief's corrected 6,974.08 close, 7,103.71 versus 6,691.48 pays only 0.46R. The 4.5× proxy leaves 17.07 percentage points past the original stop, but one MES at the original index level represents roughly CHF 30,029 before futures basis.",
+      "condition_or_exit_adjustment": "Cancel both entry tranches and exclude MES under the CHF 5,000 gross cap. Rebuild the signal from a fresh post-expiry quote before considering a fractional CFD."
+    },
+    {
+      "trade_id": "T10",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "EUR/USD offers 1.86R with a 0.59% stop or 0.84 ATR at 1.0612. The 9× model leaves 9.41 percentage points past the stop, but only 9 pips of total friction reduce the 117-pip reward and 63-pip loss to 1.50R. ECB spread widening and the conflicting 1.0622 trigger make execution material.",
+      "condition_or_exit_adjustment": "Cancel the 9× trade. Reassess after the press conference only below 1.0668 with stop 1.0612, target 1.0792 and costs below 5 pips, subject to a fresh ATR check and the shared dollar cap."
+    },
+    {
+      "trade_id": "T11",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The SOL short pays 2.48R, but 57.19 is just 5.30% or 0.67 ATR from entry. At 4.5× the modeled spare distance is 14.70 percentage points and even a clean stop burns 23.86% of margin. Selling the proposed 52.00 break with unchanged stop and target would pay only 0.93R.",
+      "condition_or_exit_adjustment": "Remove the 52.00 add and cancel the initial short. Require a newly priced retest with a mark-triggered reduce-only stop and all-in loss within the remaining CHF 15.35 cluster allowance."
+    },
+    {
+      "trade_id": "T12",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "NUGT offers 2.02R with an 8.43% stop at 93.50, but no fund ATR is supplied. Fully paid shares have no investor margin liquidation threshold, so the modeled 45% distance is inapplicable. The fund resets its 2× exposure daily and miners can gap through the stop despite favorable bullion seasonality.",
+      "condition_or_exit_adjustment": "Pass on the open. Require actual NUGT ATR and a fresh post-expiry bid and ask before considering fully paid shares, counting twice the cash value toward effective exposure."
+    },
+    {
+      "trade_id": "T13",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "WTI pays only 1.33R despite five positive seasonal observations, with 75.30 down 4.38% or 1.14 ATR. The 5.5× proxy leaves 11.98 percentage points beyond the stop, but one 100-barrel micro at 78.75 represents CHF 6,861 gross and about CHF 301 of stop risk. Continuous-series prices may differ from February quotes.",
+      "condition_or_exit_adjustment": "Exclude CL and MCL and skip the expiring January contract. Only reassess a fractional February CFD below 78.52 with stop 75.30 and target 83.35 after confirming net reward ≥1.5R."
+    },
+    {
+      "trade_id": "T14",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "At 3.93 natural gas offers 1.65R with 3.6698 down 6.62% or 1.25 ATR. The 4× proxy leaves 15.88 percentage points beyond the stop, but a storage surprise or weekend forecast change can cross it before bids return. Buying the stated 4.10 breakout instead drops the same payoff to 0.60R.",
+      "condition_or_exit_adjustment": "Cancel the pre-storage entry and the 4.10 breakout. Reassess only following the release with a firm bid, no weekend carry and total friction below 40 bp at the original levels."
+    },
+    {
+      "trade_id": "T15",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "TLT pays 1.38R before borrow charges despite a 1.54% stop or 1.64 ATR at 82.90. The 5× proxy implies 16.46 percentage points beyond the stop, but a broker can tighten house margin or recall borrowed shares as haven demand lifts the opening ask.",
+      "condition_or_exit_adjustment": "Cancel the short. Require a confirmed locate and a new bid above 81.70 with stop 82.90 and target 79.90, then recheck ≥1.5R after borrow, distributions and spread."
+    },
+    {
+      "trade_id": "T16",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "ETH offers 2.62R at 1,555, but 1,292.01 is only 5.33% or 0.69 ATR below entry. At 4× the modeled spare distance is 17.17 percentage points and a two-ATR drop costs 61.52% of margin. A standalone long has no offset if weekend bids vanish or the perpetual mark separates from spot.",
+      "condition_or_exit_adjustment": "Cancel the 4× perpetual. Reassess only after expiry in fully funded spot with a one-ATR reference stop near 1,259.80 at the original entry and no hedge credit against BTC."
+    },
+    {
+      "trade_id": "T17",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "AUD/JPY has a credible 1.79% stop at 101.85 or 1.77 ATR and 2.51R to TP2, but that target requires 4.45 ATR in about a day. The 8× estimate leaves 9.46 percentage points past the stop, and the proposed 03:30 CET exit coincides with the start of the brief's decision window. TP1 pays only 1.12R.",
+      "condition_or_exit_adjustment": "Reject the 8× entry and move any pre-BoJ time exit to Dec 17 21:00 CET. Reconsider only if the shorter window supports ≥1.5R net without relying on a decision-time fill."
+    },
+    {
+      "trade_id": "T18",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The 0.70 stop is 17.16% below the stale 0.845 quote and 0.96 pays only 0.79R. ATR and margin liquidation are inapplicable to a fully funded binary that can jump directly to zero, risking 0.845 to earn 0.155 or just 0.18R at settlement. The brief reports blocked access and an API timeout, so neither leg nor an exit bid is verified.",
+      "condition_or_exit_adjustment": "Zero stake and no Kelly allocation. Discard the stale quote and the 0.70 stop assumption, and budget the full premium as loss in any future independent review."
+    },
+    {
+      "trade_id": "T19",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Silver pays 1.08R with a 6.60% stop or 1.52 ATR at 39.85. The 4× proxy leaves 15.90 percentage points beyond the stop, but the initial CHF 600 margin alone risks about CHF 158 before costs. A 43.50 add increases risk while spot and futures basis can move against execution.",
+      "condition_or_exit_adjustment": "Cancel both tranches. For a fresh same-instrument setup, require entry below 42.19 with stop 39.85 and target 45.70, then check ≥1.5R net of costs."
+    },
+    {
+      "trade_id": "T20",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "UVXY offers 1.25R to 18.60 with a 13.83% stop at 25.60 and no ATR. A 2× short on CHF 600 risks roughly CHF 166 at a clean fill, and the 31.17 modeled percentage points past the stop cannot bound a volatility gap. The fund targets 1.5× daily VIX futures exposure, making spot VIX seasonality a poor substitute.",
+      "condition_or_exit_adjustment": "Prohibit the uncovered short. Review a separate fully paid bear put spread only with live two-leg quotes, total loss ≤CHF 50, all-in debit below 40% of strike width and a plan to close both legs before expiry."
+    },
+    {
+      "trade_id": "T21",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "BTC pays just 1.21R with a 7.42% stop at 40,898.59 or 0.98 ATR. The 4× proxy leaves 15.08 percentage points beyond it, but a clean stop consumes 29.68% of margin. Opposing T05 in the same perpetual can close the short or add funding and spread costs without creating a reliable hedge.",
+      "condition_or_exit_adjustment": "Cancel this long and any automatic reversal of T05. At the stated entry and stop, require a fresh target above 49,093.32 plus a cost allowance before reassessment."
+    },
+    {
+      "trade_id": "T22",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "SMH offers only 1.11R despite allowing 7.47% or 1.62 ATR down to 400. At 4× the modeled cushion is 15.03 percentage points beyond the stop, yet CHF 850 of margin would lose about CHF 254 at the trigger. A Micron earnings gap and Friday rebalance can worsen that fill across the same semiconductor cluster as NVDA.",
+      "condition_or_exit_adjustment": "Cancel the Dec 17 order. Reassess cash ETF shares only after earnings and expiry below 427.20 with stop 400 and target 468, requiring ≥1.5R after spread and fees."
+    }
+  ],
+  "top_3_picks": [
+    "T01",
+    "T02",
+    "T04"
+  ],
+  "hardest_veto": "T18 — The inaccessible, stale 0.845 YES quote offers 0.79R to TP2 and just 0.18R at settlement against full loss. A jump to zero can bypass the 0.70 stop and wipe out the proposed CHF 600 stake."
+}

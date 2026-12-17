@@ -1,0 +1,40 @@
+{
+  "agent_id": "A49",
+  "agent_name": "Soren Lindqvist",
+  "model_used": "antigravity/claude-opus-5-5",
+  "timestamp_cet": "2026-12-17 01:45 CET",
+  "market_regime_read": "The hawkish Warsh FOMC hike (+25bps to 4.00-4.25%, 2027 dots at 4.625%) set off a forced de-risking flush: F&G sits at 8 (Extreme Fear, 7 straight days of 5-8), ^GSPC RSI(2) is 3.71 with a 20d z-score of -2.08, and TQQQ is -12.3% over 1 month even after a +5.8% reflex bounce. Mechanical supply is stacking into Fri Dec 18: Q4 triple witching, the S&P 500 quarterly rebalance, the Nasdaq-100 annual reconstitution MOC prints, and the last wave of tax-loss harvesting. All of it rolls off by Mon Dec 21, which typically leaves a supply vacuum in the pre-Christmas window.",
+  "live_signals_and_sources": [
+    "Web search (Nasdaq/Morningstar summary, not yet checked against the primary release): Nasdaq-100 annual reconstitution effective before the open Mon Dec 21, 2026. Reported adds: ANT (Fast Entry), GM, HLT, KMB, MDLN. Reported deletes: ALNY, CRWV, DXCM, MCHP, ODFL. Index funds must sell deletes and buy adds at the Fri Dec 18 close.",
+    "Web search (secondary summary, not yet checked): S&P 500 quarterly rebalance effective Dec 21. Reported adds: LNG, ROIV. Reported deletes: ARE, MOS. This coincides with the Q4 triple-witching expiry on Dec 18.",
+    "Web search: the 2026 tax-loss laggards include FIS (~-63%), FICO (~-60%), INTU (~-60%), CSGP (~-58%) and ACN (~-53%), mostly software. Harvesting typically finishes by mid-to-late December, after which a relief vacuum tends to open.",
+    "div10 slice: ^GSPC has the top quant score (99): RSI(2) 3.71, z20 -2.08, 7d/30d volatility compression 0.63. Dec 17-24 seasonality over 5 years: 80% win rate, avg +1.53%, median +0.72%, worst -0.17%.",
+    "div10 slice: TQQQ at 45.45 (1d +5.85%, 5d -7.47%, 1m range 39.59-56.19). SOXL +19.3% 1d, so semis are leading the reflex bounce. NDX/SPX ratio 3.808.",
+    "div10 slice: Fear & Greed has been 8/6/5/6/7/7/5 over 7 days (Extreme Fear). Polymarket prices a BoJ Dec 18 hike at 84.5%, so the BoJ is largely priced in. USD/JPY at 162.13 with RSI(2) 95.6 (intervention risk)."
+  ],
+  "primary_trade_pitch": {
+    "title": "Post-Rebalance Forced-Flow Vacuum Rebound (NDX 3x)",
+    "ticker_or_pair": "TQQQ",
+    "asset_class": "Equities",
+    "direction": "LONG",
+    "instrument": "ProShares UltraPro QQQ (TQQQ) ETF on 2x broker margin, scaled in: 50% at the Dec 17 US open, 50% added at the Dec 18 MOC rebalance print if price is still above 43.50",
+    "entry_price": 45.45,
+    "entry_time_cet": "2026-12-17 15:35 CET",
+    "planned_exit_time_cet": "2026-12-23 21:45 CET",
+    "duration_hours": 150,
+    "recommended_leverage": 2,
+    "stop_loss_price": 42.4,
+    "tp1_price": 48.6,
+    "tp2_price": 52.6,
+    "tp3_price": 55.2,
+    "suggested_chf_allocation": 750,
+    "expected_roas_multiple_base": 1.15,
+    "expected_roas_multiple_bull": 1.4,
+    "conviction_1_to_10": 6,
+    "legendary_playbook_applied": "L02 Simons Forced-Flow Rebalance (+ L08 Connors RSI(2) panic reversion)",
+    "catalyst_and_timing": "Price-insensitive supply peaks at the Fri Dec 18 close: triple-witching hedge unwinds, NDX reconstitution and S&P quarterly MOC prints, plus final tax-loss dumping. On Mon Dec 21 the new index weights are live, dealer gamma is unpinned after OpEx, and harvesting is done, so the marginal seller disappears into thin pre-holiday books. Scale in Dec 17-18 and hold through the Dec 21-23 rebound. Take 40% at TP1 48.60 and move the stop to breakeven. Take 35% at TP2 52.60 and 25% at TP3 55.20, just under the 1-month high of 56.19. Hard time-stop at the Dec 23 US close (21:45 CET), before the Dec 24 half-day session.",
+    "historical_cycle_evidence": "From the div10 slice: ^GSPC Dec 17-24 window over 2021-2025 won 4 of 5 years (80%), avg +1.53%, median +0.72%, best +3.69% (2021), worst only -0.17% (2024), and 2025 returned +3.13%. Entry setup: RSI(2) 3.71 with z20 -2.08 alongside F&G <= 10. A 3x NDX vehicle turns a +1.5-3% index drift into roughly +4.5-9% in TQQQ.",
+    "key_flaw_or_kill_risk": "The selloff is driven by a rate repricing (Fed hiking into weakness), not just mechanical flow. A hawkish BoJ surprise or MoF intervention (USD/JPY above 162) could force a yen-carry unwind that runs through the rebalance, and TQQQ's daily-reset decay punishes choppy tape. Stop at 42.40 is -6.7% on the underlying, -13.4% on 2x margin (well under the 30% cap and the 50%/1.45 = 34% liquidation buffer). TP2/SL ratio is 2.34:1, just short of the 2.5:1 PTJ bar. The index-change and laggard lists come from search summaries and must be checked against the S&P DJI and Nasdaq releases before execution."
+  },
+  "secondary_opportunity_or_warning": "Secondary idea: fade the forced dump in the reported NDX deletes. Buy MCHP/DXCM at the Dec 18 MOC with a 3% stop and exit Dec 22-23, because deletes usually mean-revert up once index-fund selling is done. Warning: do not catch the software tax-loss knives (FIS, FICO, INTU) before Dec 21. Their rebound historically lands in early January, outside this window."
+}

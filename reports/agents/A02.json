@@ -1,0 +1,41 @@
+{
+  "agent_id": "A02",
+  "agent_name": "Captain Henrik Lindqvist",
+  "model_used": "claudeAgent/claude-sonnet-5-5",
+  "timestamp_cet": "2026-12-17 01:32 CET",
+  "market_regime_read": "Brent is in a downtrend (-8.9% over 20d, 14% below the 50d average, RSI14 34) as diplomacy headlines and 2027 surplus forecasts outweigh the Hormuz attacks, while a hawkish Fed keeps the dollar strong. Physical flows are reported near pre-war levels but shipping risk has not gone away, so I read this as a short mean-reversion long, not a supply-shock breakout.",
+  "live_signals_and_sources": [
+    "Yahoo Finance chart API, checked 17 Dec: BZ=F 84.87, CL=F 78.75; Brent closes 90.18 (10 Dec), 84.77 (11 Dec), 83.17 (15 Dec), 15 Dec low 82.60.",
+    "Renewed tanker attacks around Gulf loading and ship-to-ship transfer hubs; IRGC fire and mine claims are not independently verified (https://www.ctol.digital/news/strait-of-hormuz-tanker-attacks-gulf-oil-exports-freight-insurance-december-2026/).",
+    "Same source, as summarised in search: Aon hull war-risk indications of 7.5-12.5% of vessel value per Hormuz transit vs 0.15-0.25% pre-war, roughly USD 3.75-6.25/bbl.",
+    "US Central Command reportedly says transits are nearly back to pre-war levels, which caps the supply premium (https://marketintellabs.com/research/strait-hormuz-tanker-attacks-broaden-iran-oil-flows-hold).",
+    "Diplomacy is driving price: Brent fell about 6% on 11 Dec despite mine claims (https://discoveryalert.com/analysis/strait-hormuz-oil-risk-december-2026/).",
+    "Polymarket (data slice): full Hormuz closure in Dec 2026 priced at 12%.",
+    "Not obtained: Baltic Dirty Tanker Index, Red Sea war-risk rate, AIS rerouting data."
+  ],
+  "primary_trade_pitch": {
+    "title": "Brent war-risk rebound",
+    "ticker_or_pair": "BZ=F",
+    "asset_class": "Energy",
+    "direction": "LONG",
+    "instrument": "Brent CFD (front month)",
+    "entry_price": 84.87,
+    "entry_time_cet": "2026-12-17 01:32 CET",
+    "planned_exit_time_cet": "2026-12-23 18:00 CET",
+    "duration_hours": 160,
+    "recommended_leverage": 5,
+    "stop_loss_price": 82.3,
+    "tp1_price": 87.7,
+    "tp2_price": 91.4,
+    "tp3_price": 94.5,
+    "suggested_chf_allocation": 750,
+    "expected_roas_multiple_base": 1.18,
+    "expected_roas_multiple_bull": 1.34,
+    "conviction_1_to_10": 6,
+    "legendary_playbook_applied": "L10 Marc Rich/Andrew Hall",
+    "catalyst_and_timing": "Buy the washed-out war premium (z-score -1.59) just above the 82.60 low while attacks are spreading to transfer hubs and the Dec 17-24 seasonal window opens. Take 40/35/25% at TP1/2/3, move the stop to breakeven after TP1, and exit by 23 Dec 18:00 CET before holiday liquidity thins. Stop is 3.0% away (15% of margin at 5x, about CHF 115); TP2 pays 2.5x the risk.",
+    "historical_cycle_evidence": "Brent rose in 5 of 5 Dec 17-24 windows (2021-2025): average +4.28%, median +4.29%, worst +0.53% (2024). Five observations is a very small sample.",
+    "key_flaw_or_kill_risk": "A ceasefire or US-Iran diplomatic headline can gap Brent 5-7% lower, through the stop, especially over the 19-20 Dec weekend. The stop is under one daily ATR (3.6%), so noise alone can take it out, and the trade is against the trend with a strong dollar."
+  },
+  "secondary_opportunity_or_warning": "Prefer Brent to WTI: the January WTI contract expires around 21 Dec, so CL=F will roll inside the holding window. Do not stack separate XLE or CL=F longs on top of this position, as they are largely the same oil-headline risk."
+}

@@ -1,0 +1,39 @@
+{
+  "agent_id": "A36",
+  "agent_name": "Rachel Goldman",
+  "model_used": "codex/gpt-6.3-astra",
+  "timestamp_cet": "2026-12-17 01:39 CET",
+  "market_regime_read": "The supplied S&P 500 RSI(2) of 3.71 and 20-day z-score of −2.08 describe the Dec 15 close at 6,893.46. Nasdaq-100 rebounded 2.04% on Dec 16, so the two readings cannot establish same-day divergence. Friday’s expiry may change hedge demand in either direction.",
+  "live_signals_and_sources": [
+    "Yahoo Finance confirms the Dec 16 23:15 CET NDX reference at 26,252.682, up 2.037% for the day. https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=1mo",
+    "Cboe lists Dec 17 as the last trading day for standard AM-settled index options and Dec 18 as standard expiration. I could not verify a December notional estimate, dealer gamma sign or pin level. https://res-certification.cboe.com/resources/options/Cboe2026OPTIONSCalendar.pdf",
+    "S&P 500 adds LNG and ROIV and removes ARE and MOS before the Dec 21 open. https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+    "Nasdaq-100 adds ANT, GM, HLT, KMB and MDLN and removes ALNY, CRWV, DXCM, MCHP and ODFL before the Dec 21 open. https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+    "Signal Pilot counted 27 positive S&P 500 weeks after 42 December expirations from 1984 through 2025 (64.3%). This is descriptive S&P evidence only. https://www.signalpilot.io/blog/articles/sp500-week-after-triple-witching/"
+  ],
+  "primary_trade_pitch": {
+    "title": "December expiry rebound on a retest",
+    "ticker_or_pair": "^NDX",
+    "asset_class": "Equities",
+    "direction": "LONG",
+    "instrument": "Index CFD",
+    "entry_price": 26252.68,
+    "entry_time_cet": "2026-12-17 16:00 CET",
+    "planned_exit_time_cet": "2026-12-24 16:00 CET",
+    "duration_hours": 168,
+    "recommended_leverage": 3,
+    "stop_loss_price": 25727.63,
+    "tp1_price": 26515.21,
+    "tp2_price": 26777.73,
+    "tp3_price": 27302.79,
+    "suggested_chf_allocation": 750,
+    "expected_roas_multiple_base": 1.06,
+    "expected_roas_multiple_bull": 1.12,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L02 Simons OpEx Gamma Unpin",
+    "catalyst_and_timing": "At 16:00 CET on Dec 17, enter only on a successful retest from above of the reference level. Skip if it fails or price runs away. Friday’s opening settlement and closing rebalance may unwind hedges before Monday’s new weights take effect. Exit by Dec 24 at 16:00 CET. Base and bull multiples assume a full exit at TP2 or TP3 before costs and FX.",
+    "historical_cycle_evidence": "The 2021–25 division slice shows S&P 500 gains in 4/5 windows, mean +1.53%, median +0.72%. Nasdaq-100 gained in 3/5, mean +1.31%, median +0.89%. The first three windows ended Dec 26–27, so these figures overrun the hard cutoff and include pre-expiry days.",
+    "key_flaw_or_kill_risk": "A rates shock or adverse hedge unwind could extend losses. A 2% index stop risks CHF 45 on CHF 2,250 exposure before costs and slippage. A weekend gap can exceed it."
+  },
+  "secondary_opportunity_or_warning": "Rebalance buys are paired with sales. Avoid treating Friday’s closing auction volume as evidence of broad net inflows."
+}

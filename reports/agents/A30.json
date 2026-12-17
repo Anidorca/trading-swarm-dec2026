@@ -1,0 +1,40 @@
+{
+  "agent_id": "A30",
+  "agent_name": "Rami Khoury",
+  "model_used": "codex/gpt-6.1-sol",
+  "timestamp_cet": "2026-12-17 01:36 CET",
+  "market_regime_read": "The supplied slice shows extreme fear at 8 and global crypto capitalization down 3.63%, favoring small relative-strength positions over broad beta. HYPE gains 3.144% against BTC at -0.623%; a DeFi rotation is plausible, but neither a volume spike nor a fresh major-exchange listing is independently confirmed.",
+  "live_signals_and_sources": [
+    "Live Binance perpetual ticker: HYPEUSDT 64.37900, exchange timestamp 1797467804745 (2026-12-17 01:36 CET): https://fapi.binance.com/fapi/v1/ticker/price?symbol=HYPEUSDT",
+    "div06.json: HYPE spot 63.98, +3.144%, $35.913m quote volume; ENA +6.563%; NEAR -3.431%. One-day volume alone cannot establish a spike.",
+    "CoinGecko trending in supplied slice: BTC, SOL, ZEC, LIT, VVV, STRK, KAS, SUI; HYPE absent, so attention confirmation is incomplete.",
+    "Live search, secondary listing tracker: Coinbase HYPE-INR market opening reported Dec 15, 14:17 UTC; market expansion rather than initial token listing; official confirmation required: https://cryptomarkets.cc/listings/2026-12",
+    "Live search, CoinGecko Q3 report: August 19 regulatory-access news preceded a reported 40.5% four-day HYPE rally; historical analogy, not forecast: https://assets.coingecko.com/reports/2026/CoinGecko-2026-Q3-Crypto-Industry-Report.pdf",
+    "Live search, listing timeline reports HIP-3 EntropyIO U perpetual added Dec 16; ecosystem narrative context only, unverified primary announcement: https://tokenearly.com/en/listings"
+  ],
+  "primary_trade_pitch": {
+    "title": "HYPE exchange-access drift",
+    "ticker_or_pair": "HYPEUSDT",
+    "asset_class": "Crypto",
+    "direction": "LONG",
+    "instrument": "Perpetual Futures",
+    "entry_price": 64.379,
+    "entry_time_cet": "2026-12-17 01:36 CET",
+    "planned_exit_time_cet": "2026-12-20 01:36 CET",
+    "duration_hours": 72,
+    "recommended_leverage": 3,
+    "stop_loss_price": 60.5,
+    "tp1_price": 68.5,
+    "tp2_price": 74.5,
+    "tp3_price": 86.0,
+    "suggested_chf_allocation": 550,
+    "expected_roas_multiple_base": 1.19,
+    "expected_roas_multiple_bull": 1.421,
+    "conviction_1_to_10": 6,
+    "legendary_playbook_applied": "L02 Simons Event Drift",
+    "catalyst_and_timing": "Conditional 72h narrative-drift proposal following reported Dec 15 Coinbase INR market expansion and Dec 16 HIP-3 ecosystem listing. Recheck live price, spread, funding and official catalyst before entry; no executed order. Take 40%/35%/25% at targets, move stop to entry after TP1, exit by Dec 20 before further holiday liquidity deterioration. Base scenario takes TP1 then exits remainder at TP2; bull reaches all three; ROAS is gross margin-equity multiple before funding, fees and CHF/USD movement.",
+    "historical_cycle_evidence": "CoinGecko Q3 2026 report search excerpt reports HYPE +40.5% over four days after Aug 19 regulatory-access news. Single event, no estimated success probability; supplied BTC fear<=10 backtest has 47 three-day observations, 51.1% wins and -0.09% mean, offering no broad panic-rebound edge.",
+    "key_flaw_or_kill_risk": "Listing evidence is secondary and HYPE-INR is only a new quote market; catalyst could be priced in. Stop distance 6.026% is below 60/3=20%; modeled margin loss approximately CHF99.42 before costs, with CHF1650 notional. Macro liquidation, adverse funding, gaps or failed stops can exceed this; use isolated margin and cancel if official listing confirmation or executable liquidity fails."
+  },
+  "secondary_opportunity_or_warning": "ENA leads ordinary crypto gainers at +6.563% but lacks a verified fresh catalyst. Avoid treating SOXLB/NVDAB equity-linked symbols as ordinary crypto listing momentum; keep CHF4450 unallocated pending stronger evidence."
+}

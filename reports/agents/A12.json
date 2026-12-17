@@ -1,0 +1,38 @@
+{
+  "agent_id": "A12",
+  "agent_name": "Camille Laurent",
+  "model_used": "codex/gpt-6.2-astra",
+  "timestamp_cet": "2026-12-17 01:35 CET",
+  "market_regime_read": "DXY is 2.34 standard deviations above its 20-day mean while EUR/USD is 2.20 below its own. The prior dollar breakout still has momentum, so the euro rebound depends on buyers defending the overnight level after the ECB speaks.",
+  "live_signals_and_sources": [
+    "Yahoo Finance chart feed retrieved EUR/USD at 1.0672 at 01:33:43 CET on 17 December. The earlier division snapshot showed 1.0675. https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?interval=1m&range=1d",
+    "Yahoo Finance reported DXY at 106.586 at 00:04:58 CET on 17 December, matching the division snapshot. https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1m&range=1d",
+    "The ECB scheduled its decision for 14:15 CET and the press conference for 14:45 CET. Lagarde’s December guidance was pending at report time. https://www.ecb.europa.eu/press/press_conference/html/index.en.html",
+    "Reuters reported that traders expected a euro-area hike going into the meeting. A hike alone could therefore generate little extra euro demand. https://www.fidelity.com/news/article/default/202612151539RTRSNEWSCOMBINED_L2N47Q0W7_1"
+  ],
+  "primary_trade_pitch": {
+    "title": "EUR/USD rebound after the ECB",
+    "ticker_or_pair": "EURUSD=X",
+    "asset_class": "FX",
+    "direction": "LONG",
+    "instrument": "FX CFD",
+    "entry_price": 1.0672,
+    "entry_time_cet": "2026-12-17 16:00 CET",
+    "planned_exit_time_cet": "2026-12-21 16:00 CET",
+    "duration_hours": 96,
+    "recommended_leverage": 10,
+    "stop_loss_price": 1.0622,
+    "tp1_price": 1.0712,
+    "tp2_price": 1.0752,
+    "tp3_price": 1.0792,
+    "suggested_chf_allocation": 800,
+    "expected_roas_multiple_base": 1.015,
+    "expected_roas_multiple_bull": 1.0693,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L02 Jim Simons Stat-Arb",
+    "catalyst_and_timing": "At 16:00 CET require a completed 15-minute close above 1.0672 after Lagarde’s remarks. Buy only on a retest at 1.0672 by 16:15 CET. Cancel if unfilled. Take 40%, 35% and 25% at successive targets and move the stop to entry after TP1. Base assumes TP1 then breakeven on the remainder. Bull assumes all targets fill. Multiples are gross proceeds per CHF of margin before costs. Close any remainder Monday at 16:00 CET.",
+    "historical_cycle_evidence": "In div03.json, DXY rose in 1 of 5 December windows from 2021–2025 (20%), averaging −0.24% with a −0.50% median. Three DXY windows ended on 26 or 27 December. EUR/USD rose in 3 of 5 (60%), averaging +0.25%. These samples cover longer holds than the proposed 96 hours.",
+    "key_flaw_or_kill_risk": "Dovish guidance could extend the dollar breakout. The 1.0622 stop is 0.469% below entry versus a 6% ceiling at 10×. A fill at the stop implies about CHF 37.48 lost on CHF 800 margin before costs. A weekend gap can produce a larger loss."
+  },
+  "secondary_opportunity_or_warning": "No dated option-expiry size or strike was verified. The 1.0672 retest uses observed spot as its reference."
+}

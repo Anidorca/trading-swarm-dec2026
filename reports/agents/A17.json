@@ -1,0 +1,39 @@
+{
+  "agent_id": "A17",
+  "agent_name": "Maya Deshmukh",
+  "model_used": "claudeAgent/claude-sonnet-5-5",
+  "timestamp_cet": "2026-12-17 01:40 CET",
+  "market_regime_read": "Post-FOMC hawkish washout with a strong dollar and Extreme Fear; silver has fallen about twice as hard as gold (5d -6.16% vs -3.19%), leaving the Gold/Silver ratio near 86.3. The trend is still down (-14% below the 50d SMA), so this is a countertrend snapback trade, not a confirmed Turtle breakout.",
+  "live_signals_and_sources": [
+    "Yahoo Finance chart API, 01:24 CET: SI=F 42.615, GC=F 3679.0, computed ratio 86.33; recent silver closing low 41.73 (Dec 14), 1m low 40.05",
+    "FXStreet Dec 16: spot silver 42.04 (-1.72%), ratio 87.16 vs 86.56 prior day: https://fxstreet.com/news/silver-price-today-silver-falls-according-to-fxstreet-data-202612160933",
+    "Silver Institute April 2026 survey, as reported in search results (not checked at primary source): sixth annual deficit (46.3 Moz), but 2026 industrial demand forecast -3% to 639.6 Moz on weaker solar PV: https://www.cruxinvestor.com/posts/comex-deliveries-top-37-million-ounces-as-sixth-year-silver-deficit-tightens-physical-supply",
+    "No December 2026 COMEX inventory or ETF flow data found; latest items were July 2026 (deliveries >37 Moz, low warehouse stocks), so flows are not used as a timing signal",
+    "Slice div04: ATR14 4.33%, RSI14 39.46, 7d/30d volatility ratio 0.66, DXY >106.3 after the Fed hike"
+  ],
+  "primary_trade_pitch": {
+    "title": "Silver Ratio Snapback",
+    "ticker_or_pair": "SI=F",
+    "asset_class": "Metals",
+    "direction": "LONG",
+    "instrument": "Silver Futures CFD / XAGUSD",
+    "entry_price": 42.615,
+    "entry_time_cet": "2026-12-17 01:40 CET",
+    "planned_exit_time_cet": "2026-12-23 19:00 CET",
+    "duration_hours": 161,
+    "recommended_leverage": 5,
+    "stop_loss_price": 39.85,
+    "tp1_price": 44.0,
+    "tp2_price": 45.35,
+    "tp3_price": 46.3,
+    "suggested_chf_allocation": 800,
+    "expected_roas_multiple_base": 1.12,
+    "expected_roas_multiple_bull": 1.3,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L05 Turtle ATR Scaling",
+    "catalyst_and_timing": "Ratio >86 plus Dec 17-24 seasonality after the FOMC flush. Turtle scaling: 600 CHF margin at entry, add 200 CHF only above 43.50 (about +0.5 ATR) after BoJ on Dec 18; stop 1.5x ATR (-6.5%, under the 1m low). Take 40/35/25 at TP1/TP2/TP3, move stop to breakeven after TP1, exit by Dec 23 19:00 CET regardless.",
+    "historical_cycle_evidence": "SI=F Dec 17-24 window 2021-2025: 4 of 5 positive, average +2.62%, median +2.10%, best +7.24%, worst -1.96% (5 samples only). Current silver/gold move ratio is 1.93x over 5d and 2.06x over 20d; the >86 ratio trigger itself is not backtested here.",
+    "key_flaw_or_kill_risk": "Silver's beta works both ways: a BoJ or ECB shock, further DXY strength or a gold break lower would push silver down about twice as much, and weaker solar demand can keep the ratio stretched. Reward/risk is thin (TP2 about 1.0R, TP3 about 1.33R, below the 2.5:1 L04 test); a stop-out costs about 260 CHF on the full 800 CHF, before gaps, fees and FX."
+  },
+  "secondary_opportunity_or_warning": "Warning: do not stack this with leveraged miners or other long-gold positions as if they were independent (NUGT fell 19.6% in 5 days). A ratio-pure alternative is long silver / short gold in equal notional, which removes most dollar risk but still loses if the ratio stretches further."
+}

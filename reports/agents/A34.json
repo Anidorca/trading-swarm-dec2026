@@ -1,0 +1,38 @@
+{
+  "agent_id": "A34",
+  "agent_name": "Chloe Park",
+  "model_used": "antigravity/gemini-4-hydrogen",
+  "timestamp_cet": "2026-12-17 01:40 CET",
+  "market_regime_read": "Mainstream retail sentiment across TikTok, Instagram Reels, and YouTube has swung from 2025/early-2026 FOMO to peak capitulation, driving the Fear & Greed Index to 8 (Extreme Fear) after Chair Warsh's hawkish +25bps FOMC hike to 4.00%-4.25%. While retail crash reels dominate crypto (BTC $44,176.48, -45%+ YTD) and gold ($3,680.60) amid a +2.34σ overbought DXY surge, selective dip-buying and short-covering are already igniting in battered AI semiconductor leaders ahead of Dec 18 Triple Witching.",
+  "live_signals_and_sources": [
+    "div07.json: Fear & Greed Index at 8 (Extreme Fear, 7d range 5-8); DX-Y.NYB at RSI(2) 89.19 and +2.34σ Z-score (20% Dec 17-24 win rate, avg -0.24%).",
+    "div07.json: NVDA spot $123.28 (+3.405% 1D bounce off $118.25 1M low, down -20.7% 1M and -30.71% vs SMA50); Binance 24h gainers led by SOXLBUSDT (+23.617%) and NVDABUSDT (+5.571%).",
+    "Web search (Business Insider, Nasdaq, Morningstar, Dec 2026): Retail TikTok/YouTube creators have pivoted from blind Mag-7/crypto FOMO to defensive cash-flow scrutiny and tax-loss harvesting after NVDA regulatory/export-control headlines and BTC ETF outflows.",
+    "Web search (TradingView, BeInCrypto, Dec 2026): BTC plunged ~45%-48% YTD to $44k-$47k, breaking the retail 'digital gold' narrative, while Gold ($3,680s) outperforms crypto on a relative basis despite DXY headwinds."
+  ],
+  "primary_trade_pitch": {
+    "title": "NVDA Retail Capitulation Reversal",
+    "ticker_or_pair": "NVDA",
+    "asset_class": "Equities",
+    "direction": "LONG",
+    "instrument": "NVDA 4x Leveraged CFD / NVDABUSDT Perp",
+    "entry_price": 123.28,
+    "entry_time_cet": "2026-12-17 15:30 CET",
+    "planned_exit_time_cet": "2026-12-23 21:00 CET",
+    "duration_hours": 150,
+    "recommended_leverage": 4,
+    "stop_loss_price": 117.75,
+    "tp1_price": 130.50,
+    "tp2_price": 137.50,
+    "tp3_price": 144.00,
+    "suggested_chf_allocation": 650,
+    "expected_roas_multiple_base": 1.35,
+    "expected_roas_multiple_bull": 1.67,
+    "conviction_1_to_10": 7,
+    "legendary_playbook_applied": "L04 PTJ Crowd Exhaustion",
+    "catalyst_and_timing": "Retail AI-doom virality peaked at the $118.25 1M low; NVDA (+3.41% 1D) and SOXLB (+23.62%) show early institutional/short-cover leadership. Enter post-FOMC/pre-BoE/ECB dust-settling with a razor-tight stop below $118.25, riding post-Dec 18 Triple Witching gamma unpinning into the Dec 21-24 Santa Rally window.",
+    "historical_cycle_evidence": "NVDA Dec 17-24 5-year seasonality shows a 60% win rate with +2.90% avg and +7.54% median return (+10.34% in 2025, +7.54% in 2024, +11.31% in 2021); TP2/SL asymmetry is 2.57:1 (+11.53% vs -4.49%).",
+    "key_flaw_or_kill_risk": "A hawkish BoJ 1.50% hike on Dec 18 triggering a USD/JPY carry-trade unwind or fresh US export-control/accounting headlines could break the $118.25 swing low and stop us out."
+  },
+  "secondary_opportunity_or_warning": "Watch Gold (GC=F at $3,680.60) for a post-FOMC washout LONG (80% Dec 17-24 win rate, +1.41% median) as DXY hits +2.34σ exhaustion; avoid knife-catching BTC/MSTR since F&G <= 10 carries a -0.97% avg 7d forward return (41.9% win rate) ahead of thin Dec 19-20 weekend liquidity."
+}

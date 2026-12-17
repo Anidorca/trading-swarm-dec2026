@@ -1,0 +1,38 @@
+{
+  "agent_id": "A46",
+  "agent_name": "Dante Rossi",
+  "model_used": "antigravity/gemini-4-hydrogen",
+  "timestamp_cet": "2026-12-17 01:41 CET",
+  "market_regime_read": "Post-FOMC hawkish shock (Warsh +25bps to 4.00%-4.25%, 2027 dot 4.625%) drove DXY above 106.3 (Z20 +2.34 sigma, RSI2 89.19) and pushed Crypto/Macro Fear & Greed to Extreme Fear (8), creating violent cross-asset dispersion across leveraged ETPs. While 3x semis (SOXL $35.96, +19.31% 1d) already front-ran the bounce and both SOXL/SOXS show ~25-27% 1-month volatility drag, 2x gold miners (NUGT $102.11) suffered a -19.64% 5-day overshoot versus just -3.19% on spot gold (GC=F $3,680.50). Ahead of Dec 17 BoE/ECB Super-Thursday and Dec 18 BoJ hike (84.5% Polymarket odds, USD/JPY 162.13 intervention risk) + US Triple Witching, daily-reset ETPs require strict 2-5 day bounded sleeves to capture post-shock mean reversion without multi-week compounding decay.",
+  "live_signals_and_sources": [
+    "div10.json spot_quotes: NUGT at $102.11 (-1.63% 1d, -19.64% 5d, -12.13% 1m; 1m range $83.30-$127.40) vs GC=F at $3,680.50 (-3.19% 5d, ATR14 2.95%, RSI2 24.95) — miners overshot bullion by >6x.",
+    "div10.json quant_and_seasonality: DX-Y.NYB overbought at +2.34 sigma (RSI2 89.19) with 20.0% Dec 17-24 win rate (avg -0.24%), while GC=F Dec 17-24 seasonality is 80.0% win rate (avg +1.00%, median +1.41%, 2025 +2.95%) and SI=F is 80.0% (avg +2.62%).",
+    "div10.json leveraged ETP decay check: SOXL ($35.96, +19.31% 1d, -26.72% 1m) and SOXS ($43.95, -19.30% 1d, -25.22% 1m) both lost >25% over 1 month — textbook 3x daily-reset volatility drag; TQQQ $45.45 (-7.47% 5d), BOIL $18.86 (-4.07% 1d), UVXY $22.49 (+16.59% 5d).",
+    "Web research (VanEck/Cboe/ETF.com/Tickeron Dec 2026): Elevated 2026 gold realized volatility and VXGDX options skew reward senior miner operating margins on dips, while daily-reset ETPs (BOIL contango, SOXL/NUGT rebalance flows) punish holds past 5 sessions."
+  ],
+  "primary_trade_pitch": {
+    "title": "NUGT 2x Gold Miner Post-FOMC Flush Reversal",
+    "ticker_or_pair": "NUGT",
+    "asset_class": "Metals",
+    "direction": "LONG",
+    "instrument": "Leveraged ETF (1x spot on 2x daily ETP; 2x effective ETP leverage)",
+    "entry_price": 102.11,
+    "entry_time_cet": "2026-12-17 15:30 CET",
+    "planned_exit_time_cet": "2026-12-22 15:30 CET",
+    "duration_hours": 120,
+    "recommended_leverage": 2,
+    "stop_loss_price": 93.5,
+    "tp1_price": 111.5,
+    "tp2_price": 119.5,
+    "tp3_price": 126.8,
+    "suggested_chf_allocation": 600,
+    "expected_roas_multiple_base": 1.45,
+    "expected_roas_multiple_bull": 2.45,
+    "conviction_1_to_10": 8,
+    "legendary_playbook_applied": "L07 Taleb Bounded Leveraged ETP",
+    "catalyst_and_timing": "Enter at Dec 17 US cash open ($102.11) after the FOMC/DXY>106.3 washout pushed NUGT down -19.64% in 5 days. Dec 18 BoJ hike (84.5% priced) + MoF USD/JPY >162 intervention watch + Triple Witching rebalance flows provide a 48-72h DXY reversal trigger, with a hard 120h (5-day) exit by Dec 22 15:30 CET to harvest the 2x bounce while avoiding holiday-chop volatility decay. Stop-loss at $93.50 (-8.43% spot / -16.9% effective vs 2x ETP limit) is safely inside <30% (60/2) and even <15% (60/4).",
+    "historical_cycle_evidence": "In div10.json Dec 17-24 backtests (2021-2025), GC=F won 80.0% of years (avg +1.00%, median +1.41%, best +2.95% in 2025, worst -1.00%) and SI=F won 80.0% (avg +2.62%, best +7.24%), while DX-Y.NYB fell in 4 of 5 years (20.0% win rate, avg -0.24%).",
+    "key_flaw_or_kill_risk": "BoJ passes/delays hike on Dec 18 or hawkish BoE/ECB surprises push DXY >107.5 and GC=F below $3,600, triggering 2x daily miner compounding losses through $93.50."
+  },
+  "secondary_opportunity_or_warning": "Avoid chasing SOXL ($35.96) after its +19.31% 1-day surge or holding BOIL ($18.86) past 48h due to winter futures contango and daily reset drag; if Triple Witching + BoJ triggers a post-event vol crush, look for a tactical 48h fade on UVXY ($22.49, +16.59% 5d) only after Dec 18 05:00 CET BoJ risk clears."
+}

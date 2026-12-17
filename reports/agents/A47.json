@@ -1,0 +1,41 @@
+{
+  "agent_id": "A47",
+  "agent_name": "Leila Haddad",
+  "model_used": "claudeAgent/claude-fable-5-2",
+  "timestamp_cet": "2026-12-17 01:43 CET",
+  "market_regime_read": "USD/JPY is at 162.11 with a 25bp BoJ hike to 1.50% (Dec 18) almost fully priced: Kalshi 96-99%, OIS 93-95%, so the slice's 84.5% looks stale. With the hike priced, FX should move on Ueda's guidance and on intervention risk, not on the hike. Sources date the Fed hike to 4.00-4.25% to Dec 9, not Dec 16/17 as the slice calendar says, so any 'fresh post-FOMC washout' thesis is suspect.",
+  "live_signals_and_sources": [
+    "USD/JPY 162.11, Brent front-month 84.88, WTI 78.73 (Yahoo Finance API, about 01:42 CET Dec 17). 2026 USD/JPY high is 163.98 on Jul 23.",
+    "BoJ 25bp hike: Kalshi 99% (page dated Dec 17; earlier snapshot 96%), via web search: https://kalshi.com/markets/kxcbdecisionjapan/bank-of-japan-policy-interest-rate-decision/kxcbdecisionjapan-26dec17",
+    "BoJ 25bp hike: OIS 95% as of Dec 15 (https://rateprobability.com/boj). Outlier: 3M TONA futures tracker 64% (https://centralbank.watch/bank-of-japan/).",
+    "BTC 44,449 (Binance); Deribit index 44,390. Jan 1 2027 40k-strike put: mark IV 80.9%, price 0.0254 BTC (Deribit API).",
+    "BTC touch of 40k by Dec 31: my Deribit-IV barrier estimate is about 49-55%, or about 44% from doubling the 42k/38k put-spread digital. Web-reported Polymarket odds are 40-41% (Dec 15-16), though one article still says 68%. The slice's 68% is not confirmed live.",
+    "Intervention risk: Japan's finance minister threatened 'decisive measures' as the yen neared 162, the weakest since joint US-Japan action in late July: https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention",
+    "NOT VERIFIED: direct Polymarket and Kalshi API calls timed out, and Polymarket's hostname resolves to an ISP block page (bgs.sunrise.ch) on this Swiss connection. All prediction-market odds here are second-hand. No live Hormuz odds were found; the slice's 12% is unchecked."
+  ],
+  "primary_trade_pitch": {
+    "title": "BoJ hike sell-the-fact",
+    "ticker_or_pair": "USD/JPY",
+    "asset_class": "FX",
+    "direction": "LONG",
+    "instrument": "Spot FX / CFD with a guaranteed stop if the broker offers one",
+    "entry_price": 162.11,
+    "entry_time_cet": "2026-12-17 01:43 CET",
+    "planned_exit_time_cet": "2026-12-18 21:00 CET",
+    "duration_hours": 43,
+    "recommended_leverage": 10,
+    "stop_loss_price": 161.0,
+    "tp1_price": 163.0,
+    "tp2_price": 163.6,
+    "tp3_price": 163.95,
+    "suggested_chf_allocation": 500,
+    "expected_roas_multiple_base": 1.03,
+    "expected_roas_multiple_bull": 1.11,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L03 Ed Thorp Cross-Market Arb",
+    "catalyst_and_timing": "BoJ decision is expected around 04:00 CET Dec 18, then Ueda's press conference. A hike at 96-99% leaves little hawkish surprise in the decision itself, and a surprise hold would also push USD/JPY up. This is a directional relative-value trade, not a locked arbitrage. Stop -0.68%, TP1 +0.55%, TP2 +0.92%, TP3 +1.14%, kept just under the 163.98 high. Exit by Friday 21:00 CET to avoid weekend intervention gaps.",
+    "historical_cycle_evidence": "Last 6 BoJ hikes (Mar 2024, Jul 2024, Jan 2025, Dec 2025, Jun 2026, Sep 2026): USD/JPY rose on decision day in 4 of 6. Approximate moves were +1.3%, -1.9%, -0.3%, +1.3%, +0.1%, +0.6%, averaging +0.2%, or about +0.3% after applying this stop and TP3 cap. Yahoo daily bars; n=6, so weak evidence.",
+    "key_flaw_or_kill_risk": "MoF intervention or a hawkish Ueda. On Apr 30 and Jul 30 2026 USD/JPY fell about 3% intraday from 160-164, which could gap through the stop: a 3% gap at 10x costs about 30% of margin (150 CHF) versus about 34 CHF at the planned stop. One such gap wipes out the average edge, so do not raise leverage or size. Base ROAS 1.03 is the historical average outcome before costs; bull assumes the full position exits at TP3."
+  },
+  "secondary_opportunity_or_warning": "Do not trade the slice's 68% BTC-40k odds as a dislocation: reported Polymarket odds of 40-41% sit close to the 44-55% options-implied range, so there is no clean arbitrage, and Polymarket is blocked on this Swiss connection. If USD/JPY spikes to 163.5-163.9 after the BoJ, the better asymmetry becomes a small SHORT with a stop above 164.3, because intervention gaps then work in your favour."
+}

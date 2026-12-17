@@ -1,0 +1,38 @@
+{
+  "agent_id": "A50",
+  "agent_name": "Dr. Max Sterling-Vane",
+  "model_used": "codex/gpt-6.3-astra",
+  "timestamp_cet": "2026-12-17 01:41 CET",
+  "market_regime_read": "BTC has lost 26.31% in 20 days, but its seven-day volatility is just 0.43 times the 30-day reading. Extreme fear has historically failed to guarantee a bounce, so a failed recovery offers a small downside trade alongside a large CHF reserve.",
+  "live_signals_and_sources": [
+    "div10.json, 17 Dec 01:30 CET, BTCUSDT spot 44,176.48, 24h range 42,507–45,239.99, RSI(14) 27.53, ATR(14) 7.61%, Fear & Greed 8. Binance spot API returned 44,419.53 USDT on recheck (https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT). Recheck the perpetual mark, basis and tick size before trading.",
+    "Isolated linear short model with zero extra margin and maintenance deduction, assumed 0.50% maintenance rate and no fees in liquidation formula. Mark liquidation = 44,176.48 × 1.20 / 1.005 = 52,748.04 (+19.403%). Check actual venue estimate before entry. https://www.bybit.com/en/help-center/article/UTA-Trading-Rules-Liquidation-Process",
+    "Illustrative binary Kelly stress test using full ladder versus stop, with 0.20% of notional allowed for all costs. Net odds b = 8.9/4.2 = 2.11905. Assumed p = 34% gives f = p − (1−p)/b = 2.8539%, quarter Kelly = CHF 35.67 of loss risk. CHF 165 × 5 × 4.2% = CHF 34.65. The ladder probability is unverified. Skip without evidence above break-even 32.06% and resize down if below 34%.",
+    "ROAS is conditional on margin at constant FX. Base assumes a 1.73% fall with no barriers touched. Bull assumes 40/35/25% fills at 4/10/16% declines. Both deduct 0.20% of notional. A stop at the planned price leaves 0.79× margin."
+  ],
+  "primary_trade_pitch": {
+    "title": "BTC failed recovery and CHF reserve",
+    "ticker_or_pair": "BTCUSDT",
+    "asset_class": "Crypto",
+    "direction": "SHORT",
+    "instrument": "Linear USDT perpetual, isolated margin, auto-add disabled. CHF 825 maximum notional, CHF 4,835 held separately.",
+    "entry_price": 44176.48,
+    "entry_time_cet": "2026-12-17 02:00 CET",
+    "planned_exit_time_cet": "2026-12-24 02:00 CET",
+    "duration_hours": 168,
+    "recommended_leverage": 5,
+    "stop_loss_price": 45943.54,
+    "tp1_price": 42409.42,
+    "tp2_price": 39758.83,
+    "tp3_price": 37108.24,
+    "suggested_chf_allocation": 165,
+    "expected_roas_multiple_base": 1.0765,
+    "expected_roas_multiple_bull": 1.445,
+    "conviction_1_to_10": 4,
+    "legendary_playbook_applied": "L03 Thorp fractional Kelly + L07 Taleb cash barbell + L05 ATR sizing. The stop is 0.526 ATR above entry, beyond the 24h high. The short has linear exposure until exits.",
+    "catalyst_and_timing": "Watch for renewed selling around the Dec 18 BoJ decision and US expiry in the slice. At 02:00 require a failed retest from above and a fill at the reference within one tick, otherwise pass. Use a mark-triggered stop and reduce-only targets. Move stop to entry after TP1. After 120h exit any remainder on a 2% decline from entry or better, then flatten at 168h.",
+    "historical_cycle_evidence": "div10.json BTC Fear & Greed ≤10, 43 seven-day observations, 41.9% positive, mean −0.97%, median −1.73%, worst −27.44%, best +10.55%. Overlapping returns cannot establish barrier hit rates.",
+    "key_flaw_or_kill_risk": "An oversold squeeze can cross the 4% stop inside one ATR. Skip if total costs exceed 20 bp or the venue liquidation distance is ≤5.8%. A gap or outage can consume the full CHF 165 margin."
+  },
+  "secondary_opportunity_or_warning": "Council should ring-fence CHF 4,000 outside trading venues, cap total posted capital at CHF 1,000 and gross effective exposure at CHF 5,000 (1× NAV, including ETF multipliers), with isolated leverage ≤5×. Treat BTC, SOL, MSTR and leveraged tech as one cluster and group any other positions with absolute 30-day daily return correlation ≥0.70, allowing no hedge credit. Limit stop losses including costs to CHF 50 per cluster and CHF 100 total, leaving CHF 15.35 in this cluster after A50, and close all positions at CHF 150 combined realized and unrealized drawdown."
+}

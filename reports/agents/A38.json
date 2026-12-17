@@ -1,0 +1,39 @@
+{
+  "agent_id": "A38",
+  "agent_name": "Tyler 'Beta' Jennings",
+  "model_used": "claudeAgent/claude-sonnet-5-5",
+  "timestamp_cet": "2026-12-17 01:30 CET",
+  "market_regime_read": "Post-hike risk-off with a strong dollar and Extreme Fear (F&G 8) has hit crypto proxies much harder than the Nasdaq. The trend in MSTR and COIN is still down (both 20-day breakdowns), so a long here is a short tactical mean-reversion trade, not a trend reversal call, and it has to survive the BoJ decision on Dec 18.",
+  "live_signals_and_sources": [
+    "COIN $86.57: -19.4% 5d, RSI2 4.27, 20d z-score -2.18, Bollinger %B -0.05, ATR14 8.34%, 1-month low $84.70 (slice div08.json)",
+    "MSTR $53.63: -23.5% 5d, RSI2 3.28, ATR14 10.91%, -51.6% vs SMA50; news reports an intraday 52-week low near $51.85 on Dec 16 with BTC down about 4% to about $43,500 and no company-specific trigger (https://www.benzinga.com/trading-ideas/movers/26/12/64213578/strategy-stock-sinks-as-bitcoin-sell-off-continues)",
+    "MSTR mNAV reported between 1.01x and 1.07x, unrealized BTC loss about $26-27B, no BTC sale shown in SEC filings; coins moved to new addresses, not exchanges (https://www.tipranks.com/news/strategy-stock-mstr-drops-8-4-as-1-18b-wallet-transfer-and-26-8b-unrealized-loss-prompt-bitcoin-sale-questions)",
+    "PLTR $182.96: Mizuho cut target $245 to $230, kept Outperform; RSI2 79.6, so no oversold setup (https://marketbeat.com/instant-alerts/analyst-mizuho-has-lowered-expectations-for-palantir-technologies-nasdaq-pltr-stock-price-2026-12-16)",
+    "TSLA $363.56: +4.2% 5d, RSI2 59.5; search found no Dec 16 company catalyst"
+  ],
+  "primary_trade_pitch": {
+    "title": "COIN washout bounce",
+    "ticker_or_pair": "COIN",
+    "asset_class": "Equities",
+    "direction": "LONG",
+    "instrument": "Equity CFD",
+    "entry_price": 86.57,
+    "entry_time_cet": "2026-12-17 15:45 CET",
+    "planned_exit_time_cet": "2026-12-23 21:30 CET",
+    "duration_hours": 150,
+    "recommended_leverage": 3,
+    "stop_loss_price": 80.5,
+    "tp1_price": 93.0,
+    "tp2_price": 102.0,
+    "tp3_price": 108.0,
+    "suggested_chf_allocation": 650,
+    "expected_roas_multiple_base": 1.22,
+    "expected_roas_multiple_bull": 1.53,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L01 Druckenmiller High-Beta (tactical, tight invalidation) with L08 Connors RSI2 washout",
+    "catalyst_and_timing": "RSI2 washout plus below-lower-band stretch into Triple Witching (Dec 18) and post-OpEx unpinning (Dec 21-23). Entry 86.57 is the last close, not a live fill: enter only between $83 and $90 after the first 15 minutes, otherwise skip. Take 40% at TP1 and move stop to breakeven, 35% at TP2, 25% at TP3; hard exit Dec 23. Stop is -7.0% (about -21% on margin, about CHF 137 before gaps).",
+    "historical_cycle_evidence": "COIN Dec 17-24, 2021-2025: 40% win rate, average +1.61%, median -1.83%, best +15.17%, worst -10.27%. Seasonality does not support the long; the case rests on the oversold readings, and no hit-rate backtest of RSI2 on COIN was available.",
+    "key_flaw_or_kill_risk": "A BoJ hike or yen intervention on Dec 18 triggers carry unwinding and BTC breaks lower; COIN gaps through $80.50 overnight and the stop fills well below it. Catching a falling knife against a 20-day breakdown."
+  },
+  "secondary_opportunity_or_warning": "Do not buy MSTR as the bounce vehicle (debt and preferred leverage, 10.9% daily ATR) and do not chase it short at RSI2 3.28; consider a short only on a failed bounce toward $58-60 or a confirmed break below $51.65 with BTC also breaking down. TSLA and PLTR show no oversold edge this week."
+}

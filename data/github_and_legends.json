@@ -1,0 +1,177 @@
+{
+  "generated_utc": "2026-12-17T00:28:49.055483+00:00",
+  "github_repos_mined": [
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "stars": 126501,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15T21:48:11Z",
+      "category": "Multi-Agent Adversarial Debate & Risk Committee",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "focus_path": "tradingagents/agents",
+      "focus_modules": [],
+      "extracted_mechanics": "Specialized Analyst Teams (Fundamental, Sentiment, News, Technical) -> Bull vs Bear Researchers debating -> Trader -> Risk Management Team + Portfolio Judge gate.",
+      "readme_excerpt": "## Quick start | **1. Get an API key** | - Sign up at [Tauric Research](https://tauric.ai/signup). | - Create your [Tauric API key](https://tauric.ai/settings/api-keys). | **2. Install** | ```bash"
+    },
+    {
+      "repo": "freqtrade/freqtrade",
+      "url": "https://github.com/freqtrade/freqtrade",
+      "stars": 58005,
+      "language": "Python",
+      "pushed_at": "2026-12-16T06:21:57Z",
+      "category": "Time-Decaying ROI & ATR/Trailing Risk Control",
+      "description": "Free, open source crypto trading bot",
+      "focus_path": "freqtrade/strategy/interface.py",
+      "focus_modules": [
+        "interface.py"
+      ],
+      "extracted_mechanics": "minimal_roi time-decay table (take higher targets early, ratchet down threshold as trade ages toward expiry), stoploss, trailing_stop_positive_offset.",
+      "readme_excerpt": "# ![freqtrade](https://raw.githubusercontent.com/freqtrade/freqtrade/develop/docs/assets/freqtrade_poweredby.svg) | [![Freqtrade CI](https://github.com/freqtrade/freqtrade/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/freqtrade/freqtrade/actions/workflows/ci.yml) | [![DOI](https://joss.theoj.org/papers/10.21105/joss.04864/status.svg)](https://doi.org/10.21105/joss.04864) | [![codecov](https://codecov.io/gh/freqtrade/freqtrade/branch/develop/graph/badge.svg?token=AD5BG3AT"
+    },
+    {
+      "repo": "microsoft/qlib",
+      "url": "https://github.com/microsoft/qlib",
+      "stars": 51119,
+      "language": "Python",
+      "pushed_at": "2026-12-09T12:44:03Z",
+      "category": "Alpha158 Short-Horizon Quant Factors",
+      "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.",
+      "focus_path": "qlib/contrib/data/handler.py",
+      "focus_modules": [
+        "handler.py"
+      ],
+      "extracted_mechanics": "Cross-sectional volatility compression (STD5/STD20), candlestick efficiency (KBAR body/range), price-MA Z-scores, VWAP/volume-spike ratios, ROC5/ROC20 momentum.",
+      "readme_excerpt": "[![Python Versions](https://img.shields.io/pypi/pyversions/pyqlib.svg?logo=python&logoColor=white)](https://pypi.org/project/pyqlib/#files) | [![Platform](https://img.shields.io/badge/platform-linux%20%7C%20windows%20%7C%20macos-lightgrey)](https://pypi.org/project/pyqlib/#files) | [![PypI Versions](https://img.shields.io/pypi/v/pyqlib)](https://pypi.org/project/pyqlib/#history) | [![Upload Python Package](https://github.com/microsoft/qlib/workflows/Upload%20Python%20Package/badge.svg)](https://"
+    },
+    {
+      "repo": "nautechsystems/nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "stars": 32386,
+      "language": "Rust",
+      "pushed_at": "2026-12-17T00:01:02Z",
+      "category": "Deterministic Pre-Trade Risk & Liquidation Guardrails",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "focus_path": "nautilus_trader/risk",
+      "focus_modules": [],
+      "extracted_mechanics": "Strict pre-trade notional/margin checks, stop-loss placement strictly inside liquidation threshold, max-exposure caps per sleeve.",
+      "readme_excerpt": "# <img src=\"https://github.com/nautechsystems/nautilus_trader/raw/develop/assets/nautilus-trader-logo.png\" alt=\"NautilusTrader\" width=\"500\"> | [![rustc](https://img.shields.io/crates/msrv/nautilus-core?color=ea7233&logo=rust&label=rustc)](https://crates.io/crates/nautilus-core) | [![crates.io](https://img.shields.io/crates/v/nautilus-core?logo=rust)](https://crates.io/crates/nautilus-core) | [![codspeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://codspeed.io/nau"
+    },
+    {
+      "repo": "HKUDS/AI-Trader",
+      "url": "https://github.com/HKUDS/AI-Trader",
+      "stars": 23637,
+      "language": "Python",
+      "pushed_at": "2026-12-16T02:41:17Z",
+      "category": "Autonomous Agent-Native Execution Benchmarks",
+      "description": "\"AI-Trader: 100% Fully-Automated Agent-Native Trading\"  ",
+      "focus_path": "README.md",
+      "focus_modules": [
+        "README.md"
+      ],
+      "extracted_mechanics": "Live paper-trading loop separation between market-state ingestion, signal synthesis, deterministic order ticket sizing, and MTM evaluation.",
+      "readme_excerpt": "# AI-Trader: 100% Fully-Automated Agent-Native Trading | [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) | [![GitHub stars](https://img.shields.io/github/stars/HKUDS/AI-Trader?style=social)](https://github.com/HKUDS/AI-Trader) | Just like humans have their trading platforms, **AI agents need their own**. | **AI-Trader** is an **Agent-Native Trading Platform**: Exchange ideas and sharpen trading skills through AI agents! | Any AI agent joins the **AI-Trader** platform in"
+    },
+    {
+      "repo": "stefan-jansen/machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "stars": 22414,
+      "language": "Jupyter Notebook",
+      "pushed_at": "2026-12-16T01:30:14Z",
+      "category": "Cross-Asset Alpha Factors & Regime Filtering",
+      "description": "Code for Machine Learning for Trading, 3rd edition \u2014 from data sourcing to live execution.",
+      "focus_path": "04_alpha_factor_research",
+      "focus_modules": [],
+      "extracted_mechanics": "Combine cross-asset momentum + mean-reversion + volatility regime rather than single-indicator overfitting.",
+      "readme_excerpt": "# Machine Learning for Trading, 3rd Edition | [![Reader install](https://github.com/stefan-jansen/machine-learning-for-trading/actions/workflows/reader-install.yml/badge.svg?branch=main)](https://github.com/stefan-jansen/machine-learning-for-trading/actions/workflows/reader-install.yml) [![Discord](https://img.shields.io/badge/Discord-join%20the%20readers-5865F2?logo=discord&logoColor=white)](https://discord.gg/Jdh9EANngc) | **Build, test, and deploy ML-driven trading strategies, from data sourc"
+    }
+  ],
+  "adopted_system_architecture": {
+    "swarm_to_council_pipeline": "Adapted from TauricResearch/TradingAgents: 50 specialized analysts across 10 divisions feed a 5-Head adversarial Council Tribunal (Macro, Derivatives/Leverage, Quant Cycles, Asymmetric ROAS, Contrarian Devil's Advocate).",
+    "exit_and_roi_decay": "Adapted from freqtrade/freqtrade: tiered TP1 (40%) / TP2 (35%) / TP3 (25%) + time-decaying hard exit between 24h and 168h + breakeven trailing stop after TP1.",
+    "alpha_factors": "Adapted from microsoft/qlib Alpha158: RSI(2), RSI(14), ATR(14), 7d/30d volatility compression, 20d/50d Z-score, Bollinger %B, Donchian 20d.",
+    "liquidation_risk_engine": "Adapted from nautechsystems/nautilus_trader: pre-trade check forcing stop_loss_pct < (approx_liquidation_pct / 1.45) and strict max-position cap."
+  },
+  "legendary_non_luck_playbooks": [
+    {
+      "id": "L01",
+      "legend": "George Soros & Stanley Druckenmiller",
+      "era_and_proof": "1992 GBP Black Wednesday ($1B+ profit); Quantum Fund 30%+ CAGR over 30 years with zero down years.",
+      "core_principle": "Reflexivity & Central-Bank Policy Breaks \u2014 hunt policy contradictions where central banks defend unsustainable levels or pivot aggressively, then press size only when price confirms.",
+      "1_to_7_day_rule": "Identify peak policy divergence (Dec 17-18: hawkish Warsh Fed vs BoJ 1.50% hike & USD/JPY >162 MoF intervention threat + ECB/BoE Super-Thursday); trade the break or forced carry unwind with tight invalidation.",
+      "formula_signal": "policy_divergence_score + breakout_confirmation"
+    },
+    {
+      "id": "L02",
+      "legend": "Jim Simons & Renaissance Medallion",
+      "era_and_proof": "Medallion Fund ~66% gross / ~39% net annualized over 30+ years (~1-2 day avg holding period).",
+      "core_principle": "Short-Horizon Statistical Arbitrage & Calendar/Micro-Mean-Reversion \u2014 trade repeatable micro-anomalies (51-58% win rate x high turnover/edge) and never marry a story.",
+      "1_to_7_day_rule": "Exploit Dec 17-24 seasonal drift + 20d/50d Z-score extremes + cross-asset lead-lag ratios (Gold/Silver, BTC/Gold, NDX/SPX) with strict 2-7 day time stops.",
+      "formula_signal": "abs(zscore_20d) >= 1.5 or seasonal_win_rate >= 75%"
+    },
+    {
+      "id": "L03",
+      "legend": "Ed Thorp",
+      "era_and_proof": "Beat blackjack & founded Princeton/Newport Partners (19.1% net annualized, <1% max annual loss over 19 years).",
+      "core_principle": "Fractional Kelly Criterion & Market Mispricing \u2014 maximize geometric growth f* = (b*p - q)/b scaled by 0.25x-0.40x so ruin probability approaches zero.",
+      "1_to_7_day_rule": "Size every 5,000 CHF sleeve by verified probability-weighted payoff asymmetry and hedge/cap leverage so stop-loss executes safely before forced liquidation.",
+      "formula_signal": "fractional_kelly_weight = 0.30 * ((b * p - (1 - p)) / b)"
+    },
+    {
+      "id": "L04",
+      "legend": "Paul Tudor Jones",
+      "era_and_proof": "Predicted 1987 Black Monday (+62% in Oct 1987), compounded ~19%+ net over decades without losing money in crashes.",
+      "core_principle": "5:1 Asymmetric Risk-Reward & Price Exhaustion \u2014 risk 1 unit to make 3-5+ units on parabolic exhaustion reversals or post-flush snaps; cut losers immediately.",
+      "1_to_7_day_rule": "Demand >= 2.5:1 TP2/SL asymmetry; enter post-news washouts (e.g. post-FOMC Gold flush or BTC Extreme Fear = 8) right above swing lows with razor-tight stops.",
+      "formula_signal": "reward_to_risk_tp2 >= 2.5 and rsi14_or_z_exhaustion"
+    },
+    {
+      "id": "L05",
+      "legend": "Richard Dennis & William Eckhardt (Turtle Traders)",
+      "era_and_proof": "Turned novice trainees into $175M+ profit systematic trend traders (~80%+ annual returns in 1980s).",
+      "core_principle": "Donchian 20d/55d Breakouts & ATR 'N' Volatility Sizing \u2014 standardize position volatility by 14/20-day ATR and place mechanical 2*N stops.",
+      "1_to_7_day_rule": "Trade breaks above/below 20-day Donchian channels (e.g. USD/JPY breakdown or Silver/Oil breakout) with stops normalized to 1.5x-2.0x ATR(14).",
+      "formula_signal": "close >= donchian_20_high or close <= donchian_20_low; stop = 1.5*ATR14"
+    },
+    {
+      "id": "L06",
+      "legend": "Jesse Livermore",
+      "era_and_proof": "Made $3M in 1907 and $100M in 1929 crash (>$1.5B today) trading pivotal points and market leaders.",
+      "core_principle": "Pivotal Points & Top-Decile Leader Relative Strength \u2014 buy the strongest sector leader breaking out or holding pivotal support while weak assets bleed.",
+      "1_to_7_day_rule": "Rotate capital into the #1 relative-strength leaders (e.g., AI Semis / Defense / top-volume L1s) after Triple Witching OpEx clears rather than buying laggard trash.",
+      "formula_signal": "roc_20d top quartile + holding 50d SMA during broad sell-off"
+    },
+    {
+      "id": "L07",
+      "legend": "Nassim Taleb & Mark Spitznagel (Universa)",
+      "era_and_proof": "Empirica & Universa delivered +3,600% to +4,144% tail-event returns in 2008 & Mar 2020 while bounding downside.",
+      "core_principle": "Convexity Barbell \u2014 never sit in fragile middle-ground leverage; pair safe/high-probability cores with small-loss-capped, high-X-multiple explosive sleeves.",
+      "1_to_7_day_rule": "Use small CHF sleeves (5-12% of 5,000 CHF) on high-convexity 4x-12x triggers (Extreme Fear squeezes, BoJ shocks, liquid meme/AI beta, Polymarket mispricings) with hard stops.",
+      "formula_signal": "max_loss_pct_of_portfolio <= 4% with upside_roas >= 2.5x"
+    },
+    {
+      "id": "L08",
+      "legend": "Larry Connors & Victor Niederhoffer",
+      "era_and_proof": "Short-term RSI(2) mean-reversion documented >70-75% win rate across 20+ years of equity & ETF data.",
+      "core_principle": "Extreme 2-Period Panic Snapback \u2014 when RSI(2) < 10 and sentiment hits Extreme Fear (F&G <= 10), panic sellers exhaust themselves within 2-5 trading days.",
+      "1_to_7_day_rule": "Scan all 30+ core assets for RSI(2) < 12 & F&G <= 10 right after hawkish FOMC shock; hold 2-5 days into mean reversion to the 5-day/10-day MA.",
+      "formula_signal": "rsi2 < 12 or crypto_fng <= 10"
+    },
+    {
+      "id": "L09",
+      "legend": "John Paulson & Michael Burry",
+      "era_and_proof": "2007 subprime credit asymmetry ($15B+ for Paulson, +489% for Scion) via mispriced asymmetric insurance.",
+      "core_principle": "Structural Mispricing & Probability Arbitrage \u2014 buy cheap convexity where consensus/market pricing ignores imminent structural catalysts.",
+      "1_to_7_day_rule": "Compare Polymarket live odds & Binance negative funding against spot/options pricing to exploit unpriced BoJ, ECB, or Hormuz tail probabilities.",
+      "formula_signal": "polymarket_implied_edge or extreme_negative_funding"
+    },
+    {
+      "id": "L10",
+      "legend": "Marc Rich & Andrew Hall (Phibro / Astenbeck)",
+      "era_and_proof": "Andrew Hall earned $100M/year trading physical crude & energy imbalances; Marc Rich built the modern commodity arbitrage playbook.",
+      "core_principle": "Physical Chokepoint & Inventory Dislocation \u2014 trade maritime chokepoints, winter weather gas draws, and physical metal squeeze differentials.",
+      "1_to_7_day_rule": "Trade Strait of Hormuz tanker risk premia (WTI/Brent), winter NatGas storage anomalies, and COMEX Gold/Silver physical dips.",
+      "formula_signal": "commodity_atr_expansion + geopolitical_or_weather_catalyst"
+    }
+  ]
+}

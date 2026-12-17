@@ -1,0 +1,1049 @@
+{
+  "total_agents_ingested": 50,
+  "budget_chf": 5000.0,
+  "fx_chf_usd": 1.1478,
+  "a50_portfolio_guardrail_note": "Council should ring-fence CHF 4,000 outside trading venues, cap total posted capital at CHF 1,000 and gross effective exposure at CHF 5,000 (1\u00d7 NAV, including ETF multipliers), with isolated leverage \u22645\u00d7. Treat BTC, SOL, MSTR and leveraged tech as one cluster and group any other positions with absolute 30-day daily return correlation \u22650.70, allowing no hedge credit. Limit stop losses including costs to CHF 50 per cluster and CHF 100 total, leaving CHF 15.35 in this cluster after A50, and close all positions at CHF 150 combined realized and unrealized drawdown.",
+  "swarm_forensic_alerts": [
+    "A47: Polymarket resolves to ISP block in Switzerland & direct API timed out; 84.5% BoJ quote was stale vs 96-99% Kalshi/93-95% swaps.",
+    "A32/A43: ^GSPC slice close 6893.46 / RSI2=3.71 was Dec 15; live Dec 16 S&P close was 6974.08 (RSI2 panic partly spent).",
+    "A06/A42/A47: Fed +25bps hike occurred Dec 9, 2026 (we are in Week 2 post-FOMC); TODAY Thu Dec 17 has BoE & ECB rate decisions; TOMORROW Fri Dec 18 has BoJ (~1.50% hike) + Q4 US Triple Witching + S&P/NDX rebalance.",
+    "A29/A26: ALL DexScreener microcaps (BitBalls, BROKBTC, ZOGE, SANTA, MUSK) quarantined as rugs/wash traps.",
+    "A39: Micron (MU) reports earnings tonight Dec 17 22:30 CET (overnight gap risk for semis).",
+    "A41: Crude Oil (CL=F / BZ=F) is the ONLY asset with 100% (5/5) Dec 17-24 seasonal win rate (+4.21% avg)."
+  ],
+  "candidates": [
+    {
+      "trade_id": "T01",
+      "direction": "SHORT",
+      "ticker": "USDJPY=X",
+      "title": "USD/JPY Connors Exhaustion & BoJ Squeeze Short",
+      "asset_class": "FX",
+      "instrument": "USD/JPY Spot FX CFD / Micro 6J Futures Equivalent (20x)",
+      "support_count": 4,
+      "supporting_ids": [
+        "A43",
+        "A11",
+        "A15",
+        "A08"
+      ],
+      "opposing_ids": [
+        "A47"
+      ],
+      "avg_conviction": 6.5,
+      "entry_price": 162.13,
+      "planned_exit_time_cet": "2026-12-22 14:00 CET",
+      "duration_hours": 58,
+      "proposed_leverage": 15.0,
+      "stop_loss_price": 163.23,
+      "tp1_price": 160.9,
+      "tp2_price": 159.29,
+      "tp3_price": 157.66,
+      "stop_distance_pct": 0.68,
+      "approx_liquidation_pct": 6.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.57,
+      "base_roas_multiple": 1.2,
+      "bull_roas_multiple": 1.24,
+      "moonshot_roas_multiple": 1.41,
+      "legendary_playbooks": [
+        "L08 Connors RSI(2) + L05 Turtle ATR",
+        "L04 Paul Tudor Jones",
+        "L08 Connors Exhaustion",
+        "L01 Soros/Druckenmiller Central-Bank Break"
+      ],
+      "thesis_summary": "Post-FOMC (Warsh +25bps to 4.00%-4.25%) turbulence has pushed Fear & Greed to 8 (Extreme Fear) while compressing 7d/30d realized volatility across equities, FX, and crypto (0.27-0.67). A strict data-hygiene audit flags t | The hawkish Warsh",
+      "catalyst_and_timing": "Enter immediately at 162.13 (0.07% under 1m high 162.25) with multi-timeframe exhaustion (RSI(2)=95.57, RSI(14)=71.93, BB %B=0.93) and coiled 7d/30d vol (0.47) ahead of Dec 17 BoJ Day 1, Dec 18 BoJ ~1.50% rate hike decis",
+      "historical_evidence": "Per div09.json, USDJPY=X posted a -2.85% washout during the Dec 17-24 BoJ policy-shock window in 2022 (2022-12-19 to 2022-12-26) despite an 80.0% win rate in non-shock carry years ",
+      "key_kill_risks": [
+        "A dovish BoJ hold on Dec 18 combined with MoF silence above 162.25 could ignite a Turtle upside breakout; a hard Turtle stop at 163.55 (0.88",
+        "The main way this trade fails is a 'dovish hike'. If the BoJ delivers 1.50% but Ueda signals a long pause (or the hike is skipped or delayed"
+      ],
+      "quant_snapshot": {
+        "rsi2": 95.57,
+        "z20": 1.71,
+        "atr_pct": 0.49,
+        "vol_sq": 0.47,
+        "seas_dec17_24": 80.0,
+        "seas_avg": 0.15
+      }
+    },
+    {
+      "trade_id": "T02",
+      "direction": "SHORT",
+      "ticker": "USDCHF=X",
+      "title": "Short USD/CHF Post-FOMC Exhaustion & Sovereign Safe-Haven Break",
+      "asset_class": "FX",
+      "instrument": "Spot FX Margin / Rolling FX Forward (Short USD / Long CHF)",
+      "support_count": 2,
+      "supporting_ids": [
+        "A04",
+        "A13"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 8.0,
+      "entry_price": 0.8727,
+      "planned_exit_time_cet": "2026-12-23 17:00 CET",
+      "duration_hours": 156,
+      "proposed_leverage": 15.0,
+      "stop_loss_price": 0.8805,
+      "tp1_price": 0.8628,
+      "tp2_price": 0.8545,
+      "tp3_price": 0.8445,
+      "stop_distance_pct": 0.89,
+      "approx_liquidation_pct": 6.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.35,
+      "base_roas_multiple": 1.25,
+      "bull_roas_multiple": 1.3,
+      "moonshot_roas_multiple": 1.48,
+      "legendary_playbooks": [
+        "L09 Paulson/Burry",
+        "L03 Ed Thorp"
+      ],
+      "thesis_summary": "Chair Warsh's hawkish Dec 16 FOMC hike (+25bps to 4.00%-4.25%, 2027 median dot 4.625%) triggered an emotional risk washout (Fear & Greed = 8, VIX = 23.77) and drove the Dollar Index (DX-Y.NYB 106.586, +2.34\u03c3 Z-score, RSI | Post-FOMC hawkish",
+      "catalyst_and_timing": "Enter short at 0.8727 into post-Warsh-FOMC RSI(2)=94.83 exhaustion ahead of today's Dec 17 ECB Super-Thursday (where French EDP fiscal constraints block TPI relief and channel European safe-haven flows into CHF) and tomo",
+      "historical_evidence": "USDCHF=X Dec 17-24 5-year seasonality (2021-2025) shows an 80.0% win rate for USD/CHF shorts (long win rate only 20.0%, avg return -0.49%, max drop -1.79% in 2023), backed by DXY's",
+      "key_kill_risks": [
+        "A surprise BoJ hold on Dec 18 (15.5% Polymarket tail) paired with SNB verbal FX-intervention pushback against franc appreciation amid USTR's",
+        "A dovish BoJ hold on Dec 18 combined with a second wave of US Treasury yield spikes (>4.625% dot-plot repricing) could break USD/CHF cleanly"
+      ],
+      "quant_snapshot": {
+        "rsi2": 94.83,
+        "z20": 1.89,
+        "atr_pct": 0.84,
+        "vol_sq": 1.23,
+        "seas_dec17_24": 20.0,
+        "seas_avg": -0.49
+      }
+    },
+    {
+      "trade_id": "T03",
+      "direction": "LONG",
+      "ticker": "NVDA",
+      "title": "NVDA Reflexive AI-Act-2 Squeeze",
+      "asset_class": "Equities",
+      "instrument": "NVDA 5x CFD / Equity Perpetual (NVDABUSDT proxy)",
+      "support_count": 2,
+      "supporting_ids": [
+        "A31",
+        "A34"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 7.5,
+      "entry_price": 123.28,
+      "planned_exit_time_cet": "2026-12-23 15:30 CET",
+      "duration_hours": 147,
+      "proposed_leverage": 4.5,
+      "stop_loss_price": 117.47,
+      "tp1_price": 131.24,
+      "tp2_price": 138.51,
+      "tp3_price": 146.0,
+      "stop_distance_pct": 4.71,
+      "approx_liquidation_pct": 20.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.62,
+      "base_roas_multiple": 1.44,
+      "bull_roas_multiple": 1.52,
+      "moonshot_roas_multiple": 1.83,
+      "legendary_playbooks": [
+        "L01 Soros Social Reflexivity",
+        "L04 PTJ Crowd Exhaustion"
+      ],
+      "thesis_summary": "Peak macro fear and social capitulation collide with a textbook reflexive divergence: Chair Warsh's hawkish +25bps FOMC hike (4.00%-4.25%, 2027 dot 4.625%) drove DXY to an overbought +2.34 sigma extreme (RSI2 89.19) and  | Mainstream retail",
+      "catalyst_and_timing": "Enter at Dec 17 15:30 CET US cash open (post-BoE/ECB digest) right after NVDA's +3.41% anti-FOMC reversal confirmed the $118.25 capitulation floor; 7d/30d volatility compression (0.43) coiled under -30.71% distance from ",
+      "historical_evidence": "NVDA Dec 17-24 5-year seasonality (2021-2025) posts a 60.0% win rate and +7.54% median return (+11.31% in 2021, +7.54% in 2024, +10.34% in 2025), backed by SPX Dec 17-24 80.0% win ",
+      "key_kill_risks": [
+        "A surprise hawkish BoJ hike (>1.50%) or MoF yen intervention on Friday Dec 18 triggering a violent yen carry-trade unwind across US mega-cap",
+        "A hawkish BoJ 1.50% hike on Dec 18 triggering a USD/JPY carry-trade unwind or fresh US export-control/accounting headlines could break the $"
+      ],
+      "quant_snapshot": {
+        "rsi2": 53.91,
+        "z20": -1.25,
+        "atr_pct": 5.8,
+        "vol_sq": 0.43,
+        "seas_dec17_24": 60.0,
+        "seas_avg": 2.9
+      }
+    },
+    {
+      "trade_id": "T04",
+      "direction": "LONG",
+      "ticker": "BZ=F",
+      "title": "Hormuz Tanker Chokepoint Brent Dislocation Long",
+      "asset_class": "Energy",
+      "instrument": "ICE Brent Crude Futures CFD / Perp",
+      "support_count": 2,
+      "supporting_ids": [
+        "A01",
+        "A02"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 7.0,
+      "entry_price": 84.87,
+      "planned_exit_time_cet": "2026-12-23 14:00 CET",
+      "duration_hours": 158,
+      "proposed_leverage": 6.5,
+      "stop_loss_price": 82.1,
+      "tp1_price": 88.1,
+      "tp2_price": 91.85,
+      "tp3_price": 95.5,
+      "stop_distance_pct": 3.26,
+      "approx_liquidation_pct": 13.85,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.52,
+      "base_roas_multiple": 1.41,
+      "bull_roas_multiple": 1.49,
+      "moonshot_roas_multiple": 1.81,
+      "legendary_playbooks": [
+        "L10 Marc Rich/Andrew Hall"
+      ],
+      "thesis_summary": "Macro markets are digesting the hawkish Warsh Fed +25bps hike (DXY stretched to 106.59 at +2.34 sigma, Crypto F&G at 8 Extreme Fear) ahead of Super-Thursday BoE/ECB and Friday BoJ/Triple Witching. That dollar surge tempo | Brent is in a dow",
+      "catalyst_and_timing": "Enter immediately on Globex at $84.87 while Brent lags WTI's +3.51% bounce and sits just above its $82.60 1m low; physical shipowner war-risk repricing after the 4-tanker explosions, SNSC blockade-breaking orders, weeken",
+      "historical_evidence": "BZ=F exhibits a 100.0% win rate (5/5 years, 2021-2025) over the Dec 17-24 window with +4.28% average return, +4.29% median return, +6.91% best (2021), and +0.53% worst (2024); comb",
+      "key_kill_risks": [
+        "My own hawkish blind spot: unannounced Oman/Qatar US-Iran backchannel de-escalation halting IRGC naval harassment, or a Dec 18 BoJ 1.50% rat",
+        "A ceasefire or US-Iran diplomatic headline can gap Brent 5-7% lower, through the stop, especially over the 19-20 Dec weekend. The stop is un"
+      ],
+      "quant_snapshot": {
+        "rsi2": 53.18,
+        "z20": -1.59,
+        "atr_pct": 3.58,
+        "vol_sq": 0.88,
+        "seas_dec17_24": 100.0,
+        "seas_avg": 4.28
+      }
+    },
+    {
+      "trade_id": "T05",
+      "direction": "SHORT",
+      "ticker": "BTCUSDT",
+      "title": "Fade a failed Bitcoin rebound",
+      "asset_class": "Crypto",
+      "instrument": "BTCUSDT Perpetual Futures",
+      "support_count": 3,
+      "supporting_ids": [
+        "A21",
+        "A50",
+        "A33"
+      ],
+      "opposing_ids": [
+        "A25"
+      ],
+      "avg_conviction": 4.0,
+      "entry_price": 44176.48,
+      "planned_exit_time_cet": "2026-12-21 01:40 CET",
+      "duration_hours": 96,
+      "proposed_leverage": 3.0,
+      "stop_loss_price": 45943.54,
+      "tp1_price": 42378.5,
+      "tp2_price": 40328.71,
+      "tp3_price": 38835.54,
+      "stop_distance_pct": 4.0,
+      "approx_liquidation_pct": 30.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.18,
+      "base_roas_multiple": 1.2,
+      "bull_roas_multiple": 1.23,
+      "moonshot_roas_multiple": 1.36,
+      "legendary_playbooks": [
+        "L08 Connors / Niederhoffer requires RSI(2) below 12 for a washout long. At 17.01 the signal is absent. L04 PTJ reward to risk at TP2 is 2.57 to 1. Require at least 2.5 to 1.",
+        "L03 Thorp fractional Kelly + L07 Taleb cash barbell + L05 ATR sizing. The stop is 0.526 ATR above entry, beyond the 24h high. The short has linear exposure until exits.",
+        "L03 Ed Thorp Signal Filter"
+      ],
+      "thesis_summary": "I favor a short on a failed rebound. Bitcoin has fallen 26.31% in 20 days, and seven straight Fear & Greed readings of 5\u20138 have yet to produce a sustained reversal. Early short liquidations make a squeeze above the prior | BTC has lost 26.3",
+      "catalyst_and_timing": "From 01:40 CET, require a 15-minute close below the entry and sell only a retest from below. Cancel if unfilled by 06:00 CET or if spot breaks $45,240 first. Watch Dec 17\u201318 central bank decisions for a retest of $42,507",
+      "historical_evidence": "div05.json, 1,000-day BTC backtest with F&G <= 10. Across 43 seven-day observations the mean was -0.97%, median -1.73% and long win rate 41.9%. Three-day mean was -0.09% with 51.1%",
+      "key_kill_risks": [
+        "Renewed ETF demand could force shorts to cover above the prior high. The stop is 3.03% away, inside one daily ATR. Estimated loss at the sto",
+        "An oversold squeeze can cross the 4% stop inside one ATR. Skip if total costs exceed 20 bp or the venue liquidation distance is \u22645.8%. A gap"
+      ],
+      "quant_snapshot": {
+        "rsi2": 17.01,
+        "z20": -0.97,
+        "atr_pct": 7.61,
+        "vol_sq": 0.43,
+        "seas_dec17_24": 50.0,
+        "seas_avg": -2.7
+      }
+    },
+    {
+      "trade_id": "T06",
+      "direction": "LONG",
+      "ticker": "TAOUSDT",
+      "title": "Livermore AI-Leader Rotation Long on Bittensor (TAO)",
+      "asset_class": "Crypto",
+      "instrument": "Perpetual Futures",
+      "support_count": 1,
+      "supporting_ids": [
+        "A28"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 8.0,
+      "entry_price": 150.9,
+      "planned_exit_time_cet": "2026-12-21 02:00 CET",
+      "duration_hours": 96,
+      "proposed_leverage": 4.0,
+      "stop_loss_price": 142.6,
+      "tp1_price": 163.5,
+      "tp2_price": 173.5,
+      "tp3_price": 188.5,
+      "stop_distance_pct": 5.5,
+      "approx_liquidation_pct": 22.5,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.72,
+      "base_roas_multiple": 1.48,
+      "bull_roas_multiple": 1.59,
+      "moonshot_roas_multiple": 2.0,
+      "legendary_playbooks": [
+        "L06 Jesse Livermore"
+      ],
+      "thesis_summary": "Despite Chair Warsh's hawkish +25bps FOMC hike pinning Crypto Fear & Greed at Extreme Fear (8) and dragging BTC (-0.62%) and ETH (-1.65%) lower, AI-linked equities and crypto infrastructure are flashing textbook Livermor",
+      "catalyst_and_timing": "AI semis (SOXL/NVDA) have already shrugged off the FOMC shock, and TAO is the #1 liquid crypto AI leader (+4.14% 24h, 3x the volume of FET+RENDER combined) coiled inside a 0.46 7d/30d volatility squeeze. Entering at $150",
+      "historical_evidence": "BTC Extreme Fear <=10 backtest (n=47) shows 3-day forward win rate inflecting to 51.1% (best +11.29%) versus 7-day deterioration to 41.9% (-1.73% median), while TAO Dec 17-24 full-",
+      "key_kill_risks": [
+        "A hawkish BoJ hike (~1.50%) or USD/JPY >162 intervention shock on Dec 18 triggering an indiscriminate global carry-trade liquidation that dr"
+      ],
+      "quant_snapshot": {
+        "rsi2": 78.11,
+        "z20": -0.48,
+        "atr_pct": 8.04,
+        "vol_sq": 0.46,
+        "seas_dec17_24": 0.0,
+        "seas_avg": -5.79
+      }
+    },
+    {
+      "trade_id": "T07",
+      "direction": "SHORT",
+      "ticker": "^N225",
+      "title": "BoJ 1.50% Hike & Yen-Carry Unwind Nikkei Short",
+      "asset_class": "Equities",
+      "instrument": "Index CFD",
+      "support_count": 1,
+      "supporting_ids": [
+        "A40"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 8.0,
+      "entry_price": 58796.8,
+      "planned_exit_time_cet": "2026-12-21 02:00 CET",
+      "duration_hours": 96,
+      "proposed_leverage": 10.0,
+      "stop_loss_price": 59737.55,
+      "tp1_price": 57450.35,
+      "tp2_price": 56380.25,
+      "tp3_price": 54651.63,
+      "stop_distance_pct": 1.6,
+      "approx_liquidation_pct": 9.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.57,
+      "base_roas_multiple": 1.33,
+      "bull_roas_multiple": 1.41,
+      "moonshot_roas_multiple": 1.71,
+      "legendary_playbooks": [
+        "L01 Soros Regional Divergence"
+      ],
+      "thesis_summary": "Chair Warsh's hawkish FOMC hike to 4.00%-4.25% (2027 dots 4.625%, DXY >106.3, Fear & Greed = 8) has split global equities into an extreme regional divergence. European indices have already capitulated into deep oversold ",
+      "catalyst_and_timing": "Fade live Tokyo strength at 2026-12-17 02:00 CET (58,796.8, RSI2=62.28 rip below falling 50d SMA) on BoJ Day 1 ahead of Friday Dec 18's BoJ +25bp hike to 1.50% (03:30-04:30 CET), Ueda's 07:30 CET presser, MoF USD/JPY >16",
+      "historical_evidence": "In the Dec 19-26, 2022 BoJ hawkish policy shock window, ^N225 fell -3.05% (and -0.83% in Dec 17-24, 2024), pulling 5-year Dec 17-24 ^N225 average return down to +0.03% versus +0.40",
+      "key_kill_risks": [
+        "A surprise BoJ dovish hold at 1.25% or explicitly dovish Ueda 2027 pause guidance without MoF FX intervention drives USD/JPY >164 and squeez"
+      ],
+      "quant_snapshot": {
+        "rsi2": 62.28,
+        "z20": -0.22,
+        "atr_pct": 2.26,
+        "vol_sq": 0.77,
+        "seas_dec17_24": 60.0,
+        "seas_avg": 0.03
+      }
+    },
+    {
+      "trade_id": "T08",
+      "direction": "LONG",
+      "ticker": "VTHOUSDT",
+      "title": "VTHO funding squeeze",
+      "asset_class": "Crypto",
+      "instrument": "Perpetual Futures",
+      "support_count": 2,
+      "supporting_ids": [
+        "A24",
+        "A48"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 5.5,
+      "entry_price": 0.0003553,
+      "planned_exit_time_cet": "2026-12-20 01:36 CET",
+      "duration_hours": 84,
+      "proposed_leverage": 3.0,
+      "stop_loss_price": 0.00032925651,
+      "tp1_price": 0.00038024206,
+      "tp2_price": 0.00040635661,
+      "tp3_price": 0.00047741661,
+      "stop_distance_pct": 7.33,
+      "approx_liquidation_pct": 30.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.96,
+      "base_roas_multiple": 1.33,
+      "bull_roas_multiple": 1.49,
+      "moonshot_roas_multiple": 2.03,
+      "legendary_playbooks": [
+        "L03 Ed Thorp Funding Edge",
+        "L04 PTJ Squeeze Ignition"
+      ],
+      "thesis_summary": "The 01:30 CET division snapshot put Fear & Greed at 8, with NEAR down 3.431%, SOL down 1.701% and BTC down 0.623% while ENA and ZEC gained 6.563% and 5.389%. VTHO showed relative strength in the live perp tape, but a fre | The supplied snap",
+      "catalyst_and_timing": "The 05:00 CET funding settlement is the first catalyst. A rising price alongside falling OI and a narrowing discount would support the short-covering thesis. Use 650 CHF of isolated margin and close by the 72-hour deadli",
+      "historical_evidence": "Binance's prior 24-hour positioning cycle lifted VTHO open interest from 2,751,719,837 to 8,272,911,692 units (+200.65%) through 01:00 CET on Dec 17. The available sample contains ",
+      "key_kill_risks": [
+        "The discount can close through a falling index while funding resets. The stop is 4.67% below entry, implying about 121 CHF loss at a clean f",
+        "Already +19.9% in 24h: squeeze may be spent. Negative funding can reflect hedging or collapsing spot demand; no verified OI expansion, liqui"
+      ],
+      "quant_snapshot": {}
+    },
+    {
+      "trade_id": "T09",
+      "direction": "LONG",
+      "ticker": "^GSPC",
+      "title": "Warsh-Washout Santa Fade (S&P RSI2 Capitulation Long)",
+      "asset_class": "Equities",
+      "instrument": "US500 index CFD / MES micro E-mini Mar-27 futures (5x notional)",
+      "support_count": 2,
+      "supporting_ids": [
+        "A35",
+        "A32"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 6.0,
+      "entry_price": 6893.46,
+      "planned_exit_time_cet": "2026-12-23 21:30 CET",
+      "duration_hours": 159,
+      "proposed_leverage": 4.5,
+      "stop_loss_price": 6691.48,
+      "tp1_price": 7009.27,
+      "tp2_price": 7103.71,
+      "tp3_price": 7213.32,
+      "stop_distance_pct": 2.93,
+      "approx_liquidation_pct": 20.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.04,
+      "base_roas_multiple": 1.11,
+      "bull_roas_multiple": 1.13,
+      "moonshot_roas_multiple": 1.21,
+      "legendary_playbooks": [
+        "L08/L09 Contrarian Panic Fade (Connors RSI2<5 + Paulson/Burry consensus-exhaustion fade) with L02 Z-score mean reversion",
+        "L08 Connors Retail Fade (late entry, RSI(2) trigger already partly spent)"
+      ],
+      "thesis_summary": "After Chair Warsh's hawkish +25bp FOMC hike (to 4.00-4.25%, 2027 dots at 4.625%), the market washed out across assets: ^GSPC fell -5.0% in 5 sessions to 6893, sitting below its lower Bollinger band (%B -0.02), and DXY su | Rate-fear washout",
+      "catalyst_and_timing": "Enter on the US cash open on Super-Thursday, Dec 17 (limit at about 6893, scaling 50% at the open and 50% on any BoE/ECB-driven flush toward 6850). The FOMC shock is already priced. Friday's Triple Witching and index reb",
+      "historical_evidence": "In the slice's 5-year Dec 17-24 study, ^GSPC rose in 4 of 5 years (80%), averaging +1.53% (2021 +3.69%, 2022 +0.30%, 2023 +0.72%, 2024 -0.17%, 2025 +3.13%), with a worst case of on",
+      "key_kill_risks": [
+        "A BoJ hike to 1.50% on Dec 18, combined with MoF intervention above 162 USD/JPY, could force a yen-carry unwind like August 2024, extending ",
+        "The Connors signal fired at the Dec 15 close and after the Dec 16 bounce RSI(2) is likely near neutral. The index is 7.8% below its 50-day a"
+      ],
+      "quant_snapshot": {
+        "rsi2": 3.71,
+        "z20": -2.08,
+        "atr_pct": 1.71,
+        "vol_sq": 0.63,
+        "seas_dec17_24": 80.0,
+        "seas_avg": 1.53
+      }
+    },
+    {
+      "trade_id": "T10",
+      "direction": "LONG",
+      "ticker": "EURUSD=X",
+      "title": "Lagarde Fade: EURUSD Oversold Snapback",
+      "asset_class": "FX",
+      "instrument": "EUR/USD spot/CFD, 8x leverage",
+      "support_count": 2,
+      "supporting_ids": [
+        "A07",
+        "A12"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 5.5,
+      "entry_price": 1.0675,
+      "planned_exit_time_cet": "2026-12-21 14:50 CET",
+      "duration_hours": 96,
+      "proposed_leverage": 9.0,
+      "stop_loss_price": 1.0612,
+      "tp1_price": 1.0738,
+      "tp2_price": 1.0792,
+      "tp3_price": 1.0858,
+      "stop_distance_pct": 0.59,
+      "approx_liquidation_pct": 10.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.86,
+      "base_roas_multiple": 1.08,
+      "bull_roas_multiple": 1.09,
+      "moonshot_roas_multiple": 1.15,
+      "legendary_playbooks": [
+        "L04 Paul Tudor Jones",
+        "L02 Jim Simons Stat-Arb"
+      ],
+      "thesis_summary": "Hawkish Warsh Fed hike has sent DXY above 106 (Z +2.34, RSI2 89) while EURUSD sits at 1.0675, -2.2 sigma with RSI2 10.6 and below the lower Bollinger band, in Extreme Fear (F&G 8). Eurozone is in stagflation-lite: headli | DXY is 2.34 stand",
+      "catalyst_and_timing": "Enter only after the 14:15 CET rate decision and 14:45 presser confirm no hawkish surprise beyond the priced +25bp. PTJ-style: buy the capitulation when the 'good news' (Fed hike, ECB hike) is already priced and price st",
+      "historical_evidence": "RSI2<10 plus Z<-2 on EURUSD has historically mean-reverted within 3-5 sessions more often than not; Dec 17-24 EURUSD window was positive in 3 of the last 5 years (avg +0.25%, best ",
+      "key_kill_risks": [
+        "Trend continuation: DXY breakout (Turtle 20d long) after a hawkish Fed hike, a hawkish-pause Lagarde or a dovish-end-of-cycle signal could p",
+        "Dovish guidance could extend the dollar breakout. The 1.0622 stop is 0.469% below entry versus a 6% ceiling at 10\u00d7. A fill at the stop impli"
+      ],
+      "quant_snapshot": {
+        "rsi2": 10.61,
+        "z20": -2.2,
+        "atr_pct": 0.7,
+        "vol_sq": 1.3,
+        "seas_dec17_24": 60.0,
+        "seas_avg": 0.25
+      }
+    },
+    {
+      "trade_id": "T11",
+      "direction": "SHORT",
+      "ticker": "SOLUSDT",
+      "title": "SOL Pivot-Break Short",
+      "asset_class": "Crypto",
+      "instrument": "Perpetual Futures",
+      "support_count": 2,
+      "supporting_ids": [
+        "A23",
+        "A44"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 5.0,
+      "entry_price": 54.31,
+      "planned_exit_time_cet": "2026-12-21 01:45 CET",
+      "duration_hours": 96,
+      "proposed_leverage": 4.5,
+      "stop_loss_price": 57.19,
+      "tp1_price": 50.46,
+      "tp2_price": 47.16,
+      "tp3_price": 44.17,
+      "stop_distance_pct": 5.31,
+      "approx_liquidation_pct": 20.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.48,
+      "base_roas_multiple": 1.47,
+      "bull_roas_multiple": 1.54,
+      "moonshot_roas_multiple": 1.84,
+      "legendary_playbooks": [
+        "L06 Jesse Livermore",
+        "L05/Qlib Volatility Expansion (Turtle breakout, trend side)"
+      ],
+      "thesis_summary": "Risk-off after the hawkish FOMC hike: F&G is 8, BTC is -26% over 20 days, and SOL (-24% over 20 days) has made lower daily highs since 13 Dec. TAO is the relative-strength leader (+2% over 5 days against SOL -5% and SUI  | Post-hike risk-of",
+      "catalyst_and_timing": "Short the weak tape before ECB/BoE on 17 Dec and BoJ plus Triple Witching on 18 Dec. Add nothing unless 52.00 breaks. Scale out 40/35/25% at TP1/TP2/TP3, move the stop to breakeven after TP1, and close by 21 Dec 01:45 CE",
+      "historical_evidence": "SOL 17-24 Dec: 2024 -11.68%, 2025 -0.60%; 0 of 2 up years, average -6.14% (only 2 samples). BTC 7-day forward with F&G <=10: 41.9% win rate, average -0.97%, median -1.73% (43 sampl",
+      "key_kill_risks": [
+        "Short squeeze from oversold: RSI2 11.21 is a Connors long signal, the volatility squeeze can resolve upward, and the 57.00 stop is inside on",
+        "Compression gives no direction. RSI2 11 and Extreme Fear set up a short squeeze or BoJ relief rally; a gap through the stop on the thin week"
+      ],
+      "quant_snapshot": {
+        "rsi2": 11.21,
+        "z20": -1.12,
+        "atr_pct": 7.97,
+        "vol_sq": 0.27,
+        "seas_dec17_24": 0.0,
+        "seas_avg": -6.14
+      }
+    },
+    {
+      "trade_id": "T12",
+      "direction": "LONG",
+      "ticker": "NUGT",
+      "title": "NUGT 2x Gold Miner Post-FOMC Flush Reversal",
+      "asset_class": "Metals",
+      "instrument": "Leveraged ETF (1x spot on 2x daily ETP; 2x effective ETP leverage)",
+      "support_count": 1,
+      "supporting_ids": [
+        "A46"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 8.0,
+      "entry_price": 102.11,
+      "planned_exit_time_cet": "2026-12-22 15:30 CET",
+      "duration_hours": 120,
+      "proposed_leverage": 2.0,
+      "stop_loss_price": 93.5,
+      "tp1_price": 111.5,
+      "tp2_price": 119.5,
+      "tp3_price": 126.8,
+      "stop_distance_pct": 8.43,
+      "approx_liquidation_pct": 45.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.02,
+      "base_roas_multiple": 1.27,
+      "bull_roas_multiple": 1.31,
+      "moonshot_roas_multiple": 1.48,
+      "legendary_playbooks": [
+        "L07 Taleb Bounded Leveraged ETP"
+      ],
+      "thesis_summary": "Post-FOMC hawkish shock (Warsh +25bps to 4.00%-4.25%, 2027 dot 4.625%) drove DXY above 106.3 (Z20 +2.34 sigma, RSI2 89.19) and pushed Crypto/Macro Fear & Greed to Extreme Fear (8), creating violent cross-asset dispersion",
+      "catalyst_and_timing": "Enter at Dec 17 US cash open ($102.11) after the FOMC/DXY>106.3 washout pushed NUGT down -19.64% in 5 days. Dec 18 BoJ hike (84.5% priced) + MoF USD/JPY >162 intervention watch + Triple Witching rebalance flows provide a",
+      "historical_evidence": "In div10.json Dec 17-24 backtests (2021-2025), GC=F won 80.0% of years (avg +1.00%, median +1.41%, best +2.95% in 2025, worst -1.00%) and SI=F won 80.0% (avg +2.62%, best +7.24%), ",
+      "key_kill_risks": [
+        "BoJ passes/delays hike on Dec 18 or hawkish BoE/ECB surprises push DXY >107.5 and GC=F below $3,600, triggering 2x daily miner compounding l"
+      ],
+      "quant_snapshot": {}
+    },
+    {
+      "trade_id": "T13",
+      "direction": "LONG",
+      "ticker": "CL=F",
+      "title": "Crude Christmas Drift (5/5 base rate + oversold)",
+      "asset_class": "Energy",
+      "instrument": "WTI Crude Oil CFD / Feb-2027 NYMEX CL (CLG27) or Micro MCL; do not hold the expiring Jan-27 contract",
+      "support_count": 2,
+      "supporting_ids": [
+        "A41",
+        "A18"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 5.5,
+      "entry_price": 78.75,
+      "planned_exit_time_cet": "2026-12-23 20:00 CET",
+      "duration_hours": 141,
+      "proposed_leverage": 5.5,
+      "stop_loss_price": 75.3,
+      "tp1_price": 81.4,
+      "tp2_price": 83.35,
+      "tp3_price": 85.5,
+      "stop_distance_pct": 4.38,
+      "approx_liquidation_pct": 16.36,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.33,
+      "base_roas_multiple": 1.26,
+      "bull_roas_multiple": 1.3,
+      "moonshot_roas_multiple": 1.47,
+      "legendary_playbooks": [
+        "L02 Simons Calendar Drift",
+        "L10 Marc Rich/Andrew Hall"
+      ],
+      "thesis_summary": "Post-Warsh +25bps hawkish shock has produced a textbook pre-Christmas washout: S&P 500 RSI(2) 3.71 at a -2.08 sigma 20d Z-score, crypto Fear & Greed 8, DXY >106 and WTI -12.1% below its 50d SMA. Historically this is prec | Physical disrupti",
+      "catalyst_and_timing": "Crude has the cleanest Dec 17-24 base rate in the div09 universe (5/5 up, median +4.31%) and is entering the window at -12.1% vs its 50d SMA after a post-FOMC dollar flush, so the seasonal drift and mean reversion line u",
+      "historical_evidence": "div09 CL=F Dec 17-24 seasonality (5 yrs): 2021 +6.65%, 2022 +5.77%, 2023 +4.28%, 2024 +0.03%, 2025 +4.31%. Win rate 100%, avg +4.21%, median +4.31%, best +6.65%, worst +0.03%. For ",
+      "key_kill_risks": [
+        "n=5 is a thin sample, and 2024 was essentially flat (+0.03%), so the true edge may be about 60-65% rather than 100%. A sustained DXY breakou",
+        "Entry is a supplied snapshot, not a verified live executable price. Rising inventories or restored shipping can overwhelm disruption premium"
+      ],
+      "quant_snapshot": {
+        "rsi2": 67.25,
+        "z20": -1.17,
+        "atr_pct": 3.83,
+        "vol_sq": 0.94,
+        "seas_dec17_24": 100.0,
+        "seas_avg": 4.21
+      }
+    },
+    {
+      "trade_id": "T14",
+      "direction": "LONG",
+      "ticker": "NG=F",
+      "title": "Henry Hub $4.10 Winter Breakout & Transatlantic LNG Squeeze",
+      "asset_class": "Energy",
+      "instrument": "Natural Gas CFD",
+      "support_count": 1,
+      "supporting_ids": [
+        "A19"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 8.0,
+      "entry_price": 3.93,
+      "planned_exit_time_cet": "2026-12-21 18:00 CET",
+      "duration_hours": 112,
+      "proposed_leverage": 4.0,
+      "stop_loss_price": 3.6698,
+      "tp1_price": 4.1599,
+      "tp2_price": 4.3599,
+      "tp3_price": 4.9498,
+      "stop_distance_pct": 6.62,
+      "approx_liquidation_pct": 22.5,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.65,
+      "base_roas_multiple": 1.35,
+      "bull_roas_multiple": 1.51,
+      "moonshot_roas_multiple": 2.04,
+      "legendary_playbooks": [
+        "L07 Taleb Asymmetric Tail"
+      ],
+      "thesis_summary": "Chair Warsh's hawkish +25bps FOMC hike (4.00%-4.25%) and DXY >106.3 surge crushed macro beta into Extreme Fear (8), yet Henry Hub Natural Gas (NG=F $3.93, +2.03% 1d, +7.73% 5d, +25.88% 1m) decoupled upward on physical wi",
+      "catalyst_and_timing": "Enter NG=F at $3.93 in overnight Globex ahead of European gas desk open (08:00 CET) and Thursday's 16:30 CET EIA storage draw (-43 to -50 Bcf consensus), holding across the Friday-to-Monday GFS/ECMWF late-December/Januar",
+      "historical_evidence": "NG=F Dec 17-24 5-year seasonality (2021-2025) posts an 80.0% win rate with +5.38% mean (+5.42% median) return and explosive right-tail winter bursts of +19.29% in 2024 and +10.03% ",
+      "key_kill_risks": [
+        "US underground storage still holds a +4.6% surplus over the 5-year average (3,811 vs 3,642 Bcf) with ~114 Bcf/d output; a sub-38 Bcf EIA dra"
+      ],
+      "quant_snapshot": {
+        "rsi2": 65.8,
+        "z20": 1.47,
+        "atr_pct": 5.31,
+        "vol_sq": 0.94,
+        "seas_dec17_24": 80.0,
+        "seas_avg": 5.38
+      }
+    },
+    {
+      "trade_id": "T15",
+      "direction": "SHORT",
+      "ticker": "TLT",
+      "title": "Conditional Treasury duration fade",
+      "asset_class": "Rates",
+      "instrument": "TLT margin short, subject to borrow availability; 5x notional relative to allocated trading capital",
+      "support_count": 2,
+      "supporting_ids": [
+        "A06",
+        "A09"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 5.0,
+      "entry_price": 81.64,
+      "planned_exit_time_cet": "2026-12-22 15:30 CET",
+      "duration_hours": 108,
+      "proposed_leverage": 5.0,
+      "stop_loss_price": 82.9,
+      "tp1_price": 80.8,
+      "tp2_price": 79.9,
+      "tp3_price": 79.02,
+      "stop_distance_pct": 1.54,
+      "approx_liquidation_pct": 18.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.38,
+      "base_roas_multiple": 1.08,
+      "bull_roas_multiple": 1.1,
+      "moonshot_roas_multiple": 1.16,
+      "legendary_playbooks": [
+        "L01 Druckenmiller/Soros",
+        "L09 Paulson/Burry"
+      ],
+      "thesis_summary": "Restrictive-policy repricing supports a conditional short-duration trade, but the supplied calendar misdates the FOMC: the official hike occurred December 9, not December 16. The December 16 slice shows TLT down 0.838%,  | Sticky UK inflati",
+      "catalyst_and_timing": "Conditional entry at the December 17 US cash open only if a refreshed executable quote permits entry near the verified 81.64 close and Treasury yields remain firm; otherwise reprice the setup before entry. Hawkish 2027 p",
+      "historical_evidence": "Supplied five-year seasonal sample reports TLT average -1.72%, median -1.29%, with 3/5 negative observations; December 2022 -4.91% and December 2024 -3.06%. These are unverified sl",
+      "key_kill_risks": [
+        "A credible inflation-fighting Fed can lower long-run inflation expectations and rally long Treasuries despite higher short rates; growth con",
+        "Dovish BoE guidance or a flight into Treasuries can lift TLT despite sticky inflation; a TLT short is an outright duration trade, not a pure"
+      ],
+      "quant_snapshot": {
+        "rsi2": 24.25,
+        "z20": 0.66,
+        "atr_pct": 0.94,
+        "vol_sq": 0.75,
+        "seas_dec17_24": 40.0,
+        "seas_avg": -1.72
+      }
+    },
+    {
+      "trade_id": "T16",
+      "direction": "LONG",
+      "ticker": "ETHUSDT",
+      "title": "ETH Post-FOMC Cross-Asset Stat-Arb Mean Reversion",
+      "asset_class": "Crypto",
+      "instrument": "Perpetual Futures",
+      "support_count": 1,
+      "supporting_ids": [
+        "A22"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 7.0,
+      "entry_price": 1364.75,
+      "planned_exit_time_cet": "2026-12-23 02:00 CET",
+      "duration_hours": 144,
+      "proposed_leverage": 4.0,
+      "stop_loss_price": 1292.01,
+      "tp1_price": 1468.06,
+      "tp2_price": 1555.0,
+      "tp3_price": 1664.99,
+      "stop_distance_pct": 5.33,
+      "approx_liquidation_pct": 22.5,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.62,
+      "base_roas_multiple": 1.44,
+      "bull_roas_multiple": 1.54,
+      "moonshot_roas_multiple": 1.88,
+      "legendary_playbooks": [
+        "L02 Jim Simons Stat-Arb"
+      ],
+      "thesis_summary": "Post-hawkish Warsh FOMC (+25bps to 4.00%-4.25%, 2027 dot 4.625%), crypto sits in acute Extreme Fear (F&G=8, up from 5) as DXY surges to +2.34 sigma (RSI2=89.19) and total crypto mcap slides -3.63% to $1.657T. ETH/BTC has",
+      "catalyst_and_timing": "Enter at $1,364.75 into post-FOMC Extreme Fear exhaustion (ETH RSI14=29.96, Z=-1.10, vol squeeze 0.58) with a hard stop at $1,292 (-5.33%, safely beneath the $1,304.55 24h washout low and well inside 60/4=15% liquidation",
+      "historical_evidence": "In div05.json backtests (2021-2025), Dec 17-24 shows an 80% win rate for S&P 500 (avg +1.53%) and an 80% pullback rate for DXY (avg -0.24%, 4 of 5 years negative), while BTC F&G<=1",
+      "key_kill_risks": [
+        "A hawkish Dec 18 BoJ hike above 1.50% sparking a violent JPY carry unwind (USD/JPY collapse from >162) or accelerated spot ETH ETF redemptio"
+      ],
+      "quant_snapshot": {
+        "rsi2": 17.36,
+        "z20": -1.1,
+        "atr_pct": 7.69,
+        "vol_sq": 0.58,
+        "seas_dec17_24": 50.0,
+        "seas_avg": -3.12
+      }
+    },
+    {
+      "trade_id": "T17",
+      "direction": "LONG",
+      "ticker": "AUDJPY=X",
+      "title": "AUDJPY panic long, exit before BoJ",
+      "asset_class": "FX",
+      "instrument": "FX CFD",
+      "support_count": 1,
+      "supporting_ids": [
+        "A14"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 7.0,
+      "entry_price": 103.708,
+      "planned_exit_time_cet": "2026-12-18 03:30 CET",
+      "duration_hours": 26,
+      "proposed_leverage": 8.0,
+      "stop_loss_price": 101.85,
+      "tp1_price": 105.78,
+      "tp2_price": 108.37,
+      "tp3_price": 109.93,
+      "stop_distance_pct": 1.79,
+      "approx_liquidation_pct": 11.25,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 2.51,
+      "base_roas_multiple": 1.27,
+      "bull_roas_multiple": 1.31,
+      "moonshot_roas_multiple": 1.48,
+      "legendary_playbooks": [
+        "L05 Turtle ATR (stop 1.8% = 1.78x ATR14) for sizing only; entry signal is L08 Connors RSI2 panic at F&G 8"
+      ],
+      "thesis_summary": "Extreme Fear (F&G 8, 7-day range 5-8) after a hawkish FOMC hike to 4.00%-4.25% pushed DXY to 106.59 and washed out carry. AUDJPY (103.708) is down 3.5% over one month and sits at its 1-month low zone (103.40), with RSI2 ",
+      "catalyst_and_timing": "Enter at extreme panic (RSI2 8.04, F&G 8) into the Dec 17 BoE/ECB session; time-stop at 03:30 CET Dec 18, before the BoJ decision, so the trade is not held through a yen-hawkish or MoF intervention shock. TP1 (+2.0%) is ",
+      "historical_evidence": "Only measured stat in div03: AUDJPY Dec 17-24 seasonality over 5 years, 3 of 5 positive (60% win), avg +0.56%, median +1.51%, worst -2.04% (2022-12-19 to 12-26). No RSI2<10 backtes",
+      "key_kill_risks": [
+        "Kill risk: a BoJ hike with hawkish guidance or MoF intervention above USDJPY 162 spikes the yen and breaks the stop at 101.85; the 1-month l"
+      ],
+      "quant_snapshot": {
+        "rsi2": 8.04,
+        "z20": -2.39,
+        "atr_pct": 1.01,
+        "vol_sq": 1.19,
+        "seas_dec17_24": 60.0,
+        "seas_avg": 0.56
+      }
+    },
+    {
+      "trade_id": "T18",
+      "direction": "LONG",
+      "ticker": "POLYMARKET:BOJ_HIKE_YES",
+      "title": "BoJ Hike Cross-Venue Discount Arb",
+      "asset_class": "Prediction",
+      "instrument": "Polymarket binary YES shares (USDC), held to resolution",
+      "support_count": 1,
+      "supporting_ids": [
+        "A05"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 8.0,
+      "entry_price": 0.845,
+      "planned_exit_time_cet": "2026-12-18 06:00 CET",
+      "duration_hours": 28,
+      "proposed_leverage": 1.0,
+      "stop_loss_price": 0.7,
+      "tp1_price": 0.92,
+      "tp2_price": 0.96,
+      "tp3_price": 1.0,
+      "stop_distance_pct": 17.16,
+      "approx_liquidation_pct": 100.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 0.79,
+      "base_roas_multiple": 1.11,
+      "bull_roas_multiple": 1.13,
+      "moonshot_roas_multiple": 1.18,
+      "legendary_playbooks": [
+        "L03 Ed Thorp Fractional Kelly: true p ~0.92 (consensus across Public, Decrypt and Kalshi) vs price 0.845 gives net odds b=0.183, full Kelly f*=(p(b+1)-1)/b \u2248 0.48; quarter Kelly \u2248 12% of 5,000 CHF = 600 CHF"
+      ],
+      "thesis_summary": "Risk-off capitulation: Warsh's hawkish +25bp FOMC (4.00-4.25%, 2027 dots 4.625%) pushed DXY to 106.6, Fear & Greed has sat at 5-8 for 7 straight days, and gold (-1.5% d/d) and BTC (~$44k implied by BTC/gold 12.0 oz x $3,",
+      "catalyst_and_timing": "The BoJ decision lands around 04:00-05:00 CET on Dec 18. The market resolves within about 28h, so capital is locked for a single day. Why now: the FOMC-driven yen slide (USD/JPY >162) leaves Tokyo needing a hike to avoid",
+      "historical_evidence": "BoJ has not surprised against a >85%-priced consensus since the Jan 2024 sources-leak regime began. Dec 2025's hike was priced 96-98% on Polymarket and delivered, and the Mar 2024,",
+      "key_kill_risks": [
+        "Hawkish-Fed contagion and extreme risk-off (F&G 8) could lead Ueda to defer the hike to January citing market instability, as the Aug 2024 c"
+      ],
+      "quant_snapshot": {}
+    },
+    {
+      "trade_id": "T19",
+      "direction": "LONG",
+      "ticker": "SI=F",
+      "title": "Silver Ratio Snapback",
+      "asset_class": "Metals",
+      "instrument": "Silver Futures CFD / XAGUSD",
+      "support_count": 2,
+      "supporting_ids": [
+        "A17",
+        "A45"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 5.0,
+      "entry_price": 42.665,
+      "planned_exit_time_cet": "2026-12-23 19:00 CET",
+      "duration_hours": 152,
+      "proposed_leverage": 4.0,
+      "stop_loss_price": 39.85,
+      "tp1_price": 44.43,
+      "tp2_price": 45.7,
+      "tp3_price": 47.08,
+      "stop_distance_pct": 6.6,
+      "approx_liquidation_pct": 22.5,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.08,
+      "base_roas_multiple": 1.23,
+      "bull_roas_multiple": 1.27,
+      "moonshot_roas_multiple": 1.41,
+      "legendary_playbooks": [
+        "L05 Turtle ATR Scaling",
+        "L02 Simons Intermarket Ratio"
+      ],
+      "thesis_summary": "Post-FOMC hawkish washout with a strong dollar and Extreme Fear; silver has fallen about twice as hard as gold (5d -6.16% vs -3.19%), leaving the Gold/Silver ratio near 86.3. The trend is still down (-14% below the 50d S | The supplied snap",
+      "catalyst_and_timing": "Ratio >86 plus Dec 17-24 seasonality after the FOMC flush. Turtle scaling: 600 CHF margin at entry, add 200 CHF only above 43.50 (about +0.5 ATR) after BoJ on Dec 18; stop 1.5x ATR (-6.5%, under the 1m low). Take 40/35/2",
+      "historical_evidence": "SI=F Dec 17-24 window 2021-2025: 4 of 5 positive, average +2.62%, median +2.10%, best +7.24%, worst -1.96% (5 samples only). Current silver/gold move ratio is 1.93x over 5d and 2.0",
+      "key_kill_risks": [
+        "Silver's beta works both ways: a BoJ or ECB shock, further DXY strength or a gold break lower would push silver down about twice as much, an",
+        "Gold/silver can compress through falling gold while long silver still loses; industrial demand weakness or further USD strength can widen th"
+      ],
+      "quant_snapshot": {
+        "rsi2": 42.68,
+        "z20": -0.47,
+        "atr_pct": 4.33,
+        "vol_sq": 0.66,
+        "seas_dec17_24": 80.0,
+        "seas_avg": 2.62
+      }
+    },
+    {
+      "trade_id": "T20",
+      "direction": "SHORT",
+      "ticker": "UVXY",
+      "title": "Post-FOMC & Triple-Witching UVXY Vol Crush",
+      "asset_class": "Equities",
+      "instrument": "UVXY 2x Defined-Stop Short / Dec 24 Bear Put Spread",
+      "support_count": 1,
+      "supporting_ids": [
+        "A10"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 7.0,
+      "entry_price": 22.49,
+      "planned_exit_time_cet": "2026-12-24 16:30 CET",
+      "duration_hours": 168,
+      "proposed_leverage": 2.0,
+      "stop_loss_price": 25.6,
+      "tp1_price": 20.25,
+      "tp2_price": 18.6,
+      "tp3_price": 17.1,
+      "stop_distance_pct": 13.83,
+      "approx_liquidation_pct": 45.0,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.25,
+      "base_roas_multiple": 1.28,
+      "bull_roas_multiple": 1.32,
+      "moonshot_roas_multiple": 1.48,
+      "legendary_playbooks": [
+        "L07 Taleb/Spitznagel Barbell"
+      ],
+      "thesis_summary": "Post-FOMC hawkish shock (+25bps to 4.00%-4.25%, 2027 dot plot 4.625%) drove S&P 500 into extreme oversold panic (RSI2=3.71, z=-2.08, Fear & Greed=8), yet ^VIX slipped -6.42% to 23.77 and UVXY fell -5.46% to 22.49, signal",
+      "catalyst_and_timing": "Enter at US open after initial post-FOMC VIX fade (-6.42% to 23.77) with tight barbell sizing (12% of CHF 5,000 budget, 88% safe cash) and hard stop at 25.60 (13.83% adverse move, well under 30% max); hold through Dec 18",
+      "historical_evidence": "Across the past 5 Dec 17-24 cycles in div02.json, ^VIX fell in 4 of 5 years (avg -10.33%, median -10.08%, reaching -23.55% in 2025 and -18.03% in 2021) while ^GSPC posted an 80% wi",
+      "key_kill_risks": [
+        "A hawkish BoJ surprise beyond 1.50% or MoF FX intervention around USD/JPY 162.13 on Dec 18 sparks a yen-carry unwind and genuine VVIX/VIX vo"
+      ],
+      "quant_snapshot": {}
+    },
+    {
+      "trade_id": "T21",
+      "direction": "LONG",
+      "ticker": "BTCUSDT",
+      "title": "Post-OpEx BTC Liquidity Reflexivity Squeeze",
+      "asset_class": "Crypto",
+      "instrument": "Perp",
+      "support_count": 1,
+      "supporting_ids": [
+        "A25"
+      ],
+      "opposing_ids": [
+        "A21",
+        "A33",
+        "A50"
+      ],
+      "avg_conviction": 7.0,
+      "entry_price": 44176.48,
+      "planned_exit_time_cet": "2026-12-23 18:00 CET",
+      "duration_hours": 160,
+      "proposed_leverage": 4.0,
+      "stop_loss_price": 40898.59,
+      "tp1_price": 46385.3,
+      "tp2_price": 48147.95,
+      "tp3_price": 50400.95,
+      "stop_distance_pct": 7.42,
+      "approx_liquidation_pct": 22.5,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.21,
+      "base_roas_multiple": 1.29,
+      "bull_roas_multiple": 1.35,
+      "moonshot_roas_multiple": 1.56,
+      "legendary_playbooks": [
+        "L01 Druckenmiller Liquidity Reflexivity"
+      ],
+      "thesis_summary": "Macro liquidity is tightening after Chair Warsh's +25bp FOMC hike to 4.00%-4.25% pushed DXY >106.3 and drove Crypto Fear & Greed to 8 (Extreme Fear for 7 straight days). On-chain flows confirm the Dec 7-11 BTC ETF bounce",
+      "catalyst_and_timing": "Enter at post-FOMC washout ahead of Thu BoE/ECB and Fri Dec 18 BoJ (~1.50% hike) + Q4 Triple Witching; extreme fear (8) and 7d/30d vol compression (0.43) set up a reflexive gamma-unpinning and tax-loss exhaustion squeeze",
+      "historical_evidence": "BTCUSDT sits at RSI(14) 27.53 and -26.31% 20d ROC with 0.43 7d/30d volatility compression; Dec 17-24 BTC seasonality is 50% win rate (2024: -7.04%, 2025: +1.65%) while S&P 500 Dec ",
+      "key_kill_risks": [
+        "A hawkish BoJ surprise above 1.50% sparking a yen carry-trade unwind alongside >$300M/day sustained IBIT/FBTC outflows and stagnant USDT/USD"
+      ],
+      "quant_snapshot": {
+        "rsi2": 17.01,
+        "z20": -0.97,
+        "atr_pct": 7.61,
+        "vol_sq": 0.43,
+        "seas_dec17_24": 50.0,
+        "seas_avg": -2.7
+      }
+    },
+    {
+      "trade_id": "T22",
+      "direction": "LONG",
+      "ticker": "SMH",
+      "title": "Livermore AI-Semis Leader Rebound (SMH)",
+      "asset_class": "Equities",
+      "instrument": "Equity CFD / ETF",
+      "support_count": 1,
+      "supporting_ids": [
+        "A37"
+      ],
+      "opposing_ids": [],
+      "avg_conviction": 7.0,
+      "entry_price": 432.29,
+      "planned_exit_time_cet": "2026-12-23 21:00 CET",
+      "duration_hours": 126,
+      "proposed_leverage": 4.0,
+      "stop_loss_price": 400.0,
+      "tp1_price": 450.01,
+      "tp2_price": 468.0,
+      "tp3_price": 479.89,
+      "stop_distance_pct": 7.47,
+      "approx_liquidation_pct": 22.5,
+      "liquidation_guardrail_ok": true,
+      "rr_tp2_to_sl": 1.11,
+      "base_roas_multiple": 1.26,
+      "bull_roas_multiple": 1.29,
+      "moonshot_roas_multiple": 1.44,
+      "legendary_playbooks": [
+        "L06 Jesse Livermore AI Leader"
+      ],
+      "thesis_summary": "Hawkish Warsh FOMC hike (4.00-4.25%, 2027 dots 4.625%) with DXY >106 and Fear & Greed at 8 has crushed the S&P (-1.3% 1d, -5.0% 5d) and crypto, yet AI semis were the only leaders to explode through the rate shock: SMH +5",
+      "catalyst_and_timing": "Chip leaders caught a bid through a hawkish Fed hike (MU/AVGO near 1m highs, AMD +9%), driven by Apple-Micron memory deal headlines, China export hopes and short-covering. Enter at US open Dec 17 near the 432 print (re-c",
+      "historical_evidence": "SMH Dec 17-24 window over 2021-2025: +7.2%, -4.24%, +1.34%, +0.56%, +7.35% = avg +2.44%, median +1.34%, 4/5 wins (80%); S&P 500 same window avg +1.53%, 80% win.",
+      "key_kill_risks": [
+        "Stop is 7.5% (30% of margin at 4x = ~255 CHF on 850 CHF), only ~1.6x ATR, and the TP2/SL reward is ~1.1:1 so edge relies on win rate. Failur"
+      ],
+      "quant_snapshot": {
+        "rsi2": 77.18,
+        "z20": -0.18,
+        "atr_pct": 4.62,
+        "vol_sq": 0.67,
+        "seas_dec17_24": 80.0,
+        "seas_avg": 2.44
+      }
+    }
+  ]
+}

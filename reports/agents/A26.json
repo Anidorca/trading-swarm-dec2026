@@ -1,0 +1,41 @@
+{
+  "agent_id": "A26",
+  "agent_name": "Zack 'SolSniper' Morales",
+  "model_used": "claudeAgent/claude-haiku-5-5",
+  "timestamp_cet": "2026-12-17 01:40 CET",
+  "market_regime_read": "Extreme Fear (F&G 8, 7-day range 5-8) after the 2026-12-16/17 hawkish FOMC hike to 4.00-4.25% with DXY above 106.3; BTC is -26% over 20 days (RSI14 27.5) and SOL -24%, with total crypto market cap at $1.66T (-3.6% 24h, BTC dominance 53.1%). Risk-off runs into BoE/ECB/BoJ (Dec 17-18) and Triple Witching (Dec 18), and memecoins are high-beta, so the default is to fade strength rather than catch bottoms.",
+  "live_signals_and_sources": [
+    "div06.json spot ~01:30 CET: PEPEUSDT 3.64e-06 (+4.6% 24h, 24h quote vol $28.8M); WIFUSDT 0.1034 (+4.2%, vol $1.9M); BONKUSDT 1.81e-06 (+1.7%, vol $1.19M); BTCUSDT 44,176 (-0.6%); SOLUSDT 54.31 (-1.7%).",
+    "div06 quant PEPE: RSI2 78.05 (overbought), RSI14 51.1, 20d ROC +2.5%, 5d ROC +3.1%, distance to SMA50 -7.97%, 7d/30d volatility compression 0.51 (squeeze), quant score 60. The quant block shows PEPE at 4e-06 while spot is 3.64e-06; spot is used for entry.",
+    "div06 sentiment: Fear & Greed 8 (Extreme Fear); BTC F&G<=10 backtest, 7d forward avg -0.97%, win rate 41.9% (n=43), so extreme-fear dips have not reliably bounced in this dataset.",
+    "div06 DexScreener Solana memecoins: BitBalls -99.67% 24h with $1,364 liquidity vs $1.18M 24h volume; SANTA -97.69% with $2,427 liquidity; MUSK -61.43% with $6,502 liquidity; BROKBTC +783% with $52,089 liquidity; DEGO +454% with $95,676 liquidity on $2.41M FDV; CBUCKS +8.97% with $177,549 liquidity on $2.24M FDV.",
+    "div06 calendar: hawkish FOMC 2026-12-16/17; BoE, ECB (Lagarde) and BoJ decisions Dec 17-18; Q4 Triple Witching and index rebalance Dec 18; crypto-only thin weekend Dec 19-20.",
+    "Web search, Pump.fun / Solana memecoins: graduation rate ~0.26% by mid-2026 and Solana fees down ~84% from January; success rate ~1.2-1.4% (Dune data). Sources: https://www.dextools.io/news/pump-fun-graduation-collapse-solana-fees-2026 and https://www.btc-echo.de/schlagzeilen/solana-memecoins-nur-141-prozent-aller-token-sind-erfolgreich-189405/. Results are early/mid-2026; no December 2026 data was found.",
+    "Web search, PEPE/WIF/BONK price Dec 2026: no reliable December 2026 prices (results dated January 2026 or undated, and conflicting market-cap figures). Not used for entry; the div06 spot quotes are the price source."
+  ],
+  "primary_trade_pitch": {
+    "title": "PEPE 48h Overbought Fade (Risk-Off Barbell Sleeve)",
+    "ticker_or_pair": "PEPEUSDT",
+    "asset_class": "Memecoin",
+    "direction": "SHORT",
+    "instrument": "Perp",
+    "entry_price": 3.64e-06,
+    "entry_time_cet": "2026-12-17 02:00 CET",
+    "planned_exit_time_cet": "2026-12-19 02:00 CET",
+    "duration_hours": 48,
+    "recommended_leverage": 2,
+    "stop_loss_price": 4.1e-06,
+    "tp1_price": 3.47e-06,
+    "tp2_price": 3.0e-06,
+    "tp3_price": 2.6e-06,
+    "suggested_chf_allocation": 350,
+    "expected_roas_multiple_base": 1.04,
+    "expected_roas_multiple_bull": 1.30,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L07 Taleb Strict-Cap Barbell (7% sleeve, hard stop); L05 1.5x ATR stop logic. Note: L04 2.5:1 TP2/SL rule is NOT met (TP2 is about 1.4:1).",
+    "catalyst_and_timing": "PEPE is up 4.6% in 24h while BTC is -0.6% and SOL -1.7%, with RSI2 at 78 and a volatility squeeze (0.51). Risk-off catalysts are the hawkish FOMC and the BoE/ECB/BoJ decisions on Dec 17-18, plus Triple Witching on Dec 18. Entry is 02:00 CET Dec 17, and the exit is a hard 48h time stop at Sat Dec 19 02:00 CET, or earlier on TP. The weekend exit is thin-liquidity; if RSI2 drops below 30 earlier, take profit after the Dec 18 OpEx print.",
+    "historical_cycle_evidence": "PEPE Dec 17-24 seasonality (div06): avg -6.19%, win rate 50%, n=2 (2024 -14.17%, 2025 +1.79%), so the sample is too small to be proof. Supporting context: BTC F&G<=10 7d forward avg -0.97%, win rate 41.9% (n=43).",
+    "key_flaw_or_kill_risk": "Memecoin squeezes are fast: a listing, whale buy, or BTC relief rally after the BoJ decision can hit the 12.6% stop within hours, and at 2x that is about -25% of the sleeve (about 88 CHF). The TP2/SL ratio fails the house 2.5:1 rule. The entry price rests on one spot snapshot, since the quant block shows 4e-06 and no December 2026 price data was found. Kill or cut the position if PEPE perp closes above 4.10e-06, or if funding turns deeply negative (shorts pay) and crowds the short."
+  },
+  "secondary_opportunity_or_warning": "WARNING: the DexScreener microcaps look like rugs or wash-trading, not trades. BitBalls is -99.7% on $1.4k liquidity against $1.18M of 24h volume (roughly 870x volume-to-liquidity), SANTA is -97.7% on $2.4k liquidity, and MUSK is -61% on $6.5k liquidity; DEGO (+454%) and BROKBTC (+783%) are chase traps with exit liquidity thin relative to the pump. Avoid any DexScreener memecoin under $100k liquidity. WIF and BONK have liquid volume ($1.9M and $1.2M) but no quant coverage in this dataset, so they are not sized."
+}

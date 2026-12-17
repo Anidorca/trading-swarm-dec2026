@@ -1,0 +1,38 @@
+{
+  "agent_id": "A40",
+  "agent_name": "Stefan Braun",
+  "model_used": "antigravity/gemini-4-carbon",
+  "timestamp_cet": "2026-12-17 01:40 CET",
+  "market_regime_read": "Chair Warsh's hawkish FOMC hike to 4.00%-4.25% (2027 dots 4.625%, DXY >106.3, Fear & Greed = 8) has split global equities into an extreme regional divergence. European indices have already capitulated into deep oversold panic (^SSMI RSI2=0.62 holding +0.30% above its 50d SMA; ^GDAXI RSI2=9.74 ahead of today's priced-in ECB +25bp hike to 2.75%), while China/HK (FXI 30.23, ^HSI 21,956.81) stay pinned at 1-month lows under USD pressure despite CEWC 2027 stimulus pledges. Conversely, Japan's Nikkei 225 (^N225 58,796.8) complacently bounced +1.03% today (RSI2=62.28, -5.07% below its 50d SMA) on mechanical USD/JPY >162 weakness, walking directly into Friday Dec 18's BoJ +25bp hike to a 31-year high of 1.50% and active MoF FX intervention risk.",
+  "live_signals_and_sources": [
+    "BoJ Dec 18 Rate Hike & Ueda Guidance (TioMarkets / TradingView Dec 2026 consensus): Swaps heavily price a +25bp BoJ hike from 1.25% to 1.50% (31-year high since 1995, third hike of 2026) at ~03:30-04:30 CET Fri Dec 18, followed by Gov. Ueda's 07:30 CET presser on 2027 neutral-rate trajectory alongside MoF intervention watch with USD/JPY >162 (CHF/JPY 185.95).",
+    "Nikkei Complacency Outlier (div08.json spot & quant): ^N225 rallied +1.029% today to 58,796.8 (EWJ 85.42, -5.22% 5d) with RSI(2)=62.28 while remaining in a medium-term breakdown (-5.07% vs 50d SMA, ATR14=2.26%, quant score 50 with zero bullish triggers).",
+    "ECB Dec 17 Hike Front-Run by European Washout (Europa.eu / Morningstar / Reuters + div08.json): Consensus expects a +25bp ECB deposit rate hike to 2.75% today (Eurozone flash CPI 3.7% on energy geopolitics ahead of Lagarde's Feb 2027 departure), already discounted by ^GDAXI (-2.11% 1d to 24,823.37, RSI2=9.74, quant score 88) and defensive ^SSMI (14,643.61, RSI2=0.62, 7d/30d vol compression 0.54).",
+    "China Stimulus Capped by King Dollar (SCMP / Dec 2026 CEWC + div08.json): Beijing's Central Economic Work Conference pledged 2027 RRR/interest-rate cuts and domestic demand expansion, yet FXI (30.23 vs 30.17 1m low, -8.06% 1m) and ^HSI (21,956.81, -7.57% 1m) lack upside traction while DXY sits at +2.34 sigma."
+  ],
+  "primary_trade_pitch": {
+    "title": "BoJ 1.50% Hike & Yen-Carry Unwind Nikkei Short",
+    "ticker_or_pair": "^N225",
+    "asset_class": "Equities",
+    "direction": "SHORT",
+    "instrument": "Index CFD",
+    "entry_price": 58796.8,
+    "entry_time_cet": "2026-12-17 02:00 CET",
+    "planned_exit_time_cet": "2026-12-21 02:00 CET",
+    "duration_hours": 96,
+    "recommended_leverage": 10,
+    "stop_loss_price": 59740.0,
+    "tp1_price": 57450.0,
+    "tp2_price": 56380.0,
+    "tp3_price": 54650.0,
+    "suggested_chf_allocation": 700,
+    "expected_roas_multiple_base": 1.33,
+    "expected_roas_multiple_bull": 1.71,
+    "conviction_1_to_10": 8,
+    "legendary_playbook_applied": "L01 Soros Regional Divergence",
+    "catalyst_and_timing": "Fade live Tokyo strength at 2026-12-17 02:00 CET (58,796.8, RSI2=62.28 rip below falling 50d SMA) on BoJ Day 1 ahead of Friday Dec 18's BoJ +25bp hike to 1.50% (03:30-04:30 CET), Ueda's 07:30 CET presser, MoF USD/JPY >162 intervention cliff, and Q4 US Triple Witching; close by Monday 2026-12-21 02:00 CET (96h) before Dec 21-24 Santa Rally drift.",
+    "historical_cycle_evidence": "In the Dec 19-26, 2022 BoJ hawkish policy shock window, ^N225 fell -3.05% (and -0.83% in Dec 17-24, 2024), pulling 5-year Dec 17-24 ^N225 average return down to +0.03% versus +0.40% (75.0% win rate) on ^GDAXI and +1.53% (80.0% win rate) on ^GSPC.",
+    "key_flaw_or_kill_risk": "A surprise BoJ dovish hold at 1.25% or explicitly dovish Ueda 2027 pause guidance without MoF FX intervention drives USD/JPY >164 and squeezes Tokyo exporters above 59,740.0 (+1.604% hard stop < 6.0% limit, capping sleeve loss at 112.3 CHF or 2.25% of total 5,000 CHF budget)."
+  },
+  "secondary_opportunity_or_warning": "Post-ECB European Mean-Reversion Pair & China Warning: Once today's Dec 17 14:15 CET ECB +25bp hike to 2.75% clears, rotate into washed-out ^GDAXI (24,823.37, RSI2=9.74, 75.0% Dec 17-24 seasonal win rate) or defensive ^SSMI (14,643.61, RSI2=0.62 extreme panic holding +0.30% above 50d SMA) for Dec 18-24 rebound; avoid FXI (30.23) until DXY (>106.3, +2.34 sigma) breaks lower."
+}

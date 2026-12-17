@@ -1,0 +1,70 @@
+name: Refresh Live Prices (Every 30 Min)
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Refresh docs/live_prices.json from Yahoo Finance, Frankfurter, and Binance
+        run: |
+          python3 - << 'EOF'
+          import json, ssl, urllib.parse, urllib.request
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          ctx = ssl.create_default_context()
+          hdrs = {"User-Agent": "Mozilla/5.0"}
+          def fj(u):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(u, headers=hdrs), timeout=10, context=ctx) as r:
+                      return json.loads(r.read().decode("utf-8", errors="ignore"))
+              except Exception:
+                  return None
+
+          prices = {}
+          for sym in ["BZ=F", "NG=F", "USDCHF=X", "USDJPY=X", "EURUSD=X", "GC=F", "SI=F", "CL=F", "^GSPC", "^NDX", "^VIX"]:
+              enc = urllib.parse.quote(sym, safe="")
+              d = fj(f"https://query1.finance.yahoo.com/v8/finance/chart/{enc}?range=2d&interval=5m")
+              try:
+                  px = d["chart"]["result"][0]["meta"]["regularMarketPrice"]
+                  if px is not None:
+                      prices[sym] = float(px)
+              except Exception:
+                  pass
+
+          fx = fj("https://api.frankfurter.dev/v1/latest?base=CHF&symbols=USD,EUR,GBP,JPY") or {}
+          rates = fx.get("rates") or {}
+          if rates.get("USD") and "USDCHF=X" not in prices:
+              prices["USDCHF=X"] = round(1.0 / float(rates["USD"]), 5)
+          if rates.get("USD") and rates.get("JPY") and "USDJPY=X" not in prices:
+              prices["USDJPY=X"] = round(float(rates["JPY"]) / float(rates["USD"]), 3)
+
+          b = fj("https://api.binance.com/api/v3/ticker/price?symbols=%5B%22BTCUSDT%22,%22ETHUSDT%22,%22SOLUSDT%22,%22TAOUSDT%22%5D")
+          if isinstance(b, list):
+              for row in b:
+                  if row.get("symbol") and row.get("price"):
+                      prices[row["symbol"]] = float(row["price"])
+
+          out = {"updated_utc": datetime.now(timezone.utc).isoformat(), "source": "github_actions_cron", "fx_chf": rates, "prices": prices}
+          Path("docs/live_prices.json").write_text(json.dumps(out, indent=2))
+          Path("dashboard/live_prices.json").write_text(json.dumps(out, indent=2))
+          print("Updated live_prices.json:", len(prices), "tickers")
+          EOF
+      - name: Commit updated live_prices.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/live_prices.json dashboard/live_prices.json
+          git diff --staged --quiet || git commit -m "chore: refresh live market prices"
+          git push

@@ -1,0 +1,40 @@
+{
+  "agent_id": "A03",
+  "agent_name": "Claire Beaumont",
+  "model_used": "codex/gpt-6.2-sol",
+  "timestamp_cet": "2026-12-17 01:32 CET",
+  "market_regime_read": "The December scenario shows a VIX of 23.77 and a dollar index of 106.586, with LMT down 7.00% over five sessions and lagging RTX and NOC. LMT is a candidate for a short oversold rebound if relative strength turns. The Fed transcript places the quarter-point hike on December 9, ahead of the date in the slice.",
+  "live_signals_and_sources": [
+    "Retrieved December 16 snapshot shows LMT closing at USD 578.30 after trading down to USD 570.26 intraday. The close matches the slice and is a conditional entry reference. https://stockanalysis.com/stocks/lmt/history/",
+    "The supplied slice shows RTX at USD 196.61 and NOC at USD 544.36, down 4.38% and 4.85% over five sessions, respectively. https://stockanalysis.com/stocks/rtx/history/ https://stockanalysis.com/stocks/noc/history/",
+    "The retrieved Xetra Rheinmetall history was marked December 16 at 12:03 CET, so use it as intraday context. https://stockanalysis.com/quote/etr/RHM/history/",
+    "The Fed press conference transcript dates the quarter-point increase to December 9 and confirms a 4.00% to 4.25% target range. https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+    "NYSE schedules the December 24 early close for 19:00 CET. https://www.nyse.com/trade/hours-calendars",
+    "December timestamps and quotes describe the requested scenario and the dated snapshots returned by the sources. Confirm the executable quote at the planned session."
+  ],
+  "primary_trade_pitch": {
+    "title": "Lockheed Martin oversold rebound",
+    "ticker_or_pair": "LMT",
+    "asset_class": "Equities",
+    "direction": "LONG",
+    "instrument": "Equity CFD",
+    "entry_price": 578.3,
+    "entry_time_cet": "2026-12-17 16:00 CET",
+    "planned_exit_time_cet": "2026-12-23 16:00 CET",
+    "duration_hours": 144,
+    "recommended_leverage": 3,
+    "stop_loss_price": 562.8,
+    "tp1_price": 588.22,
+    "tp2_price": 598.0,
+    "tp3_price": 620.0,
+    "suggested_chf_allocation": 700,
+    "expected_roas_multiple_base": 1.102,
+    "expected_roas_multiple_bull": 1.216,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L06 Jesse Livermore / L08 Connors RSI2",
+    "catalyst_and_timing": "RSI2 of 0.63 supports a rebound watch into December 18 options expiry. At the December 17 entry window, take the USD 578.30 reference only if LMT has reclaimed its opening range midpoint, is outperforming RTX and NOC intraday, and can fill at the reference. Exit by December 23 at 16:00 CET. Base and bull multiples represent gross capital at TP2 and TP3 before fees, financing and FX.",
+    "historical_cycle_evidence": "The slice labels seasonality December 17–24 and reports an 80% win rate (4 of 5 years) and a +1.02% mean return. Three observations exited December 26–27, leaving two December 24 exits with one win and one loss. All five exits occurred after the proposed December 23 exit date.",
+    "key_flaw_or_kill_risk": "LMT is the weakest of the three US peers over five sessions. Skip entry without intraday leadership. The USD 562.80 stop is 2.68% below reference and implies about CHF 56 in modeled loss on CHF 700 of margin at 3x. Gaps, CFD spread and FX can increase realized loss."
+  },
+  "secondary_opportunity_or_warning": "RTX held up better than LMT over five sessions, making it the stronger relative-strength watch if the dip persists. A break below the LMT December 16 low of USD 570.26 before entry calls for fresh confirmation."
+}

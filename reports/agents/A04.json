@@ -1,0 +1,38 @@
+{
+  "agent_id": "A04",
+  "agent_name": "Mateusz Kowalski",
+  "model_used": "antigravity/gemini-4-carbon",
+  "timestamp_cet": "2026-12-17 01:33 CET",
+  "market_regime_read": "Chair Warsh's hawkish Dec 16 FOMC hike (+25bps to 4.00%-4.25%, 2027 median dot 4.625%) triggered an emotional risk washout (Fear & Greed = 8, VIX = 23.77) and drove the Dollar Index (DX-Y.NYB 106.586, +2.34σ Z-score, RSI(2) = 89.19) into statistical exhaustion. Beneath spot FX, sovereign fiscal stress and tariff shocks are converging: France's >5.1% GDP deficit and >120% debt-to-GDP keep 10Y OATs elevated (~4.4% after an autumn 5.0% spike) while Excessive Deficit Procedures constrain ECB TPI backstops ahead of today's Super-Thursday decision. Simultaneously, USTR's newly proposed Section 301 overcapacity tariffs across 14 economies (15%-25% on EU/Switzerland/Asia, 20%-40% on China) and Brussels' Dec 9 DiversifyEU trade-defense package create stagflationary cross-currents that favor surplus-backed CHF as tomorrow's 84.5%-priced BoJ hike unwinds G10 dollar carry.",
+  "live_signals_and_sources": [
+    "Live Slice (div01.json, 2026-12-17 01:30 CET): USDCHF=X at 0.8727 (+2.26% 5d, +3.92% 1m, 5.5 pips below 1m high 0.87325) prints extreme RSI(2) = 94.83 and +1.89σ 20d Z-score alongside DXY 106.586 (+2.34σ, RSI(2) = 89.19) and Extreme Fear = 8.",
+    "Polymarket vs Spot FX Dislocation (div01.json): Polymarket prices an 84.5% probability of a Dec 18 BoJ +25bps rate hike (to ~1.50%, alongside MoF USD/JPY >162 intervention watch), yet USDCHF=X sits pinned at 1m highs without pricing synchronized G10 funding/safe-haven repatriation into CHF.",
+    "Eurozone Sovereign Stress (AllianceBernstein / JPMorgan / TradingEconomics, Dec 2026): France's budget deficit remains stuck at 5.1%-5.4% of GDP with public debt >120% of GDP and 10Y OATs near ~4.4% (after piercing 5.0% in Oct 2026, widest OAT-Bund spreads since 2011), while EDP rules limit ECB TPI intervention room today.",
+    "Synchronized Tariff Escalation (USTR / EY / CSIS / AP News, Dec 2026): USTR proposed Section 301 overcapacity tariffs on 14 economies (15% EU, 15%-25% Switzerland/Japan/Asia, 20%-40% China) ahead of Jan 2027 implementation, colliding with the EU's Dec 9 DiversifyEU trade-defense 'kill switch' and Chinese critical-mineral retaliation warnings."
+  ],
+  "primary_trade_pitch": {
+    "title": "Short USD/CHF Post-FOMC Exhaustion & Sovereign Safe-Haven Break",
+    "ticker_or_pair": "USDCHF=X",
+    "asset_class": "FX",
+    "direction": "SHORT",
+    "instrument": "Spot FX Margin / Rolling FX Forward (Short USD / Long CHF)",
+    "entry_price": 0.8727,
+    "entry_time_cet": "2026-12-17 02:00 CET",
+    "planned_exit_time_cet": "2026-12-23 17:00 CET",
+    "duration_hours": 159,
+    "recommended_leverage": 15,
+    "stop_loss_price": 0.8805,
+    "tp1_price": 0.8615,
+    "tp2_price": 0.8505,
+    "tp3_price": 0.8375,
+    "suggested_chf_allocation": 700,
+    "expected_roas_multiple_base": 1.34,
+    "expected_roas_multiple_bull": 1.61,
+    "conviction_1_to_10": 8,
+    "legendary_playbook_applied": "L09 Paulson/Burry",
+    "catalyst_and_timing": "Enter short at 0.8727 into post-Warsh-FOMC RSI(2)=94.83 exhaustion ahead of today's Dec 17 ECB Super-Thursday (where French EDP fiscal constraints block TPI relief and channel European safe-haven flows into CHF) and tomorrow's Dec 18 BoJ decision (84.5% Polymarket hike odds + MoF intervention watch), exiting into Dec 23 post-Triple-Witching seasonal USD softness.",
+    "historical_cycle_evidence": "USDCHF=X Dec 17-24 5-year seasonality (2021-2025) shows an 80.0% win rate for USD/CHF shorts (long win rate only 20.0%, avg return -0.49%, max drop -1.79% in 2023), backed by DXY's 80.0% seasonal decline rate (-0.50% median) and +1.89σ/+2.34σ 20d Z-score mean-reversion.",
+    "key_flaw_or_kill_risk": "A surprise BoJ hold on Dec 18 (15.5% Polymarket tail) paired with SNB verbal FX-intervention pushback against franc appreciation amid USTR's 15%-25% Section 301 tariff threat could squeeze USDCHF=X above its 0.87325 1m high into our 0.8805 hard stop (-0.894% spot / -13.4% sleeve risk)."
+  },
+  "secondary_opportunity_or_warning": "Secondary Paulson sovereign-debasement play: accumulate post-FOMC COMEX Gold dips (GC=F at $3,680.60, 7d/30d vol compression = 0.54, 80.0% Dec 17-24 5yr win rate) on dual US/French >120% debt-to-GDP fiscal dominance and Section 301 tariff stagflation. Warning: avoid unhedged long EUR or Eurozone bank beta through today's ECB press conference, as France's >5.1% deficit and EDP status leave OAT-Bund spreads exposed without an active TPI backstop."
+}

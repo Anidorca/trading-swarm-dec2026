@@ -1,0 +1,1765 @@
+{
+  "division_id": 7,
+  "current_time_cet": "2026-12-17 01:30 CET",
+  "trading_horizon": "1-7 days (2026-12-17 to 2026-12-24 CET)",
+  "budget_chf": 5000.0,
+  "fx_chf": {
+    "amount": 1.0,
+    "base": "CHF",
+    "date": "2026-12-16",
+    "rates": {
+      "AUD": 1.7932,
+      "CAD": 1.6578,
+      "EUR": 1.0723,
+      "GBP": 0.89947,
+      "JPY": 185.95,
+      "USD": 1.1478
+    }
+  },
+  "event_calendar_dec17_24": [
+    "2026-12-16/17: Hawkish FOMC (Chair Warsh) hiked +25bps to 4.00%-4.25%, 2027 dot plot 4.625%; triggered initial Gold/BTC/S&P washout & DXY>106.3 surge.",
+    "2026-12-17 (Thu Super-Thursday): Bank of England (BoE) rate decision; ECB rate decision & Lagarde press conference; BoJ Day 1.",
+    "2026-12-18 (Fri): Bank of Japan (BoJ) rate decision (consensus eyeing ~1.50% hike + USD/JPY >162 intervention watch); Q4 US Triple Witching (final 2026 equity/index options & futures expiration) + S&P 500 & Nasdaq-100 quarterly/annual rebalance close.",
+    "2026-12-19..20 (Sat-Sun): Crypto-only 24/7 thin-liquidity weekend; post-BoJ/OpEx digestion.",
+    "2026-12-21..24 (Mon-Thu): Post-Triple-Witching gamma unpinning, tax-loss selling rebound, pre-Christmas / early Santa Rally drift (hard take-out window ends 2026-12-24)."
+  ],
+  "fear_and_greed_latest": {
+    "value": "8",
+    "value_classification": "Extreme Fear",
+    "timestamp": "1797465600",
+    "time_until_update": "84667"
+  },
+  "fear_and_greed_7d": [
+    {
+      "value": "8",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797465600",
+      "time_until_update": "84667"
+    },
+    {
+      "value": "6",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797379200"
+    },
+    {
+      "value": "5",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797292800"
+    },
+    {
+      "value": "6",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797206400"
+    },
+    {
+      "value": "7",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797120000"
+    },
+    {
+      "value": "7",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1797033600"
+    },
+    {
+      "value": "5",
+      "value_classification": "Extreme Fear",
+      "timestamp": "1796947200"
+    }
+  ],
+  "cross_asset_ratios": {
+    "gold_silver_ratio": 86.27,
+    "btc_gold_ratio_oz": 12.0,
+    "ndx_spx_ratio": 3.808,
+    "copper_gold_x1000": 1.453
+  },
+  "spot_quotes": {
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "price": 44176.48,
+      "chg_24h_pct": -0.623,
+      "high_24h": 45239.99,
+      "low_24h": 42507.0,
+      "quote_vol_usd": 1525236626.4
+    },
+    "SOLUSDT": {
+      "symbol": "SOLUSDT",
+      "price": 54.31,
+      "chg_24h_pct": -1.701,
+      "high_24h": 56.22,
+      "low_24h": 52.97,
+      "quote_vol_usd": 154153807.04
+    },
+    "DOGEUSDT": {
+      "symbol": "DOGEUSDT",
+      "price": 0.04412,
+      "chg_24h_pct": -0.608,
+      "high_24h": 0.04517,
+      "low_24h": 0.0426,
+      "quote_vol_usd": 23547725.94
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "price": 6893.46,
+      "currency": "USD",
+      "exchange": "SNP",
+      "chg_1d_pct": -1.305,
+      "chg_5d_pct": -5.011,
+      "chg_1m_pct": -6.09,
+      "high_1m": 7427.359863,
+      "low_1m": 6882.660156,
+      "market_time": 1797368400
+    },
+    "^NDX": {
+      "symbol": "^NDX",
+      "price": 26252.682,
+      "currency": "USD",
+      "exchange": "NIM",
+      "chg_1d_pct": 2.037,
+      "chg_5d_pct": -2.234,
+      "chg_1m_pct": -2.774,
+      "high_1m": 27749.349609,
+      "low_1m": 24910.480469,
+      "market_time": 1797459359
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "price": 123.28,
+      "currency": "USD",
+      "exchange": "NMS",
+      "chg_1d_pct": 3.405,
+      "chg_5d_pct": -7.183,
+      "chg_1m_pct": -20.7,
+      "high_1m": 171.5,
+      "low_1m": 118.25,
+      "market_time": 1797454800
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "price": 363.56,
+      "currency": "USD",
+      "exchange": "NMS",
+      "chg_1d_pct": -0.715,
+      "chg_5d_pct": 4.166,
+      "chg_1m_pct": -4.354,
+      "high_1m": 430.5,
+      "low_1m": 343.600006,
+      "market_time": 1797454801
+    },
+    "PLTR": {
+      "symbol": "PLTR",
+      "price": 182.96,
+      "currency": "USD",
+      "exchange": "NMS",
+      "chg_1d_pct": 2.81,
+      "chg_5d_pct": -2.893,
+      "chg_1m_pct": 16.863,
+      "high_1m": 192.220001,
+      "low_1m": 142.279999,
+      "market_time": 1797454801
+    },
+    "MSTR": {
+      "symbol": "MSTR",
+      "price": 53.63,
+      "currency": "USD",
+      "exchange": "NMS",
+      "chg_1d_pct": -5.514,
+      "chg_5d_pct": -23.495,
+      "chg_1m_pct": -44.425,
+      "high_1m": 103.760002,
+      "low_1m": 51.650002,
+      "market_time": 1797454801
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "price": 3680.6,
+      "currency": "USD",
+      "exchange": "CMX",
+      "chg_1d_pct": -1.538,
+      "chg_5d_pct": -3.188,
+      "chg_1m_pct": -4.474,
+      "high_1m": 3904.300049,
+      "low_1m": 3425.199951,
+      "market_time": 1797466720
+    }
+  },
+  "quant_and_seasonality": {
+    "BTCUSDT": {
+      "price": 44156.88,
+      "roc_5d_pct": -7.28,
+      "roc_20d_pct": -26.31,
+      "rsi2": 17.01,
+      "rsi14": 27.53,
+      "atr14_pct": 7.61,
+      "zscore_20d": -0.97,
+      "bb_pct_b": 0.26,
+      "dist_sma50_pct": -28.24,
+      "vol_compression_7v30": 0.43,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -2.7,
+        "median_ret_pct": -2.7,
+        "win_rate_pct": 50.0,
+        "best_pct": 1.65,
+        "worst_pct": -7.04,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -7.04
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.65
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.43)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "SOLUSDT": {
+      "price": 54.28,
+      "roc_5d_pct": -4.96,
+      "roc_20d_pct": -24.25,
+      "rsi2": 11.21,
+      "rsi14": 27.92,
+      "atr14_pct": 7.97,
+      "zscore_20d": -1.12,
+      "bb_pct_b": 0.22,
+      "dist_sma50_pct": -25.95,
+      "vol_compression_7v30": 0.27,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -6.14,
+        "median_ret_pct": -6.14,
+        "win_rate_pct": 0.0,
+        "best_pct": -0.6,
+        "worst_pct": -11.68,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -11.68
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.6
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (11.21)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.27)"
+      ],
+      "quant_opportunity_score": 88.0
+    },
+    "DOGEUSDT": {
+      "price": 0.04409,
+      "roc_5d_pct": -7.34,
+      "roc_20d_pct": -23.65,
+      "rsi2": 7.32,
+      "rsi14": 28.7,
+      "atr14_pct": 7.8,
+      "zscore_20d": -1.13,
+      "bb_pct_b": 0.22,
+      "dist_sma50_pct": -25.32,
+      "vol_compression_7v30": 0.47,
+      "seasonality_dec17_24": {
+        "years": 2,
+        "avg_ret_pct": -6.35,
+        "median_ret_pct": -6.35,
+        "win_rate_pct": 50.0,
+        "best_pct": 1.77,
+        "worst_pct": -14.47,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -14.47
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 1.77
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (7.32)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.47)"
+      ],
+      "quant_opportunity_score": 78.0
+    },
+    "^GSPC": {
+      "price": 6893.459961,
+      "roc_5d_pct": -5.01,
+      "roc_20d_pct": -7.05,
+      "rsi2": 3.71,
+      "rsi14": 31.02,
+      "atr14_pct": 1.71,
+      "zscore_20d": -2.08,
+      "bb_pct_b": -0.02,
+      "dist_sma50_pct": -7.81,
+      "vol_compression_7v30": 0.63,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.53,
+        "median_ret_pct": 0.72,
+        "win_rate_pct": 80.0,
+        "best_pct": 3.69,
+        "worst_pct": -0.17,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 3.69
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.3
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.72
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.17
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 3.13
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (3.71)",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.08\u03c3)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.63)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.53%)"
+      ],
+      "quant_opportunity_score": 99
+    },
+    "^NDX": {
+      "price": 26252.681641,
+      "roc_5d_pct": -2.23,
+      "roc_20d_pct": -2.77,
+      "rsi2": 68.65,
+      "rsi14": 44.06,
+      "atr14_pct": 2.25,
+      "zscore_20d": -0.48,
+      "bb_pct_b": 0.38,
+      "dist_sma50_pct": -6.25,
+      "vol_compression_7v30": 0.66,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.31,
+        "median_ret_pct": 0.89,
+        "win_rate_pct": 60.0,
+        "best_pct": 4.85,
+        "worst_pct": -2.36,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 4.85
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -2.36
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.89
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.92
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 4.09
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.66)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "NVDA": {
+      "price": 123.279999,
+      "roc_5d_pct": -7.18,
+      "roc_20d_pct": -20.7,
+      "rsi2": 53.91,
+      "rsi14": 32.94,
+      "atr14_pct": 5.8,
+      "zscore_20d": -1.25,
+      "bb_pct_b": 0.19,
+      "dist_sma50_pct": -30.71,
+      "vol_compression_7v30": 0.43,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 2.9,
+        "median_ret_pct": 7.54,
+        "win_rate_pct": 60.0,
+        "best_pct": 11.31,
+        "worst_pct": -13.12,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 11.31
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -13.12
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": -1.59
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 7.54
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 10.34
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.43)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "TSLA": {
+      "price": 363.559998,
+      "roc_5d_pct": 4.17,
+      "roc_20d_pct": -4.35,
+      "rsi2": 59.53,
+      "rsi14": 44.33,
+      "atr14_pct": 4.99,
+      "zscore_20d": -0.67,
+      "bb_pct_b": 0.33,
+      "dist_sma50_pct": -4.65,
+      "vol_compression_7v30": 0.51,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": -1.58,
+        "median_ret_pct": 1.8,
+        "win_rate_pct": 60.0,
+        "best_pct": 17.3,
+        "worst_pct": -27.2,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 17.3
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -27.2
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 1.8
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -3.66
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 3.88
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.51)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "PLTR": {
+      "price": 182.960007,
+      "roc_5d_pct": -2.89,
+      "roc_20d_pct": 16.86,
+      "rsi2": 79.6,
+      "rsi14": 55.46,
+      "atr14_pct": 4.29,
+      "zscore_20d": 0.87,
+      "bb_pct_b": 0.72,
+      "dist_sma50_pct": 1.4,
+      "vol_compression_7v30": 0.65,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 2.64,
+        "median_ret_pct": -0.63,
+        "win_rate_pct": 40.0,
+        "best_pct": 10.74,
+        "worst_pct": -5.51,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": -0.63
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -5.51
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": -0.9
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 10.74
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 9.52
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.65)"
+      ],
+      "quant_opportunity_score": 60.0
+    },
+    "MSTR": {
+      "price": 53.630001,
+      "roc_5d_pct": -23.5,
+      "roc_20d_pct": -44.42,
+      "rsi2": 3.28,
+      "rsi14": 23.76,
+      "atr14_pct": 10.91,
+      "zscore_20d": -1.75,
+      "bb_pct_b": 0.06,
+      "dist_sma50_pct": -51.56,
+      "vol_compression_7v30": 0.92,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": -1.91,
+        "median_ret_pct": -1.04,
+        "win_rate_pct": 40.0,
+        "best_pct": 6.42,
+        "worst_pct": -13.2,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 6.42
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -13.2
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 5.59
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -7.31
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -1.04
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L08 Connors RSI(2) Extreme Panic (3.28)",
+        "L05 Turtle 20d Donchian SHORT Breakdown",
+        "L02 Simons Stat-Arb Z-Score Stretch (-1.75\u03c3)"
+      ],
+      "quant_opportunity_score": 94.0
+    },
+    "GC=F": {
+      "price": 3680.5,
+      "roc_5d_pct": -3.19,
+      "roc_20d_pct": -4.75,
+      "rsi2": 24.95,
+      "rsi14": 41.54,
+      "atr14_pct": 2.95,
+      "zscore_20d": -0.14,
+      "bb_pct_b": 0.47,
+      "dist_sma50_pct": -5.92,
+      "vol_compression_7v30": 0.54,
+      "seasonality_dec17_24": {
+        "years": 5,
+        "avg_ret_pct": 1.0,
+        "median_ret_pct": 1.41,
+        "win_rate_pct": 80.0,
+        "best_pct": 2.95,
+        "worst_pct": -1.0,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 0.22
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 1.41
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 1.44
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -1.0
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 2.95
+          }
+        ]
+      },
+      "legendary_triggers": [
+        "L05/Qlib Volatility Squeeze (7d/30d=0.54)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.0%)"
+      ],
+      "quant_opportunity_score": 70.0
+    }
+  },
+  "top_quant_ranked": [
+    {
+      "symbol": "^GSPC",
+      "score": 99,
+      "rsi2": 3.71,
+      "z20": -2.08,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (3.71)",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.08\u03c3)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.63)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.53%)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": 1.53,
+        "median_ret_pct": 0.72,
+        "win_rate_pct": 80.0,
+        "best_pct": 3.69,
+        "worst_pct": -0.17,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 3.69
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.3
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.72
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.17
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 3.13
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "MSTR",
+      "score": 94.0,
+      "rsi2": 3.28,
+      "z20": -1.75,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (3.28)",
+        "L05 Turtle 20d Donchian SHORT Breakdown",
+        "L02 Simons Stat-Arb Z-Score Stretch (-1.75\u03c3)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": -1.91,
+        "median_ret_pct": -1.04,
+        "win_rate_pct": 40.0,
+        "best_pct": 6.42,
+        "worst_pct": -13.2,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 6.42
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -13.2
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 5.59
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -7.31
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -1.04
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "COIN",
+      "score": 94.0,
+      "rsi2": 4.27,
+      "z20": -2.18,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (4.27)",
+        "L05 Turtle 20d Donchian SHORT Breakdown",
+        "L02 Simons Stat-Arb Z-Score Stretch (-2.18\u03c3)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": 1.61,
+        "median_ret_pct": -1.83,
+        "win_rate_pct": 40.0,
+        "best_pct": 15.17,
+        "worst_pct": -10.27,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 15.17
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -7.17
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 12.14
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -10.27
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -1.83
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "^GDAXI",
+      "score": 88.0,
+      "rsi2": 9.74,
+      "z20": -0.9,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (9.74)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.58)",
+        "L02 Dec 17-24 Seasonality (75.0% win, avg 0.4%)"
+      ],
+      "seasonality": {
+        "years": 4,
+        "avg_ret_pct": 0.4,
+        "median_ret_pct": 0.46,
+        "win_rate_pct": 75.0,
+        "best_pct": 1.95,
+        "worst_pct": -1.29,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 1.95
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.37
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-27",
+            "ret_pct": 0.55
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-27",
+            "ret_pct": -1.29
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "LMT",
+      "score": 88.0,
+      "rsi2": 0.63,
+      "z20": -1.17,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (0.63)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.62)",
+        "L02 Dec 17-24 Seasonality (80.0% win, avg 1.02%)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": 1.02,
+        "median_ret_pct": 0.77,
+        "win_rate_pct": 80.0,
+        "best_pct": 2.31,
+        "worst_pct": -0.51,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": 1.78
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": 0.77
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": 0.73
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.51
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": 2.31
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SOLUSDT",
+      "score": 88.0,
+      "rsi2": 11.21,
+      "z20": -1.12,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (11.21)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.27)"
+      ],
+      "seasonality": {
+        "years": 2,
+        "avg_ret_pct": -6.14,
+        "median_ret_pct": -6.14,
+        "win_rate_pct": 0.0,
+        "best_pct": -0.6,
+        "worst_pct": -11.68,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -11.68
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.6
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SUIUSDT",
+      "score": 88.0,
+      "rsi2": 1.53,
+      "z20": -1.45,
+      "triggers": [
+        "L08 Connors RSI(2) Extreme Panic (1.53)",
+        "L05/Qlib Volatility Squeeze (7d/30d=0.55)"
+      ],
+      "seasonality": {
+        "years": 2,
+        "avg_ret_pct": -0.66,
+        "median_ret_pct": -0.66,
+        "win_rate_pct": 0.0,
+        "best_pct": -0.57,
+        "worst_pct": -0.75,
+        "yearly": [
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": -0.75
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.57
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "score": 86.0,
+      "rsi2": 89.19,
+      "z20": 2.34,
+      "triggers": [
+        "L04/L08 Overbought Exhaustion (RSI2=89.19)",
+        "L05 Turtle 20d Donchian LONG Breakout",
+        "L02 Simons Stat-Arb Z-Score Stretch (2.34\u03c3)",
+        "L02 Dec 17-24 Seasonality (20.0% win, avg -0.24%)"
+      ],
+      "seasonality": {
+        "years": 5,
+        "avg_ret_pct": -0.24,
+        "median_ret_pct": -0.5,
+        "win_rate_pct": 20.0,
+        "best_pct": 1.22,
+        "worst_pct": -1.01,
+        "yearly": [
+          {
+            "year": 2021,
+            "start_date": "2021-12-17",
+            "end_date": "2021-12-27",
+            "ret_pct": -0.5
+          },
+          {
+            "year": 2022,
+            "start_date": "2022-12-19",
+            "end_date": "2022-12-27",
+            "ret_pct": -0.52
+          },
+          {
+            "year": 2023,
+            "start_date": "2023-12-18",
+            "end_date": "2023-12-26",
+            "ret_pct": -1.01
+          },
+          {
+            "year": 2024,
+            "start_date": "2024-12-17",
+            "end_date": "2024-12-24",
+            "ret_pct": 1.22
+          },
+          {
+            "year": 2025,
+            "start_date": "2025-12-17",
+            "end_date": "2025-12-24",
+            "ret_pct": -0.4
+          }
+        ]
+      }
+    }
+  ],
+  "legendary_playbooks_summary": [
+    {
+      "id": "L01",
+      "legend": "George Soros & Stanley Druckenmiller",
+      "rule": "Identify peak policy divergence (Dec 17-18: hawkish Warsh Fed vs BoJ 1.50% hike & USD/JPY >162 MoF intervention threat + ECB/BoE Super-Thursday); trade the break or forced carry unwind with tight invalidation."
+    },
+    {
+      "id": "L02",
+      "legend": "Jim Simons & Renaissance Medallion",
+      "rule": "Exploit Dec 17-24 seasonal drift + 20d/50d Z-score extremes + cross-asset lead-lag ratios (Gold/Silver, BTC/Gold, NDX/SPX) with strict 2-7 day time stops."
+    },
+    {
+      "id": "L03",
+      "legend": "Ed Thorp",
+      "rule": "Size every 5,000 CHF sleeve by verified probability-weighted payoff asymmetry and hedge/cap leverage so stop-loss executes safely before forced liquidation."
+    },
+    {
+      "id": "L04",
+      "legend": "Paul Tudor Jones",
+      "rule": "Demand >= 2.5:1 TP2/SL asymmetry; enter post-news washouts (e.g. post-FOMC Gold flush or BTC Extreme Fear = 8) right above swing lows with razor-tight stops."
+    },
+    {
+      "id": "L05",
+      "legend": "Richard Dennis & William Eckhardt (Turtle Traders)",
+      "rule": "Trade breaks above/below 20-day Donchian channels (e.g. USD/JPY breakdown or Silver/Oil breakout) with stops normalized to 1.5x-2.0x ATR(14)."
+    },
+    {
+      "id": "L06",
+      "legend": "Jesse Livermore",
+      "rule": "Rotate capital into the #1 relative-strength leaders (e.g., AI Semis / Defense / top-volume L1s) after Triple Witching OpEx clears rather than buying laggard trash."
+    },
+    {
+      "id": "L07",
+      "legend": "Nassim Taleb & Mark Spitznagel (Universa)",
+      "rule": "Use small CHF sleeves (5-12% of 5,000 CHF) on high-convexity 4x-12x triggers (Extreme Fear squeezes, BoJ shocks, liquid meme/AI beta, Polymarket mispricings) with hard stops."
+    },
+    {
+      "id": "L08",
+      "legend": "Larry Connors & Victor Niederhoffer",
+      "rule": "Scan all 30+ core assets for RSI(2) < 12 & F&G <= 10 right after hawkish FOMC shock; hold 2-5 days into mean reversion to the 5-day/10-day MA."
+    },
+    {
+      "id": "L09",
+      "legend": "John Paulson & Michael Burry",
+      "rule": "Compare Polymarket live odds & Binance negative funding against spot/options pricing to exploit unpriced BoJ, ECB, or Hormuz tail probabilities."
+    },
+    {
+      "id": "L10",
+      "legend": "Marc Rich & Andrew Hall (Phibro / Astenbeck)",
+      "rule": "Trade Strait of Hormuz tanker risk premia (WTI/Brent), winter NatGas storage anomalies, and COMEX Gold/Silver physical dips."
+    }
+  ],
+  "github_adopted_mechanics": {
+    "swarm_to_council_pipeline": "Adapted from TauricResearch/TradingAgents: 50 specialized analysts across 10 divisions feed a 5-Head adversarial Council Tribunal (Macro, Derivatives/Leverage, Quant Cycles, Asymmetric ROAS, Contrarian Devil's Advocate).",
+    "exit_and_roi_decay": "Adapted from freqtrade/freqtrade: tiered TP1 (40%) / TP2 (35%) / TP3 (25%) + time-decaying hard exit between 24h and 168h + breakeven trailing stop after TP1.",
+    "alpha_factors": "Adapted from microsoft/qlib Alpha158: RSI(2), RSI(14), ATR(14), 7d/30d volatility compression, 20d/50d Z-score, Bollinger %B, Donchian 20d.",
+    "liquidation_risk_engine": "Adapted from nautechsystems/nautilus_trader: pre-trade check forcing stop_loss_pct < (approx_liquidation_pct / 1.45) and strict max-position cap."
+  },
+  "binance_top_gainers_24h": [
+    {
+      "symbol": "SOXLBUSDT",
+      "price": 36.43,
+      "chg_24h_pct": 23.617,
+      "quote_vol_usd": 44307292.76
+    },
+    {
+      "symbol": "ENAUSDT",
+      "price": 0.1023,
+      "chg_24h_pct": 6.563,
+      "quote_vol_usd": 32967050.33
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "price": 124.5,
+      "chg_24h_pct": 5.571,
+      "quote_vol_usd": 48700247.93
+    },
+    {
+      "symbol": "ZECUSDT",
+      "price": 650.21,
+      "chg_24h_pct": 5.389,
+      "quote_vol_usd": 101647171.82
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "price": 3.64e-06,
+      "chg_24h_pct": 4.598,
+      "quote_vol_usd": 28847811.6
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "price": 63.98,
+      "chg_24h_pct": 3.144,
+      "quote_vol_usd": 35913227.03
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price": 0.05826,
+      "chg_24h_pct": 1.181,
+      "quote_vol_usd": 24259167.28
+    },
+    {
+      "symbol": "TRXUSDT",
+      "price": 0.2804,
+      "chg_24h_pct": 0.143,
+      "quote_vol_usd": 38285496.0
+    }
+  ],
+  "binance_top_losers_24h": [
+    {
+      "symbol": "NEARUSDT",
+      "price": 2.252,
+      "chg_24h_pct": -3.431,
+      "quote_vol_usd": 50995845.77
+    },
+    {
+      "symbol": "LTCUSDT",
+      "price": 40.07,
+      "chg_24h_pct": -1.741,
+      "quote_vol_usd": 23320796.44
+    },
+    {
+      "symbol": "SOLUSDT",
+      "price": 54.31,
+      "chg_24h_pct": -1.701,
+      "quote_vol_usd": 154153807.04
+    },
+    {
+      "symbol": "ETHUSDT",
+      "price": 1364.75,
+      "chg_24h_pct": -1.645,
+      "quote_vol_usd": 500784247.25
+    },
+    {
+      "symbol": "XRPUSDT",
+      "price": 0.7322,
+      "chg_24h_pct": -1.334,
+      "quote_vol_usd": 72563326.01
+    },
+    {
+      "symbol": "BTCUSDT",
+      "price": 44176.48,
+      "chg_24h_pct": -0.623,
+      "quote_vol_usd": 1525236626.4
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "price": 0.04412,
+      "chg_24h_pct": -0.608,
+      "quote_vol_usd": 23547725.94
+    },
+    {
+      "symbol": "BNBUSDT",
+      "price": 430.63,
+      "chg_24h_pct": -0.158,
+      "quote_vol_usd": 51880296.36
+    }
+  ],
+  "funding_squeeze_targets": {
+    "most_negative_short_squeeze_fuel": [
+      {
+        "symbol": "FRHCUSDT",
+        "mark_price": 181.53480886,
+        "index_price": 183.42361694,
+        "funding_rate_8h_pct": -0.56244,
+        "funding_annualized_pct": -615.87
+      },
+      {
+        "symbol": "VTHOUSDT",
+        "mark_price": 0.0003553,
+        "index_price": 0.0003645,
+        "funding_rate_8h_pct": -0.4757,
+        "funding_annualized_pct": -520.89
+      },
+      {
+        "symbol": "ARKUSDT",
+        "mark_price": 0.1418,
+        "index_price": 0.14677345,
+        "funding_rate_8h_pct": -0.35377,
+        "funding_annualized_pct": -387.38
+      },
+      {
+        "symbol": "EIDOUSDT",
+        "mark_price": 9.759,
+        "index_price": 9.80012322,
+        "funding_rate_8h_pct": -0.27588,
+        "funding_annualized_pct": -302.09
+      },
+      {
+        "symbol": "ANUUUSDT",
+        "mark_price": 31.2527045,
+        "index_price": 31.4266889,
+        "funding_rate_8h_pct": -0.27424,
+        "funding_annualized_pct": -300.29
+      },
+      {
+        "symbol": "ARTYUSDT",
+        "mark_price": 53.67,
+        "index_price": 53.84231218,
+        "funding_rate_8h_pct": -0.26448,
+        "funding_annualized_pct": -289.61
+      },
+      {
+        "symbol": "EQTUSDT",
+        "mark_price": 45.52997367,
+        "index_price": 45.84231714,
+        "funding_rate_8h_pct": -0.25478,
+        "funding_annualized_pct": -278.99
+      },
+      {
+        "symbol": "CFGUSDT",
+        "mark_price": 0.05029,
+        "index_price": 0.05057765,
+        "funding_rate_8h_pct": -0.2505,
+        "funding_annualized_pct": -274.3
+      },
+      {
+        "symbol": "MIRAUSDT",
+        "mark_price": 0.02595661,
+        "index_price": 0.02646259,
+        "funding_rate_8h_pct": -0.24992,
+        "funding_annualized_pct": -273.67
+      },
+      {
+        "symbol": "BARDUSDT",
+        "mark_price": 0.07776,
+        "index_price": 0.08069038,
+        "funding_rate_8h_pct": -0.2327,
+        "funding_annualized_pct": -254.81
+      }
+    ],
+    "most_positive_overcrowded_longs": [
+      {
+        "symbol": "GUAUSDT",
+        "mark_price": 0.00343,
+        "index_price": 0.00280415,
+        "funding_rate_8h_pct": 2.0,
+        "funding_annualized_pct": 2190.0
+      },
+      {
+        "symbol": "FOLKSUSDT",
+        "mark_price": 2.14671456,
+        "index_price": 2.12760092,
+        "funding_rate_8h_pct": 0.44592,
+        "funding_annualized_pct": 488.28
+      },
+      {
+        "symbol": "EBAYUSDT",
+        "mark_price": 100.31050205,
+        "index_price": 99.67278701,
+        "funding_rate_8h_pct": 0.42833,
+        "funding_annualized_pct": 469.02
+      },
+      {
+        "symbol": "RUMUSDT",
+        "mark_price": 4.273,
+        "index_price": 4.23681844,
+        "funding_rate_8h_pct": 0.26908,
+        "funding_annualized_pct": 294.65
+      },
+      {
+        "symbol": "ZMUSDT",
+        "mark_price": 89.11052349,
+        "index_price": 88.87345807,
+        "funding_rate_8h_pct": 0.16209,
+        "funding_annualized_pct": 177.49
+      },
+      {
+        "symbol": "PLAYUSDT",
+        "mark_price": 0.005446,
+        "index_price": 0.00541167,
+        "funding_rate_8h_pct": 0.13203,
+        "funding_annualized_pct": 144.57
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+        "mark_price": 0.4809,
+        "index_price": 0.47932833,
+        "funding_rate_8h_pct": 0.12244,
+        "funding_annualized_pct": 134.07
+      },
+      {
+        "symbol": "EWTUSDT",
+        "mark_price": 75.24,
+        "index_price": 75.30056138,
+        "funding_rate_8h_pct": 0.11179,
+        "funding_annualized_pct": 122.4
+      },
+      {
+        "symbol": "DISUSDT",
+        "mark_price": 125.99,
+        "index_price": 125.52492289,
+        "funding_rate_8h_pct": 0.10064,
+        "funding_annualized_pct": 110.2
+      },
+      {
+        "symbol": "HANAUSDT",
+        "mark_price": 0.01435,
+        "index_price": 0.01427742,
+        "funding_rate_8h_pct": 0.09966,
+        "funding_annualized_pct": 109.13
+      }
+    ]
+  },
+  "coingecko_trending": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "rank": 1,
+      "price_btc": 0.997192054512212,
+      "score": 0
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "rank": 7,
+      "price_btc": 0.0012286526156643847,
+      "score": 1
+    },
+    {
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "rank": 11,
+      "price_btc": 0.014801305316243315,
+      "score": 2
+    },
+    {
+      "name": "Lighter",
+      "symbol": "LIT",
+      "rank": 85,
+      "price_btc": 5.270240876796658e-05,
+      "score": 3
+    },
+    {
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "rank": 57,
+      "price_btc": 0.0005646331384868935,
+      "score": 4
+    },
+    {
+      "name": "Starknet",
+      "symbol": "STRK",
+      "rank": 112,
+      "price_btc": 8.814764608414812e-07,
+      "score": 5
+    },
+    {
+      "name": "Kaspa",
+      "symbol": "KAS",
+      "rank": 81,
+      "price_btc": 5.008977170605321e-07,
+      "score": 6
+    },
+    {
+      "name": "Sui",
+      "symbol": "SUI",
+      "rank": 37,
+      "price_btc": 1.1937776093691695e-05,
+      "score": 7
+    }
+  ],
+  "coingecko_global": {
+    "total_mcap_usd": 1656950058712.1665,
+    "total_vol_24h_usd": 71153975089.14053,
+    "btc_dominance_pct": 53.13,
+    "eth_dominance_pct": 9.98,
+    "mcap_change_24h_pct": -3.63
+  },
+  "btc_extreme_fear_backtest": {
+    "fng_le_10": {
+      "1d_forward": {
+        "samples": 49,
+        "win_rate_pct": 42.9,
+        "avg_pct": -0.12,
+        "median_pct": -0.27,
+        "best_pct": 7.78,
+        "worst_pct": -6.97
+      },
+      "3d_forward": {
+        "samples": 47,
+        "win_rate_pct": 51.1,
+        "avg_pct": -0.09,
+        "median_pct": 0.02,
+        "best_pct": 11.29,
+        "worst_pct": -7.49
+      },
+      "7d_forward": {
+        "samples": 43,
+        "win_rate_pct": 41.9,
+        "avg_pct": -0.97,
+        "median_pct": -1.73,
+        "best_pct": 10.55,
+        "worst_pct": -27.44
+      }
+    },
+    "fng_le_15": {
+      "1d_forward": {
+        "samples": 125,
+        "win_rate_pct": 43.2,
+        "avg_pct": -0.26,
+        "median_pct": -0.26,
+        "best_pct": 12.19,
+        "worst_pct": -14.02
+      },
+      "3d_forward": {
+        "samples": 123,
+        "win_rate_pct": 52.8,
+        "avg_pct": -0.51,
+        "median_pct": 0.16,
+        "best_pct": 11.8,
+        "worst_pct": -26.9
+      },
+      "7d_forward": {
+        "samples": 119,
+        "win_rate_pct": 46.2,
+        "avg_pct": -0.97,
+        "median_pct": -0.43,
+        "best_pct": 10.55,
+        "worst_pct": -27.44
+      }
+    },
+    "fng_le_20": {
+      "1d_forward": {
+        "samples": 166,
+        "win_rate_pct": 48.2,
+        "avg_pct": -0.1,
+        "median_pct": -0.05,
+        "best_pct": 12.19,
+        "worst_pct": -14.02
+      },
+      "3d_forward": {
+        "samples": 164,
+        "win_rate_pct": 53.7,
+        "avg_pct": -0.43,
+        "median_pct": 0.29,
+        "best_pct": 11.8,
+        "worst_pct": -26.9
+      },
+      "7d_forward": {
+        "samples": 160,
+        "win_rate_pct": 45.6,
+        "avg_pct": -1.22,
+        "median_pct": -0.58,
+        "best_pct": 10.55,
+        "worst_pct": -27.44
+      }
+    }
+  },
+  "dexscreener_enriched_memecoins": [
+    {
+      "chain": "solana",
+      "dex": "pumpswap",
+      "symbol": "WIN",
+      "name": "Born To Win",
+      "address": "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump",
+      "price_usd": "0.00002864",
+      "chg_1h_pct": 27.68,
+      "chg_24h_pct": 27.68,
+      "vol_24h_usd": 41195.02,
+      "liquidity_usd": 9553.93,
+      "fdv_usd": 28600,
+      "buys_24h": 648,
+      "sells_24h": 576,
+      "url": "https://dexscreener.com/solana/8mn77ifpywfz81v9tdlb3rs2dzxt61vaboadehhujmeh"
+    },
+    {
+      "chain": "solana",
+      "dex": "pumpswap",
+      "symbol": "BitBalls",
+      "name": "BitBalls",
+      "address": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+      "price_usd": "0.000001197",
+      "chg_1h_pct": null,
+      "chg_24h_pct": -99.67,
+      "vol_24h_usd": 1182451.07,
+      "liquidity_usd": 1364.31,
+      "fdv_usd": 1197,
+      "buys_24h": 58206,
+      "sells_24h": 47594,
+      "url": "https://dexscreener.com/solana/8qkm39v2nwb5rxuahkyyfczfcvxxkcyxk5sxtjdummdv"
+    },
+    {
+      "chain": "solana",
+      "dex": "pumpswap",
+      "symbol": "BROKBTC",
+      "name": "Brok on Bitcoin",
+      "address": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+      "price_usd": "0.0006600",
+      "chg_1h_pct": -4.58,
+      "chg_24h_pct": 783,
+      "vol_24h_usd": 1132704.31,
+      "liquidity_usd": 52088.83,
+      "fdv_usd": 660004,
+      "buys_24h": 47996,
+      "sells_24h": 12411,
+      "url": "https://dexscreener.com/solana/85eepg4cq2ocpyzo1ykwgxfuypnyadmvrwgeqmzbi5nc"
+    },
+    {
+      "chain": "solana",
+      "dex": "raydium",
+      "symbol": "ZOGE",
+      "name": "ZOGE",
+      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "price_usd": "0.001307",
+      "chg_1h_pct": 1.17,
+      "chg_24h_pct": 0.03,
+      "vol_24h_usd": 38394.2,
+      "liquidity_usd": 69618.44,
+      "fdv_usd": 1307507,
+      "buys_24h": 24140,
+      "sells_24h": 8143,
+      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye"
+    },
+    {
+      "chain": "solana",
+      "dex": "raydium",
+      "symbol": "MEMET",
+      "name": "MemeTrader",
+      "address": "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe",
+      "price_usd": "0.00002863",
+      "chg_1h_pct": -2.86,
+      "chg_24h_pct": 22.38,
+      "vol_24h_usd": 7644.27,
+      "liquidity_usd": 10507.77,
+      "fdv_usd": 26924,
+      "buys_24h": 1219,
+      "sells_24h": 1040,
+      "url": "https://dexscreener.com/solana/29fvv4aqglbdms9lrmz3u7t4nwzfg5b3zddkcrdcxmis"
+    },
+    {
+      "chain": "solana",
+      "dex": "pumpswap",
+      "symbol": "CBUCKS",
+      "name": "Cartoon Money",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.002379",
+      "chg_1h_pct": -5.05,
+      "chg_24h_pct": 8.97,
+      "vol_24h_usd": 74416.75,
+      "liquidity_usd": 177548.68,
+      "fdv_usd": 2242006,
+      "buys_24h": 534,
+      "sells_24h": 525,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb"
+    },
+    {
+      "chain": "robinhood",
+      "dex": "uniswap",
+      "symbol": "ELF",
+      "name": "Elf On Shelf",
+      "address": "0xA9C521f57a8b37700D61C2c2Ca07E1041Eca4b09",
+      "price_usd": "0.00007983",
+      "chg_1h_pct": 3.05,
+      "chg_24h_pct": -33.54,
+      "vol_24h_usd": 38236.14,
+      "liquidity_usd": 24743.89,
+      "fdv_usd": 79830,
+      "buys_24h": 211,
+      "sells_24h": 141,
+      "url": "https://dexscreener.com/robinhood/0x0ee808299918807a739b16c9e570edcb97ee757e239f6b2f68668471801f40e1"
+    },
+    {
+      "chain": "solana",
+      "dex": "raydium",
+      "symbol": "MUSK",
+      "name": "Nole Muskdeer",
+      "address": "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht",
+      "price_usd": "0.000008472",
+      "chg_1h_pct": -37.19,
+      "chg_24h_pct": -61.43,
+      "vol_24h_usd": 156366.96,
+      "liquidity_usd": 6502.48,
+      "fdv_usd": 8473,
+      "buys_24h": 9057,
+      "sells_24h": 3634,
+      "url": "https://dexscreener.com/solana/bjepr1ptquaxwkugw2jv48is6wjhjkv6crj5c8btpmw9"
+    },
+    {
+      "chain": "solana",
+      "dex": "pumpswap",
+      "symbol": "SANTA",
+      "name": "SANTA INU",
+      "address": "ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump",
+      "price_usd": "0.000002926",
+      "chg_1h_pct": -18.15,
+      "chg_24h_pct": -97.69,
+      "vol_24h_usd": 115403.48,
+      "liquidity_usd": 2426.58,
+      "fdv_usd": 2927,
+      "buys_24h": 2364,
+      "sells_24h": 864,
+      "url": "https://dexscreener.com/solana/9dzuhufsggt6x9nj39mnbynouhgjbezjtnh1pzrj73kl"
+    },
+    {
+      "chain": "solana",
+      "dex": "raydium",
+      "symbol": "DEGO",
+      "name": "DEGO",
+      "address": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
+      "price_usd": "0.002411",
+      "chg_1h_pct": -0.07,
+      "chg_24h_pct": 454,
+      "vol_24h_usd": 144753.82,
+      "liquidity_usd": 95675.68,
+      "fdv_usd": 2411457,
+      "buys_24h": 1127,
+      "sells_24h": 663,
+      "url": "https://dexscreener.com/solana/82g6mib9zrkujtt1itenfjru5h6pbrrpr452bqxmaqdw"
+    }
+  ],
+  "defillama_top_chains": [
+    {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "tvl_usd": 30494281621.0
+    },
+    {
+      "name": "Tron",
+      "symbol": "TRX",
+      "tvl_usd": 3841397899.0
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "tvl_usd": 3840827665.0
+    },
+    {
+      "name": "Base",
+      "symbol": null,
+      "tvl_usd": 3688424073.0
+    },
+    {
+      "name": "BSC",
+      "symbol": "BNB",
+      "tvl_usd": 3482031753.0
+    },
+    {
+      "name": "Hyperliquid L1",
+      "symbol": "HYPE",
+      "tvl_usd": 2219518418.0
+    },
+    {
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "tvl_usd": 1024907864.0
+    },
+    {
+      "name": "Robinhood Chain",
+      "symbol": null,
+      "tvl_usd": 943037367.0
+    }
+  ],
+  "hackernews_top": [
+    {
+      "title": "The end of Anna's Archive",
+      "score": 2142,
+      "url": "https://annas-archive.gl/"
+    },
+    {
+      "title": "Own Your Phone Initiative",
+      "score": 617,
+      "url": "https://www.ownyourphone.org/"
+    },
+    {
+      "title": "I don't want your goddamn Claude output",
+      "score": 366,
+      "url": null
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "score": 211,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "score": 302,
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "score": 63,
+      "url": "https://www.php.net/archive/2026.php"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "score": 238,
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "score": 46,
+      "url": "https://wisdomtable.ai/"
+    }
+  ]
+}

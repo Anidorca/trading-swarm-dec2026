@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    color: var(--foreground, #eef2fa);
+    font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, "Inter", sans-serif);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .mono { font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace); font-variant-numeric: tabular-nums; }
+  .wrap { width: 100%; display: flex; flex-direction: column; gap: 14px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .box {
+    background: var(--card, #111622);
+    border: 1px solid var(--border, rgba(255,255,255,0.12));
+    border-radius: var(--radius, 12px);
+    padding: 13px 14px;
+  }
+  .lbl { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted-foreground, #9aa6be); }
+  .val { font-size: 16.5px; font-weight: 700; margin-top: 3px; }
+  .pos { color: var(--success, #10b981); }
+  .neg { color: var(--destructive, #f43f5e); }
+  .warn { color: var(--warning, #f59e0b); }
+  .info { color: var(--info, #3b82f6); }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+  th { text-align: left; font-size: 10px; text-transform: uppercase; color: var(--muted-foreground, #9aa6be); padding: 7px 6px; border-bottom: 1px solid var(--border, rgba(255,255,255,0.12)); white-space: nowrap; }
+  td { padding: 8px 6px; border-bottom: 1px solid var(--border, rgba(255,255,255,0.06)); vertical-align: top; }
+  .pill { display: inline-block; padding: 2px 6px; border-radius: 5px; font-size: 10px; font-weight: 700; white-space: nowrap; }
+  .p-long { background: rgba(16,185,129,0.16); color: var(--success, #10b981); }
+  .p-short { background: rgba(244,63,94,0.16); color: var(--destructive, #f43f5e); }
+  .charts-row { display: grid; grid-template-columns: 1.35fr 1fr; gap: 12px; }
+  @media (max-width: 620px) { .kpi-grid, .charts-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kpi-grid">
+    <div class="box">
+      <div class="lbl">Virtual Budget Placed</div>
+      <div class="val mono">5,000.00 CHF</div>
+      <div class="lbl" style="margin-top:3px;">33,500 CHF Notional (6.7x)</div>
+    </div>
+    <div class="box">
+      <div class="lbl">Council Gate Pass Rate</div>
+      <div class="val mono info">4 / 22 (≥ 3/5)</div>
+      <div class="lbl" style="margin-top:3px;">From 50 Swarm Specialists</div>
+    </div>
+    <div class="box">
+      <div class="lbl">Base → TP3 Target</div>
+      <div class="val mono pos">1.12x → 1.48x</div>
+      <div class="lbl" style="margin-top:3px;">5,604 → 7,398 CHF Target</div>
+    </div>
+    <div class="box">
+      <div class="lbl">Max Stop-Out Risk</div>
+      <div class="val mono neg">-623.98 CHF</div>
+      <div class="lbl" style="margin-top:3px;">-12.48% (4.5x–16.5x Liq Safe)</div>
+    </div>
+  </div>
+
+  <div class="charts-row">
+    <div class="box">
+      <div style="font-weight:700;margin-bottom:6px;">7-Day Scenario Payoffs on 5,000 CHF (Dec 17–24)</div>
+      <svg viewBox="0 0 430 175" style="width:100%;height:175px;display:block;">
+        <line x1="108" y1="10" x2="108" y2="162" stroke="rgba(148,163,184,0.3)" />
+        <text x="2" y="30" fill="var(--muted-foreground, #9aa6be)" font-size="11">All-Stop Worst</text>
+        <rect x="108" y="17" width="120" height="19" rx="4" fill="var(--destructive, #f43f5e)" opacity="0.85"/>
+        <text x="234" y="30" fill="var(--destructive, #f43f5e)" font-size="11" font-family="monospace">4,376 CHF (0.88x)</text>
+
+        <text x="2" y="60" fill="var(--muted-foreground, #9aa6be)" font-size="11">Bear Chop</text>
+        <rect x="108" y="47" width="132" height="19" rx="4" fill="var(--warning, #f59e0b)" opacity="0.85"/>
+        <text x="246" y="60" fill="var(--warning, #f59e0b)" font-size="11" font-family="monospace">4,820 CHF (0.96x)</text>
+
+        <text x="2" y="90" fill="var(--muted-foreground, #9aa6be)" font-size="11">Base Prob EV</text>
+        <rect x="108" y="77" width="154" height="19" rx="4" fill="var(--chart-1, #3b82f6)" opacity="0.9"/>
+        <text x="268" y="90" fill="var(--info, #3b82f6)" font-size="11" font-family="monospace">5,604 CHF (1.12x)</text>
+
+        <text x="2" y="120" fill="var(--muted-foreground, #9aa6be)" font-size="11">Bull Ladder</text>
+        <rect x="108" y="107" width="175" height="19" rx="4" fill="var(--success, #10b981)" opacity="0.9"/>
+        <text x="289" y="120" fill="var(--success, #10b981)" font-size="11" font-family="monospace">6,365 CHF (1.27x)</text>
+
+        <text x="2" y="150" fill="var(--muted-foreground, #9aa6be)" font-size="11">Moonshot TP3</text>
+        <rect x="108" y="137" width="204" height="19" rx="4" fill="var(--chart-2, #8b5cf6)" opacity="0.92"/>
+        <text x="318" y="150" fill="var(--chart-2, #8b5cf6)" font-size="11" font-family="monospace">7,398 CHF (1.48x)</text>
+      </svg>
+    </div>
+
+    <div class="box">
+      <div style="font-weight:700;margin-bottom:6px;">5-Head Council Capital Split</div>
+      <svg viewBox="0 0 295 175" style="width:100%;height:175px;display:block;">
+        <circle cx="62" cy="88" r="46" fill="none" stroke="var(--success, #10b981)" stroke-width="16" stroke-dasharray="92.5 196.5" transform="rotate(-90 62 88)"/>
+        <circle cx="62" cy="88" r="46" fill="none" stroke="var(--chart-1, #3b82f6)" stroke-width="16" stroke-dasharray="80.9 208.1" stroke-dashoffset="-92.5" transform="rotate(-90 62 88)"/>
+        <circle cx="62" cy="88" r="46" fill="none" stroke="var(--chart-2, #8b5cf6)" stroke-width="16" stroke-dasharray="63.6 225.4" stroke-dashoffset="-173.4" transform="rotate(-90 62 88)"/>
+        <circle cx="62" cy="88" r="46" fill="none" stroke="var(--warning, #f59e0b)" stroke-width="16" stroke-dasharray="52.0 237.0" stroke-dashoffset="-237.0" transform="rotate(-90 62 88)"/>
+        <text x="62" y="85" text-anchor="middle" fill="currentColor" font-size="13" font-weight="700" font-family="monospace">5,000</text>
+        <text x="62" y="99" text-anchor="middle" fill="var(--muted-foreground, #9aa6be)" font-size="9">CHF SPLIT</text>
+        <text x="124" y="46" fill="var(--success, #10b981)" font-size="11" font-family="monospace">● BZ=F 1,600 (32%)</text>
+        <text x="124" y="76" fill="var(--chart-1, #3b82f6)" font-size="11" font-family="monospace">● USD/CHF 1,400 (28%)</text>
+        <text x="124" y="106" fill="var(--chart-2, #8b5cf6)" font-size="11" font-family="monospace">● USD/JPY 1,100 (22%)</text>
+        <text x="124" y="136" fill="var(--warning, #f59e0b)" font-size="11" font-family="monospace">● NG=F 900 (18%)</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="box">
+    <div style="font-weight:700;margin-bottom:8px;">Virtually Placed Trades — Entry, Why &amp; Expected Take-Out (VIRTUAL / PAPER)</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Trade &amp; Why</th>
+            <th>Side &amp; Lev</th>
+            <th>Margin</th>
+            <th>Entry (02:12 CET)</th>
+            <th>Expected Out &amp; Dur</th>
+            <th>Stop / TP1 / TP2 / TP3</th>
+            <th>Council</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>T04 · BZ=F</strong><br><span class="lbl">100% Dec 17–24 + Hormuz</span></td>
+            <td><span class="pill p-long">LONG 5x</span></td>
+            <td class="mono">1,600 CHF</td>
+            <td class="mono">85.03</td>
+            <td class="mono">Dec 23 18:00 CET<br><span class="lbl">6d 16h (159.8h)</span></td>
+            <td class="mono"><span class="neg">82.26</span> / <span class="pos">88.27</span> / <span class="pos">92.02</span> / <span class="pos">95.68</span></td>
+            <td class="mono pos">5/5 (8.0)</td>
+          </tr>
+          <tr>
+            <td><strong>T02 · USDCHF=X</strong><br><span class="lbl">RSI2 94.83 + CHF Haven</span></td>
+            <td><span class="pill p-short">SHORT 10x</span></td>
+            <td class="mono">1,400 CHF</td>
+            <td class="mono">0.8725</td>
+            <td class="mono">Dec 23 17:00 CET<br><span class="lbl">6d 15h (158.8h)</span></td>
+            <td class="mono"><span class="neg">0.8803</span> / <span class="pos">0.8626</span> / <span class="pos">0.8543</span> / <span class="pos">0.8443</span></td>
+            <td class="mono pos">5/5 (7.2)</td>
+          </tr>
+          <tr>
+            <td><strong>T01 · USDJPY=X</strong><br><span class="lbl">BoJ + MoF &gt;162 Break</span></td>
+            <td><span class="pill p-short">SHORT 8x</span></td>
+            <td class="mono">1,100 CHF</td>
+            <td class="mono">162.109</td>
+            <td class="mono">Dec 18 21:00 CET<br><span class="lbl">1d 19h (42.8h)</span></td>
+            <td class="mono"><span class="neg">163.21</span> / <span class="pos">160.88</span> / <span class="pos">159.28</span> / <span class="pos">157.63</span></td>
+            <td class="mono pos">4/5 (7.5)</td>
+          </tr>
+          <tr>
+            <td><strong>T14 · NG=F</strong><br><span class="lbl">EU Storage +5.4% Drift</span></td>
+            <td><span class="pill p-long">LONG 3x</span></td>
+            <td class="mono">900 CHF</td>
+            <td class="mono">3.928</td>
+            <td class="mono">Dec 21 18:00 CET<br><span class="lbl">4d 16h (111.8h)</span></td>
+            <td class="mono"><span class="neg">3.668</span> / <span class="pos">4.158</span> / <span class="pos">4.358</span> / <span class="pos">4.947</span></td>
+            <td class="mono pos">4/5 (7.0)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+</body>
+</html>

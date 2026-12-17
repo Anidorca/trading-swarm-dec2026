@@ -1,0 +1,212 @@
+{
+  "council_id": "C01",
+  "name": "Dr. Helena Vance-Keller",
+  "model_used": "claudeAgent/claude-fable-5-2",
+  "opening_statement": "The Fed hiked on Dec 9, so anyone pitching a fresh Dec 16 FOMC shock has the calendar wrong; the live risks are the BoE and ECB today, Micron tonight, then the BoJ and triple witching tomorrow, with a 96-99% priced hike that leaves a dovish surprise or yen intervention as the real tails. I approve five trades across three risk groups (short dollar, energy, one AI equity) and reject every crypto, short-volatility and duplicate position, because in a carry unwind those correlations go to one. Of the CHF 5,000, 45% is posted as margin and 55% stays in cash; planned stop losses total about CHF 280 (5.6%), above A50's stricter CHF 100 limit, so I require a hard book-wide stop at CHF 300 and half-size energy over the weekend.",
+  "votes": [
+    {
+      "trade_id": "T01",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 8,
+      "recommended_weight_pct": 9,
+      "critique": "The best-placed stop in the FX book: 163.23 is 0.68% away, or 1.38x ATR, for 2.58:1 to TP2, with RSI2 at 95.57 just under the 162 MoF intervention zone. It also pays in a carry unwind, the one tail that hurts the rest of this book. But a hike priced at 96-99% is no surprise, a dovish hike is the real killer, and USD/JPY rose in 80% of these windows, so 15x is refused.",
+      "condition_or_exit_adjustment": "Cap at 8x. Enter half before the BoJ and the rest only if USD/JPY trades below 162 after Ueda's presser; never average up. Stop 163.23 guaranteed if offered. Combined T01+T02 stop loss max CHF 80. Exit Dec 22 14:00 CET (about 132h away; the docket's 58h is wrong)."
+    },
+    {
+      "trade_id": "T02",
+      "vote": "APPROVE",
+      "score_1_to_10": 7,
+      "recommended_leverage": 10,
+      "recommended_weight_pct": 12,
+      "critique": "Short USD/CHF suits a CHF-based book: it offsets the dollar exposure in the other legs, seasonality favours shorts 80% of the time (avg -0.49%), and TP2 pays 2.33:1. I ran reserves through January 2015, so I do not pay 15x for a 0.89% stop that is only 1.06x ATR with SNB pushback possible. The thesis also misdates the Fed hike to Dec 16 (it was Dec 9), and the 0.8727 entry sits 0.17% above the 0.8712 implied by the brief's own FX rate.",
+      "condition_or_exit_adjustment": "Cap at 10x. Requote before entry and do not sell below 0.8715, where R:R falls under 1.9. Enter after the ECB presser today. Stop 0.8805, breakeven after TP1 0.8628, exit Dec 23 17:00 CET. Shares the short-USD risk cap with T01."
+    },
+    {
+      "trade_id": "T03",
+      "vote": "APPROVE",
+      "score_1_to_10": 6,
+      "recommended_leverage": 3,
+      "recommended_weight_pct": 7,
+      "critique": "The only equity long I will fund: 2.62:1 to TP2 with a real invalidation at 117.47, under the 118.25 floor. The stop is just 0.81x ATR (5.8% daily), and the proposed Dec 17 15:30 entry walks straight into Micron at 22:30 and the BoJ overnight. TP2 needs +12.4% in under a week, so this is a small, delayed position.",
+      "condition_or_exit_adjustment": "Delay entry to Fri Dec 18 15:30 CET, after MU and the BoJ; cancel if NVDA trades below 118.25 or opens above 124.50. Cap at 3x. Use a regulated share CFD or the listed stock, not the NVDABUSDT perp. Exit Dec 23 15:30 CET."
+    },
+    {
+      "trade_id": "T04",
+      "vote": "APPROVE",
+      "score_1_to_10": 8,
+      "recommended_leverage": 5,
+      "recommended_weight_pct": 10,
+      "critique": "The cleanest macro setup on the docket: a physical supply catalyst, 5/5 positive windows (avg +4.28%, worst +0.53%) and 2.52:1 to TP2. The driver is largely independent of the central-bank cluster. The danger is the Dec 19-20 weekend, when a US-Iran headline can gap Brent 5-7% through a 3.26% stop that is only 0.91x ATR; five samples prove little.",
+      "condition_or_exit_adjustment": "Cap at 5x. Stop 82.10. Halve the position by Fri Dec 18 21:00 CET so a 7% weekend gap costs under CHF 90. Take 40% at 88.10, exit Dec 23 14:00 CET. This is the only crude position allowed; T13 is the duplicate."
+    },
+    {
+      "trade_id": "T05",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The least bad crypto trade, and still not good enough. The cited 43-sample study shows a 3-day mean of -0.09% and a 51.1% long win rate, so there is almost no edge over a 96h hold before costs. The 4.0% stop is 0.53x ATR, conviction is 4.0, and A25 opposes it.",
+      "condition_or_exit_adjustment": "Reconsider only on a 15-minute close below 42,507 after the BoJ, at max 2x, with a stop at least 1x ATR away."
+    },
+    {
+      "trade_id": "T06",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "A leader rotation bought in a token with a 0% seasonal win rate and -5.79% average, while Fear & Greed sits at 8. The 5.5% stop is 0.68x ATR against 8.04% daily noise, and the cited evidence is a BTC backtest, not TAO. In a BoJ carry unwind this is high-beta crypto with a gap through the stop.",
+      "condition_or_exit_adjustment": "None. No altcoin longs through the BoJ."
+    },
+    {
+      "trade_id": "T07",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The thesis is respectable, but this is the third expression of the same BoJ bet after T01 and, through the yen, T02. The 1.60% stop is only 0.71x ATR ahead of a binary decision at 10x, and the five-year window average is +0.03%. The 2022 fall of 3.05% came from a surprise; this hike is 96-99% priced.",
+      "condition_or_exit_adjustment": "Use only as a replacement for T01, never alongside it: max 4x, entry after the BoJ on a break of 57,450."
+    },
+    {
+      "trade_id": "T08",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "A microcap perp already up 19.9% in 24h with no quant snapshot and no verified liquidity. Open interest up 200.65% in a day is crowding, not evidence, and the sources disagree on the stop (4.67% versus 7.33%). Conviction is 5.5 and R:R is under 2:1.",
+      "condition_or_exit_adjustment": "None. Outside any mandate I would sign."
+    },
+    {
+      "trade_id": "T09",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The signal is dead: 6893.46 and RSI2 3.71 belong to Dec 15, and the index closed at 6974.08 on Dec 16. From the live price, reward to TP2 is 0.46:1, not the 1.04:1 shown. An 80% seasonal win rate does not rescue paying twice the risk for half the reward before the BoJ.",
+      "condition_or_exit_adjustment": "Reconsider only on a fresh flush to 6,850 or lower with RSI2 under 5, after the BoJ."
+    },
+    {
+      "trade_id": "T10",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "This is T02 again with poorer terms: 1.86:1 against 2.33:1, and a bull case of just 1.09x. The 0.59% stop is 0.84x ATR on ECB day, so Lagarde's presser alone can take it out. I will not hold three short-dollar positions and call it diversification.",
+      "condition_or_exit_adjustment": "Use only if T02 cannot be executed: entry after 14:45 CET, max 5x."
+    },
+    {
+      "trade_id": "T11",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Selling SOL at RSI2 11.21 and Fear & Greed 8 is shorting into the squeeze zone. The 5.30% stop is 0.67x ATR against 7.97% daily noise, and the 0% seasonality rests on two observations. The 1.54x bull ROAS counts only the winning path.",
+      "condition_or_exit_adjustment": "Reconsider only after a daily close below 52.00, max 2x, as the sole crypto position."
+    },
+    {
+      "trade_id": "T12",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The 1.31x bull ROAS is overstated: NUGT's price targets already embed the 2x, and the docket multiplies by two again, so the true figure is about 1.16x. The fund fell 19.64% in 5 days, no ATR was supplied, and the gold-futures seasonality cited is not a leveraged miner backtest. It is also another short-dollar bet behind T01 and T02.",
+      "condition_or_exit_adjustment": "Recompute ROAS at 1x on the ETP price and confirm Swiss retail access to the US-listed fund before resubmitting."
+    },
+    {
+      "trade_id": "T13",
+      "vote": "REJECT",
+      "score_1_to_10": 5,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Good seasonality (5/5, avg +4.21%), but the same barrel as T04 on worse terms: 1.33:1 against 2.52:1 with a wider 4.38% stop. The 2024 window returned just +0.03%, and the sponsors put the true edge nearer 60-65%. Holding both would double weekend headline risk without adding a second idea.",
+      "condition_or_exit_adjustment": "Designated substitute for T04 only: Feb-27 contract, max 4x, never both."
+    },
+    {
+      "trade_id": "T14",
+      "vote": "APPROVE",
+      "score_1_to_10": 6,
+      "recommended_leverage": 3,
+      "recommended_weight_pct": 7,
+      "critique": "A weather-driven market that has decoupled from the dollar, with 80% positive windows averaging +5.38%. That is real diversification for this book. I keep it small: one sponsor, 1.65:1 to TP2, +25.88% already run in a month, storage 4.6% above average, and a 6.62% stop at 1.25x ATR that a weekend forecast change can gap.",
+      "condition_or_exit_adjustment": "Cap at 3x. Enter only after the 16:30 CET EIA report today, and skip if the draw is below 38 Bcf. Halve by Fri Dec 18 21:00 CET. Stop 3.67, exit Dec 21 18:00 CET. Combined T04+T14 stop loss max CHF 155."
+    },
+    {
+      "trade_id": "T15",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The most honest paper on the docket, since it corrects the FOMC date to Dec 9. But 1.38:1 and a bull case of 1.10x do not pay for shorting duration when Fear & Greed is 8 and a BoJ shock could send money into Treasuries. The -1.72% seasonal average leans on 2022 and 2024, and borrow is unconfirmed.",
+      "condition_or_exit_adjustment": "Reconsider on a close below 80.80 after the BoJ, with borrow confirmed."
+    },
+    {
+      "trade_id": "T16",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The evidence is borrowed from the S&P 500 and the dollar; ETH's own window averages -3.12% with a 50% win rate. The 5.33% stop is 0.69x ATR, so ordinary daily noise ends the trade. It is a long in the same crypto cluster that breaks first in a yen carry unwind.",
+      "condition_or_exit_adjustment": "None before the BoJ. Resubmit with ETH-specific evidence."
+    },
+    {
+      "trade_id": "T17",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Long AUD/JPY directly contradicts T01 hours before the BoJ. TP2 needs +4.50% in 26 hours against a 1.01% daily ATR, so the 2.51:1 is fiction. Seasonality of 60% and +0.56% says nothing about a one-day hold, and MoF intervention can arrive before the exit.",
+      "condition_or_exit_adjustment": "None. It cannot coexist with T01."
+    },
+    {
+      "trade_id": "T18",
+      "vote": "REJECT",
+      "score_1_to_10": 1,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Unexecutable: Polymarket is ISP-blocked in Switzerland and the direct API timed out. The 0.845 quote is stale against 96-99% on Kalshi and 93-95% in swaps, so the discount does not exist. Even on its own numbers it offers 0.79:1 with total loss on a hold.",
+      "condition_or_exit_adjustment": "None. No workaround of a geo-block will be entertained."
+    },
+    {
+      "trade_id": "T19",
+      "vote": "REJECT",
+      "score_1_to_10": 4,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Silver's 80% window (avg +2.62%) is attractive and the 1.52x ATR stop is sensible, but 1.08:1 to TP2 is poor pay for a metal in a downtrend 14% below its 50-day average. A ratio thesis needs a gold leg; outright silver is simply a short-dollar bet, already held through T01 and T02.",
+      "condition_or_exit_adjustment": "Reconsider after the BoJ above 43.50 with TP2 at least 2:1, or as a true silver/gold pair."
+    },
+    {
+      "trade_id": "T20",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Shorting volatility at VIX 23.77 the day before the BoJ and triple witching is how family offices disappear. The 13.83% stop will not hold in a gap on a 2x product, and 1.25:1 is thin pay for that tail. The 1.32x bull ROAS applies the 2x twice; about 1.16x is correct.",
+      "condition_or_exit_adjustment": "Only the Dec 24 put spread, with premium capped at CHF 50, opened after the BoJ. Never a naked short."
+    },
+    {
+      "trade_id": "T21",
+      "vote": "REJECT",
+      "score_1_to_10": 2,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "Three agents (A21, A33, A50) oppose this one sponsor. It offers 1.21:1 for a 7.42% stop, which costs 29.7% of margin at 4x, in an asset whose window averages -2.70%. The thesis itself says liquidity is tightening, which is an argument against the trade.",
+      "condition_or_exit_adjustment": "None before the BoJ. Needs several days of verified ETF inflows first."
+    },
+    {
+      "trade_id": "T22",
+      "vote": "REJECT",
+      "score_1_to_10": 3,
+      "recommended_leverage": 0,
+      "recommended_weight_pct": 0,
+      "critique": "The same AI-semiconductor bet as T03 on worse terms: 1.11:1 against 2.62:1. The proposed entry is hours before Micron reports at 22:30 CET, with MU a sector peer already near its one-month high. RSI2 at 77.18 means buying after the bounce, and the stop costs 29.9% of margin at 4x.",
+      "condition_or_exit_adjustment": "Use only as a replacement for T03, after MU and the BoJ, max 2x."
+    }
+  ],
+  "top_3_picks": [
+    "T04",
+    "T02",
+    "T01"
+  ],
+  "hardest_veto": "T18 — Polymarket is ISP-blocked in Switzerland and its 84.5% BoJ quote is stale against 96-99% on Kalshi, so the trade cannot be executed and the claimed edge does not exist."
+}

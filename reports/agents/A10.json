@@ -1,0 +1,37 @@
+{
+  "agent_id": "A10",
+  "agent_name": "Nadia Volkov",
+  "model_used": "antigravity/gemini-4-hydrogen",
+  "timestamp_cet": "2026-12-17 01:32 CET",
+  "market_regime_read": "Post-FOMC hawkish shock (+25bps to 4.00%-4.25%, 2027 dot plot 4.625%) drove S&P 500 into extreme oversold panic (RSI2=3.71, z=-2.08, Fear & Greed=8), yet ^VIX slipped -6.42% to 23.77 and UVXY fell -5.46% to 22.49, signaling hedge monetization rather than an accelerating vol break. Ahead of Dec 17 BoE/ECB and Dec 18 BoJ + Q4 Triple Witching, elevated institutional hedging and 7d/30d vol compression (0.67 on ^VIX, 0.63 on ^GSPC) set up a classic post-OpEx VIX crush once expiring dealer gamma rolls off.",
+  "live_signals_and_sources": [
+    "div02.json spot_quotes: ^VIX=23.77 (-6.417% 1d, +14.665% 5d, +12.16% vs 50d SMA); UVXY=22.49 (-5.464% 1d, +16.589% 5d, 1m range 17.64-32.55); ^GSPC=6893.46 (RSI2=3.71, zscore_20d=-2.08); USDJPY=162.13; Fear & Greed=8 (Extreme Fear).",
+    "div02.json seasonality_dec17_24 (5yr): ^VIX drops 80% of years (20% win rate, avg -10.33%, median -10.08%, worst -23.55% in 2025, -18.03% in 2021); ^GSPC rallies 80% of years (avg +1.53%).",
+    "Web search (SpotGamma, OptionsPlainly, Cboe, Seasonax): Dec 18, 2026 Q4 Triple Witching + NDX reconstitution clears massive expiring SPX/single-stock hedges, resetting dealer gamma and triggering the 'OPEXmas' post-OpEx VIX crush and realized-vol collapse into Dec 21-24."
+  ],
+  "primary_trade_pitch": {
+    "title": "Post-FOMC & Triple-Witching UVXY Vol Crush",
+    "ticker_or_pair": "UVXY",
+    "asset_class": "Equities",
+    "direction": "SHORT",
+    "instrument": "UVXY 2x Defined-Stop Short / Dec 24 Bear Put Spread",
+    "entry_price": 22.49,
+    "entry_time_cet": "2026-12-17 15:35 CET",
+    "planned_exit_time_cet": "2026-12-24 16:30 CET",
+    "duration_hours": 169,
+    "recommended_leverage": 2,
+    "stop_loss_price": 25.60,
+    "tp1_price": 20.25,
+    "tp2_price": 18.60,
+    "tp3_price": 17.10,
+    "suggested_chf_allocation": 600,
+    "expected_roas_multiple_base": 1.35,
+    "expected_roas_multiple_bull": 1.85,
+    "conviction_1_to_10": 7,
+    "legendary_playbook_applied": "L07 Taleb/Spitznagel Barbell",
+    "catalyst_and_timing": "Enter at US open after initial post-FOMC VIX fade (-6.42% to 23.77) with tight barbell sizing (12% of CHF 5,000 budget, 88% safe cash) and hard stop at 25.60 (13.83% adverse move, well under 30% max); hold through Dec 18 Triple Witching and BoJ clearance into Dec 21-24 post-OpEx gamma unpinning and contango decay, exiting before the Dec 24 close.",
+    "historical_cycle_evidence": "Across the past 5 Dec 17-24 cycles in div02.json, ^VIX fell in 4 of 5 years (avg -10.33%, median -10.08%, reaching -23.55% in 2025 and -18.03% in 2021) while ^GSPC posted an 80% win rate (+1.53% avg), driving 15-25%+ mechanical declines in 1.5x VIX futures ETFs.",
+    "key_flaw_or_kill_risk": "A hawkish BoJ surprise beyond 1.50% or MoF FX intervention around USD/JPY 162.13 on Dec 18 sparks a yen-carry unwind and genuine VVIX/VIX vol break above 26.5, stopping out short UVXY at 25.60."
+  },
+  "secondary_opportunity_or_warning": "Respect Taleb/Spitznagel convexity: never run naked short vol into Friday's BoJ decision with USD/JPY at 162.13; cap risk via a defined-risk put spread or 13.8% hard stop, and consider pairing with an OTM S&P 500 Santa-drift call (SPX RSI2=3.71, Extreme Fear=8) as post-OpEx dealer gamma resets."
+}

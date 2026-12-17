@@ -1,0 +1,38 @@
+{
+  "agent_id": "A27",
+  "agent_name": "Tiffany Chen",
+  "model_used": "codex/gpt-6-luna",
+  "timestamp_cet": "2026-12-17 01:36 CET",
+  "market_regime_read": "Hawkish Fed shock, DXY strength and Fear & Greed at 8 create a hostile risk backdrop; the broad meme complex is not yet confirming a durable rotation. PEPE and WIF show selective relative strength, but PEPE's RSI(2) at 78 and the next 48 hours of central-bank/expiry risk argue for a small, fast mean-reversion probe with a hard stop.",
+  "live_signals_and_sources": [
+    "div06 slice (2026-12-17): PEPEUSDT 3.64e-6, +4.598% 24h, $28.85m quote volume; WIFUSDT 0.1034, +4.234%; DOGEUSDT 0.04412, -0.608%; BONKUSDT 1.81e-6, +1.685%.",
+    "div06 quant: PEPE RSI(2)=78.05, RSI(14)=51.12; PEPE seasonality Dec 17-24 across only 2 years averaged -6.19%, 50% wins. Fear & Greed=8; sample backtest at F&G<=10 has 3-day average BTC return -0.09% (47 samples).",
+    "MemeBlock, Dec 15: WIF fell 7.58% amid broad meme losses; DOGE and WIF underperformed BTC. https://memeblock.com/news/memecoin-market-wif-plunges-december-15-2026/",
+    "MemeBlock, Dec 14: DOGE and PEPE comprised 90.07% of tracked meme volume, but turnover alone does not establish whale accumulation or net inflows. https://memeblock.com/news/memecoin-market-shib-outperforms-bitcoin-december-14-2026/"
+  ],
+  "primary_trade_pitch": {
+    "title": "PEPE Relative-Strength Retest",
+    "ticker_or_pair": "PEPEUSDT",
+    "asset_class": "Memecoin",
+    "direction": "LONG",
+    "instrument": "Perpetual Futures",
+    "entry_price": 0.00000364,
+    "entry_time_cet": "2026-12-17 01:36 CET",
+    "planned_exit_time_cet": "2026-12-20 01:36 CET",
+    "duration_hours": 72,
+    "recommended_leverage": 4,
+    "stop_loss_price": 0.00000345,
+    "tp1_price": 0.00000383,
+    "tp2_price": 0.00000412,
+    "tp3_price": 0.00000435,
+    "suggested_chf_allocation": 500,
+    "expected_roas_multiple_base": 1.40,
+    "expected_roas_multiple_bull": 2.40,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L04 Paul Tudor Jones",
+    "catalyst_and_timing": "PEPE is outperforming while BTC is down and headline volume is meaningful; buy only a small liquid leader probe after the FOMC flush. Exit within 72 hours, take partial profits at targets and cut if the 24h low area fails; BoE/ECB/BoJ decisions and thin weekend liquidity can invalidate the setup.",
+    "historical_cycle_evidence": "Slice: PEPE gained 4.598% in 24h on $28,847,811 quote volume; its 5-day ROC is +3.12% versus BTC -7.28%. Caution: the slice's Dec 17-24 PEPE sample is only 2 years, with -6.19% average return and 50% win rate.",
+    "key_flaw_or_kill_risk": "PEPE is already extended short-term (RSI(2)=78.05), the broader tape is risk-off, and cited whale accumulation is unverified; a BTC leg down or post-news liquidity vacuum can gap through the stop."
+  },
+  "secondary_opportunity_or_warning": "Avoid chasing WIF's bounce without confirming volume and broader rotation; its 24h quote volume in the slice is only about $1.91m. DOGE has the stronger panic-reversion statistic (RSI(2)=7.32) but is down on the day and the seasonal sample is poor, so wait for stabilization."
+}

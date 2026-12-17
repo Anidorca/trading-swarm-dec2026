@@ -1,0 +1,41 @@
+{
+  "agent_id": "A11",
+  "agent_name": "Kenzo Watanabe",
+  "model_used": "claudeAgent/claude-opus-5-5",
+  "timestamp_cet": "2026-12-17 01:36 CET",
+  "market_regime_read": "The hawkish Warsh FOMC hike (+25bps to 4.00-4.25%) pushed USD/JPY to 162.13, a 5-month high pinned under the 1m high of 162.25. The pair is overbought (RSI2=95.57, RSI14=71.93, z=+1.71σ, %B=0.93), and 7d/30d realized vol is compressed at 0.47. The tape is crowded long-dollar carry going into a nearly confirmed BoJ hike to 1.50% on Dec 18, with MoF's intervention line (160-162) already breached. Japan has spent about ¥27tn defending the yen in 2026. I see the setup as asymmetric. Upside is capped by MoF, while a hawkish Ueda guiding toward 2027 hikes, or a rate check, can take out 2-4 big figures in hours.",
+  "live_signals_and_sources": [
+    "div03.json: USDJPY=X 162.13 (+0.21% 1d, +0.64% 5d, +1.63% 1m; 1m range 158.54-162.25); RSI2=95.57, RSI14=71.93, z20=+1.71σ, bb_pct_b=0.93, ATR14=0.49% (~0.79 JPY), 7d/30d vol=0.47 (coiled spring); DXY 106.59 (z=+2.34σ, RSI2=89.19), the dollar side is stretched too.",
+    "div03.json seasonality Dec 17-24 (5yr): USDJPY up 4 of 5 years (avg +0.15%, median +0.70%), BUT the single down year was 2022 (-2.85%), and that was the BoJ hawkish-surprise year (Dec 20, 2022 YCC band widening). A BoJ hawkish surprise is the regime this trade is betting on.",
+    "Web (FXStreet, Dec 14, 2026: 'The Japanese yen is at a five-month low and Tokyo has noticed'): MoF verbal escalation under way as USD/JPY approaches 162. https://www.fxstreet.com/news/the-japanese-yen-is-at-a-five-month-low-and-tokyo-has-noticed-202612142245",
+    "Web (MUFG Research JPY Weekly, Dec 14, 2026): USD/JPY lifted to ~161.50 after the Fed's 25bp hike, then lost momentum. BoJ expected to lift the policy rate from 1.25% to 1.50% on Dec 18; the key variable is Ueda's 2027 hike-pace guidance. https://mufgresearch.com/fx/jpy-weekly-14-december-2026/",
+    "Web (Babypips, Dec 4, 2026: 'Japan, US send warning as USD/JPY nears 160'): joint US-Japan verbal warning, which lowers the bar for actual intervention. 2026 intervention total is about ¥27tn, including a late-July operation of roughly ¥8tn. https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04",
+    "Web (TradingNews): USD/JPY held 161.10 after a 161.68 Fed spike, and the 162.50 target is flagged as 'below intervention line'. That makes 162.25-162.50 the market's own ceiling. https://www.tradingnews.com/news/usd-jpy-holds-161-10-after-161-68-fed-spike-cpi-keeps-162-50-usd-target-in-play-below-intervention-line",
+    "Caveat: the web results are preview pieces written before the decision. The actual BoJ outcome on Dec 18 is NOT yet confirmed."
+  ],
+  "primary_trade_pitch": {
+    "title": "162 Ceiling Exhaustion Fade into BoJ 1.50% + MoF Line",
+    "ticker_or_pair": "USDJPY=X",
+    "asset_class": "FX",
+    "direction": "SHORT",
+    "instrument": "USD/JPY FX CFD/Perp",
+    "entry_price": 162.13,
+    "entry_time_cet": "2026-12-17 02:00 CET",
+    "planned_exit_time_cet": "2026-12-18 21:00 CET",
+    "duration_hours": 43,
+    "recommended_leverage": 10,
+    "stop_loss_price": 163.10,
+    "tp1_price": 160.90,
+    "tp2_price": 159.60,
+    "tp3_price": 157.80,
+    "suggested_chf_allocation": 800,
+    "expected_roas_multiple_base": 1.09,
+    "expected_roas_multiple_bull": 1.15,
+    "conviction_1_to_10": 7,
+    "legendary_playbook_applied": "L04 Paul Tudor Jones",
+    "catalyst_and_timing": "Enter now at 162.13, just under the 162.25 1m high, with RSI2 above 95 into the event. Optional add at 162.45 if Tokyo-session stop-hunts probe the high, keeping the same stop. Catalysts: (1) the BoJ decision on Dec 18 (~04:00-05:00 CET) and Ueda's presser (~07:30 CET). A 1.50% hike with 2027 guidance compresses the ~275bp UST-JGB gap narrative. (2) The MoF intervention or rate-check reflex above 162, now backed by a joint US-Japan warning. (3) The stretched DXY (z=+2.34σ, Dec 17-24 DXY seasonality down 4 of 5 years, avg -0.24%). Exits are tiered 40/35/25: TP1 160.90 (-0.76%, about 1.5 ATR), TP2 159.60 (-1.56%), TP3 157.80 (-2.67%, an intervention-flush target matching July 2024's 161.9→157.4). After TP1, move the stop to breakeven at 162.13. Hard time exit Fri Dec 18 21:00 CET so no position is carried over the weekend gap. Stop 163.10 is +0.60%, about 1.2 ATR, above the 162.25 high and the 162.50 'intervention line' magnet. stop_loss_pct 0.60% < 60/10 = 6.0% ✓. The liquidation check passes too: at 10x, liquidation is about 10%, and 10%/1.45 = 6.9% > 0.60% ✓. TP2/SL asymmetry is 1.56/0.60 = 2.6:1 ✓ (PTJ ≥2.5:1). TP3/SL is 4.45:1. Max loss is about 6% of the sleeve (≈48 CHF on 800 CHF, ~8,000 CHF notional, ≈1.0% of the 5,000 CHF budget). Base case (TP1 + TP2 hit, remainder stopped at breakeven): +8.5% on the sleeve → 1.09x. Bull case (full ladder): +15.2% → 1.15x.",
+    "historical_cycle_evidence": "Each MoF intervention near this zone produced a 3-4% flush within hours to days. Oct 21, 2022: 151.95 → ~146.2 (-3.8%). Apr 29, 2024: 160.2 → ~154.5 (-3.5%). Jul 11-12, 2024: 161.95 → ~157.4 (-2.8%), extended to 141.7 (-12.5%) after the Jul 31, 2024 BoJ hike triggered the carry unwind. BoJ hawkish surprise analog: Dec 20, 2022, when the YCC band widening sent USD/JPY from ~137.5 to ~131.0 (-4.7%) in a day. That day is the lone negative Dec 17-24 window in div03 (-2.85%). The 2026 precedent is the late-July ¥8tn operation (2026 total about ¥27tn), which gave roughly 6 weeks of yen relief before carry rebuilt.",
+    "key_flaw_or_kill_risk": "The main way this trade fails is a 'dovish hike'. If the BoJ delivers 1.50% but Ueda signals a long pause (or the hike is skipped or delayed because of Takaichi-style fiscal-dovish pressure), it becomes a sell-the-news yen dump. Add the Warsh-Fed rate gap of ~275bp and positive carry for longs, and USD/JPY can spike through 162.50 toward 163.5-164 in thin Tokyo liquidity, gapping the 163.10 stop (slippage risk of ~0.3-0.5%). Seasonality also works against the short: USD/JPY rose in 4 of 5 Dec 17-24 windows. MoF has 'slowed but not stopped' the rise, and it may wait for a 165 overshoot or holiday-thin trading (Dec 24-31) to strike, after our time stop. The short also pays negative carry of about 4.2% p.a. on the swap (small over 43h, about -0.05%). If price closes above 162.60 at NY 22:00 CET Dec 17, cut half before the BoJ."
+  },
+  "secondary_opportunity_or_warning": "Warning: do NOT chase USD/JPY long above 162 into BoJ/MoF risk, because the payoff is ~0.5% capped upside vs a 3-5% intervention air-pocket. A cleaner secondary expression is short CHF/JPY or EUR/JPY (CHFJPY≈185.95 implied), which captures a yen-wide BoJ repricing without fighting the dollar's FOMC bid. Risk-off contagion from the Extreme Fear (8) tape would also favour JPY over carry crosses."
+}

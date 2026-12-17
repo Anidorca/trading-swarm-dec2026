@@ -1,0 +1,41 @@
+{
+  "agent_id": "A08",
+  "agent_name": "Haruto Sato",
+  "model_used": "claudeAgent/claude-fable-5-2",
+  "timestamp_cet": "2026-12-17 01:32 CET",
+  "market_regime_read": "The Fed (4.00-4.25%) and BoJ are both tightening, so USDJPY carry stays about 263bp even after a BoJ move to 1.50%. The 25bp hike is almost fully priced, so it is not an edge by itself. The asymmetry is in Ueda's guidance and MoF intervention risk with USDJPY above 162, near its one-month high and in thin year-end liquidity.",
+  "live_signals_and_sources": [
+    "USDJPY 162.13 at 01:28 CET Dec 17; RSI2 95.57, RSI14 71.93, 20d z-score +1.71, 1m high 162.25, 7d/30d vol ratio 0.47 (div02.json)",
+    "Polymarket 84.5% for a 25bp hike on Dec 18 (div02.json); OIS about 86% for 1.25% to 1.50% (web search summary, undated, related coverage: https://www.disruptionbanking.com/2026/11/30/will-the-bank-of-japan-raise-its-rate-in-december/)",
+    "All 70 economists in a Reuters poll expect 1.50% this week; majority see 1.75% by end-March (web search summaries)",
+    "Yen weakest since July joint US-Japan intervention of about $96bn, which took USDJPY from above 163.00 to near 157.50 in two sessions; most since retraced (web search summary; related: https://www.tmgm.com/eng/analysis/market-news/article/japanese-yen-loses-most-of-julys-intervention-gain-ahead-of-the-boj-202612162300)",
+    "Option expiries reported near 162.00 ($1.8bn) and 162.05-67 ($1.7bn) may pin spot before the decision (web search summary)",
+    "Contrary: Oxford Economics expects any new intervention to have less impact because the driver is on the US side (web search summary)",
+    "Source limits: articles were read as search summaries, not opened in full; no live Nikkei 225 data or coverage was found, so no Nikkei call is made"
+  ],
+  "primary_trade_pitch": {
+    "title": "BoJ/MoF Break: Short USDJPY",
+    "ticker_or_pair": "USDJPY=X",
+    "asset_class": "FX",
+    "direction": "SHORT",
+    "instrument": "Spot FX / CFD USDJPY, guaranteed stop if available",
+    "entry_price": 162.13,
+    "entry_time_cet": "2026-12-17 01:35 CET",
+    "planned_exit_time_cet": "2026-12-18 21:35 CET",
+    "duration_hours": 44,
+    "recommended_leverage": 25,
+    "stop_loss_price": 163.35,
+    "tp1_price": 160.9,
+    "tp2_price": 159.0,
+    "tp3_price": 157.5,
+    "suggested_chf_allocation": 600,
+    "expected_roas_multiple_base": 1.42,
+    "expected_roas_multiple_bull": 1.71,
+    "conviction_1_to_10": 5,
+    "legendary_playbook_applied": "L01 Soros/Druckenmiller Central-Bank Break",
+    "catalyst_and_timing": "BoJ statement is usually due around 04:00 CET Friday (no fixed time), Ueda press conference around 07:30 CET. Take 40% at TP1 and move the stop to breakeven, 35% at TP2, 25% at TP3. Close everything by 21:35 CET Friday to avoid weekend gap risk. If BoJ holds, exit at once.",
+    "historical_cycle_evidence": "Mixed, and seasonality is against the trade: USDJPY rose over Dec 17-24 in all of the last 5 years except 2022 (avg +0.15%). In 2025, when BoJ hiked on Dec 19, it rose 0.90% over the window; in 2022 it fell 2.85%. Supporting case is July 2026 intervention (above 163.00 to near 157.50).",
+    "key_flaw_or_kill_risk": "Sell-the-fact: a priced hike with cautious Ueda guidance sends USDJPY towards 164, as in 2025. Stop is 0.75% away, a loss of about CHF 113 before costs; a gap can make it larger. The ROAS base (1.42x) assumes the full TP ladder fills and bull (1.71x) assumes the whole position exits at TP3; neither is probability-weighted. On my judgmental odds (45% stop, 30% TP1 then breakeven, 25% full ladder) expected value is only about 1.04x before spread, swap and slippage."
+  },
+  "secondary_opportunity_or_warning": "Warning: do not stack this with other short-USD or short-carry trades, since one dovish Ueda press conference would hit them all. A lower-risk variant is to wait for the BoJ statement and short only a failed spike at 162.80-163.20 with the same 163.35 stop."
+}
