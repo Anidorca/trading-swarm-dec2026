@@ -2,8 +2,12 @@ name: Refresh Live Prices (Every 30 Min)
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
+
+concurrency:
+  group: refresh-live-prices
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -13,15 +17,36 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Refresh docs/live_prices.json and intraday equity history
+      - name: Check if current UTC half-hour is already fresh
+        id: freshness
+        run: |
+          if python3 engine/live_tracker.py --check-fresh; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            rc=$?
+            if [ "$rc" -eq 10 ]; then
+              echo "skip=false" >> "$GITHUB_OUTPUT"
+            else
+              exit "$rc"
+            fi
+          fi
+      - name: Refresh live_prices and trade_journal
+        if: steps.freshness.outputs.skip != 'true'
         run: python3 engine/live_tracker.py
       - name: Commit updated live_prices and trade_journal files if changed
+        if: steps.freshness.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/trade_journal.json docs/live_prices.json docs/live_prices.js docs/trade_journal.json docs/trade_journal.js dashboard/live_prices.json dashboard/live_prices.js dashboard/trade_journal.json dashboard/trade_journal.js
-          git diff --staged --quiet || git commit -m "chore: refresh live market prices & trade journal"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: refresh live market prices & trade journal"
+            git pull --rebase origin main
+            git push origin main
+          fi

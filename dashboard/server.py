@@ -15,16 +15,17 @@ if str(ROOT_DIR / "engine") not in sys.path:
 from live_tracker import compute_live_snapshot
 from trade_journal import update_trade_journal
 
-_CACHE = {"ts": 0.0, "payload": None, "journal": None}
+_CACHE = {"ts": 0.0, "payload": None, "raw_bars": None, "journal": None}
 
 
 def get_live_prices():
     now = time.time()
     if _CACHE["payload"] and (now - _CACHE["ts"] < 15.0):
         return _CACHE["payload"]
-    payload = compute_live_snapshot("live_localhost_proxy")
+    payload, raw_bars = compute_live_snapshot("live_localhost_proxy", return_raw_bars=True)
     _CACHE["ts"] = now
     _CACHE["payload"] = payload
+    _CACHE["raw_bars"] = raw_bars
     _CACHE["journal"] = None
     return payload
 
@@ -32,7 +33,7 @@ def get_live_prices():
 def get_trade_journal():
     prices = get_live_prices()
     if _CACHE["journal"] is None:
-        _CACHE["journal"] = update_trade_journal(prices)
+        _CACHE["journal"] = update_trade_journal(prices, raw_bars=_CACHE["raw_bars"], persist=False)
     return _CACHE["journal"]
 
 
