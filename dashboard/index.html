@@ -8,72 +8,65 @@
 </head>
 <body>
   <div class="page">
-    <!-- Top Bar -->
+    <!-- Top Header -->
     <header class="top">
       <div class="brand">
         <span class="dot-logo">5K</span>
         <div>
-          <div class="brand-name">Apex 5,000 CHF Desk</div>
+          <div class="brand-name">Apex 5,000 CHF Live Desk</div>
           <div class="brand-sub">Virtual Paper Trades · Placed Dec 17, 02:12 CET</div>
         </div>
       </div>
       <div class="top-right">
         <span class="live-pill"><span class="pulse"></span><span id="live-lbl">LIVE · 30s</span></span>
-        <button class="btn" id="btn-refresh">Refresh</button>
+        <button class="btn" id="btn-refresh">Refresh Now</button>
       </div>
     </header>
 
-    <!-- Hero Balance Card -->
+    <!-- Hero Balance + Live Intraday Equity Graph -->
     <section class="hero card">
       <div class="hero-top">
         <div>
-          <div class="eyebrow">Live Virtual Portfolio Value</div>
+          <div class="eyebrow">Where We Stand Right Now</div>
           <div class="hero-balance mono" id="hero-equity">5,000.00 CHF</div>
           <div class="hero-delta mono" id="hero-delta">+0.00 CHF (0.00%) · 1.000x</div>
         </div>
-        <div class="hero-stats">
-          <div class="hstat">
-            <span class="hstat-lbl">Started</span>
-            <strong class="mono">5,000.00 CHF</strong>
-          </div>
-          <div class="hstat">
-            <span class="hstat-lbl">Placed</span>
-            <strong class="mono" id="placed-time">Dec 17, 02:12 CET</strong>
-          </div>
-          <div class="hstat">
-            <span class="hstat-lbl">Active Trades</span>
-            <strong class="mono">4 / 4 Open</strong>
-          </div>
-          <div class="hstat">
-            <span class="hstat-lbl">Price Feed</span>
-            <strong class="mono" id="feed-status">Syncing...</strong>
-          </div>
+        <div class="scale-pills" id="graph-scale-pills">
+          <button class="gpill active" data-scale="zoom">Zoom Live Line</button>
+          <button class="gpill" data-scale="targets">Show Out Bands</button>
         </div>
       </div>
+
+      <div class="chart-wrap">
+        <div id="live-equity-chart" class="chart-box"></div>
+      </div>
+
+      <!-- Live Standing Statistics Grid -->
+      <div class="stats-grid" id="standing-stats"></div>
     </section>
 
-    <!-- 4 Simple Trade Cards -->
+    <!-- Portfolio Exit Guide: Worst Case / Optional Out / Good Out / Best Case -->
+    <section class="card">
+      <div class="sec-head" style="margin-bottom:10px;">
+        <h2>Exit Guide — Worst Case vs Optional Out vs Good Out</h2>
+        <span class="muted mono" id="last-sync">Updated: --</span>
+      </div>
+      <div class="exit-guide-grid" id="exit-guide-grid"></div>
+    </section>
+
+    <!-- 4 Live Trade Cards -->
     <section>
       <div class="sec-head">
-        <h2>The 4 Trades (100% Deployed)</h2>
-        <span class="muted mono" id="last-sync">Updated: --</span>
+        <h2>The 4 Active Trades (100% Deployed · 5,000 CHF)</h2>
+        <span class="muted" style="font-size:12px;">Live 5-min sparklines &amp; per-trade exit markers</span>
       </div>
       <div class="trades-list" id="trades-list"></div>
     </section>
 
-    <!-- Simple 7-Day Scenarios Strip -->
-    <section class="card">
-      <div class="sec-head" style="margin-bottom:12px;">
-        <h2>Where Can 5,000 CHF Land by Dec 24?</h2>
-        <span class="muted" style="font-size:12px;">If stops hit vs if targets fill</span>
-      </div>
-      <div class="scen-grid" id="scen-grid"></div>
-    </section>
-
     <!-- Minimal Footer -->
     <footer class="foot">
-      <span>Virtual Paper Trading Simulation · Filtered by 50 AI Agents + 5-Head Council (≥3/5 gate)</span>
-      <a href="./pro.html" class="pro-link">Need full 50-agent &amp; cycle terminal? Open Pro View →</a>
+      <span>Virtual Paper Trading Only · Auto-updates every 30s · 50 Agents + 5-Head Council (≥3/5 gate)</span>
+      <a href="./pro.html" class="pro-link">Open Full 50-Agent Pro Terminal →</a>
     </footer>
   </div>
 
