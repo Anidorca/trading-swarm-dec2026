@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-19T13:01:55.217887+00:00",
-  "updated_cet": "19 Dec 14:01",
-  "current_slot_utc": "2026-12-19T13:00:00+00:00",
-  "last_checkpoint_slot": "202612191300",
+  "updated_utc": "2026-12-19T13:32:00.043236+00:00",
+  "updated_cet": "19 Dec 14:32",
+  "current_slot_utc": "2026-12-19T13:30:00+00:00",
+  "last_checkpoint_slot": "202612191330",
   "last_processed_bar_ts": 1797631199,
   "live_equity_chf": 5155.69,
   "live_pnl_chf": 155.69,
@@ -98,11 +98,11 @@
     "what_works": [
       "5/5 unanimous trades (Brent Crude Oil, USD / CHF) are making +311.96 CHF, vs -156.27 CHF on 4/5 split trades.",
       "Brent Crude Oil is our #1 winner at +260.61 CHF (+16.29%). Simple seasonal + supply stories are beating noisy picks.",
-      "Saying NO worked too: skipping Solana, Bitcoin avoided drops up to -11.0%."
+      "Hard stops protected our cash: 1 stops hit out of 4 trades while up to 5,155.69 CHF."
     ],
     "watch_out": [
       "Natural Gas is our weakest trade (-178.74 CHF). C02 Marcus warned about news swings and voted NO \u2014 listen closely to lone NO votes next week.",
-      "We skipped 8 trade(s) that went up anyway (biggest: Bittensor (TAO) +19.8%). Worth reviewing why it got vetoed."
+      "We skipped 5 trade(s) that went up anyway (biggest: Nvidia +14.6%). Worth reviewing why it got vetoed."
     ],
     "rules_for_next_week": [
       "Put bigger money into 5/5 unanimous trades and smaller money into 4/5 trades (currently +311.96 CHF vs -156.27 CHF).",
@@ -210,37 +210,6 @@
     ],
     "rejected_check": [
       {
-        "trade_id": "T11",
-        "name": "Solana",
-        "ticker": "SOLUSDT",
-        "direction": "SHORT",
-        "ref_price": 54.31,
-        "live_price": 60.3,
-        "pct_move": -11.03,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 0,
-        "pitched_by": [
-          "Mateo Silva",
-          "Priya Nair"
-        ]
-      },
-      {
-        "trade_id": "T05",
-        "name": "Bitcoin",
-        "ticker": "BTCUSDT",
-        "direction": "SHORT",
-        "ref_price": 44176.48,
-        "live_price": 47235.13,
-        "pct_move": -6.92,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 1,
-        "pitched_by": [
-          "Devon 'Tape' Mercer",
-          "Dr. Max Sterling-Vane",
-          "Dmitri Petrov"
-        ]
-      },
-      {
         "trade_id": "T10",
         "name": "EUR / USD",
         "ticker": "EURUSD=X",
@@ -301,20 +270,6 @@
         ]
       },
       {
-        "trade_id": "T21",
-        "name": "Bitcoin",
-        "ticker": "BTCUSDT",
-        "direction": "LONG",
-        "ref_price": 44176.48,
-        "live_price": 47235.13,
-        "pct_move": 6.92,
-        "verdict": "Missed Gain",
-        "approve_count": 0,
-        "pitched_by": [
-          "Clara Lindberg"
-        ]
-      },
-      {
         "trade_id": "T22",
         "name": "Semis ETF (SMH)",
         "ticker": "SMH",
@@ -342,34 +297,6 @@
           "Kieran O'Connor",
           "Chloe Park"
         ]
-      },
-      {
-        "trade_id": "T16",
-        "name": "Ethereum",
-        "ticker": "ETHUSDT",
-        "direction": "LONG",
-        "ref_price": 1364.75,
-        "live_price": 1563.65,
-        "pct_move": 14.57,
-        "verdict": "Missed Gain",
-        "approve_count": 0,
-        "pitched_by": [
-          "Yuki Tanaka"
-        ]
-      },
-      {
-        "trade_id": "T06",
-        "name": "Bittensor (TAO)",
-        "ticker": "TAOUSDT",
-        "direction": "LONG",
-        "ref_price": 150.9,
-        "live_price": 180.8,
-        "pct_move": 19.81,
-        "verdict": "Missed Gain",
-        "approve_count": 1,
-        "pitched_by": [
-          "Julian Vance"
-        ]
       }
     ],
     "council_score": [
@@ -384,7 +311,7 @@
         ],
         "active_yes_green": 3,
         "active_yes_red": 1,
-        "helpful_skips": 2
+        "helpful_skips": 0
       },
       {
         "council_id": "C02",
@@ -396,7 +323,7 @@
         ],
         "active_yes_green": 3,
         "active_yes_red": 0,
-        "helpful_skips": 3
+        "helpful_skips": 1
       },
       {
         "council_id": "C03",
@@ -409,7 +336,7 @@
         ],
         "active_yes_green": 3,
         "active_yes_red": 1,
-        "helpful_skips": 1
+        "helpful_skips": 0
       },
       {
         "council_id": "C04",
@@ -422,7 +349,7 @@
         ],
         "active_yes_green": 3,
         "active_yes_red": 1,
-        "helpful_skips": 2
+        "helpful_skips": 0
       },
       {
         "council_id": "C05",
@@ -434,11 +361,19 @@
         ],
         "active_yes_green": 2,
         "active_yes_red": 1,
-        "helpful_skips": 2
+        "helpful_skips": 0
       }
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612191330",
+      "t_utc": "2026-12-19T13:32:00.043236+00:00",
+      "t_cet": "19 Dec 14:32",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,155.69 CHF (+155.69 CHF)",
+      "body": "Winning: Brent Crude Oil (+260.61 CHF), USD / CHF (+51.35 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
+    },
     {
       "id": "cp-202612191300",
       "t_utc": "2026-12-19T13:01:55.217887+00:00",
