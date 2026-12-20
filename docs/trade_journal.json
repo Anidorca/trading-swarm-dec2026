@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-20T20:03:48.759335+00:00",
-  "updated_cet": "20 Dec 21:03",
-  "current_slot_utc": "2026-12-20T20:00:00+00:00",
-  "last_checkpoint_slot": "202612202000",
+  "updated_utc": "2026-12-20T20:33:50.337194+00:00",
+  "updated_cet": "20 Dec 21:33",
+  "current_slot_utc": "2026-12-20T20:30:00+00:00",
+  "last_checkpoint_slot": "202612202030",
   "last_processed_bar_ts": 1797631199,
   "live_equity_chf": 5170.13,
   "live_pnl_chf": 170.13,
@@ -366,6 +366,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612202030",
+      "t_utc": "2026-12-20T20:33:50.337194+00:00",
+      "t_cet": "20 Dec 21:33",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,170.13 CHF (+170.13 CHF)",
+      "body": "Winning: Brent Crude Oil (+260.61 CHF), USD / CHF (+65.79 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
+    },
     {
       "id": "cp-202612202000",
       "t_utc": "2026-12-20T20:03:48.759335+00:00",
