@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-21T12:00:26.000721+00:00",
-  "updated_cet": "21 Dec 13:00",
-  "current_slot_utc": "2026-12-21T12:00:00+00:00",
-  "last_checkpoint_slot": "202612211200",
-  "last_processed_bar_ts": 1797854424,
-  "live_equity_chf": 5213.8,
-  "live_pnl_chf": 213.8,
+  "updated_utc": "2026-12-21T12:30:28.653781+00:00",
+  "updated_cet": "21 Dec 13:30",
+  "current_slot_utc": "2026-12-21T12:30:00+00:00",
+  "last_checkpoint_slot": "202612211230",
+  "last_processed_bar_ts": 1797856226,
+  "live_equity_chf": 5244.56,
+  "live_pnl_chf": 244.56,
   "peak_noted_chf": 5233.61,
   "low_noted_chf": 5000.0,
   "trade_states": {
@@ -38,9 +38,9 @@
       "leverage": 10.0,
       "allocation_chf": 1400.0,
       "status": "OPEN",
-      "live_price": 0.8665,
-      "current_pnl_chf": 96.28,
-      "current_roe_pct": 6.88,
+      "live_price": 0.8664,
+      "current_pnl_chf": 97.88,
+      "current_roe_pct": 6.99,
       "max_pnl_chf": 123.87,
       "min_pnl_chf": -21.18,
       "final_pnl_chf": null,
@@ -59,9 +59,9 @@
       "leverage": 5.0,
       "allocation_chf": 1600.0,
       "status": "TP1_HIT",
-      "live_price": 87.94,
-      "current_pnl_chf": 273.79,
-      "current_roe_pct": 17.11,
+      "live_price": 88.25,
+      "current_pnl_chf": 302.95,
+      "current_roe_pct": 18.93,
       "max_pnl_chf": 333.06,
       "min_pnl_chf": -1.88,
       "final_pnl_chf": null,
@@ -96,16 +96,16 @@
   },
   "next_week_lessons": {
     "what_works": [
-      "5/5 unanimous trades (Brent Crude Oil, USD / CHF) are making +370.07 CHF, vs -156.27 CHF on 4/5 split trades.",
-      "Brent Crude Oil is our #1 winner at +273.79 CHF (+17.11%). Simple seasonal + supply stories are beating noisy picks.",
-      "Hard stops protected our cash: 1 stops hit out of 4 trades while up to 5,213.80 CHF."
+      "5/5 unanimous trades (Brent Crude Oil, USD / CHF) are making +400.83 CHF, vs -156.27 CHF on 4/5 split trades.",
+      "Brent Crude Oil is our #1 winner at +302.95 CHF (+18.93%). Simple seasonal + supply stories are beating noisy picks.",
+      "Hard stops protected our cash: 1 stops hit out of 4 trades while up to 5,244.56 CHF."
     ],
     "watch_out": [
       "Natural Gas is our weakest trade (-178.74 CHF). C02 Marcus warned about news swings and voted NO \u2014 listen closely to lone NO votes next week.",
       "We skipped 5 trade(s) that went up anyway (biggest: Nvidia +14.6%). Worth reviewing why it got vetoed."
     ],
     "rules_for_next_week": [
-      "Put bigger money into 5/5 unanimous trades and smaller money into 4/5 trades (currently +370.07 CHF vs -156.27 CHF).",
+      "Put bigger money into 5/5 unanimous trades and smaller money into 4/5 trades (currently +400.83 CHF vs -156.27 CHF).",
       "Keep skipping hype crypto/meme bets when Fear & Greed is extreme \u2014 our filter is saving real losses.",
       "Take partial profit at Optional Out (TP1) on jumpy assets like Natural Gas or Oil, then slide the stop to entry so a green trade never turns red."
     ]
@@ -117,8 +117,8 @@
         "name": "Brent Crude Oil",
         "ticker": "BZ=F",
         "direction": "LONG",
-        "pnl_chf": 273.79,
-        "roe_pct": 17.11,
+        "pnl_chf": 302.95,
+        "roe_pct": 18.93,
         "status_label": "Optional Out Hit (TP1)",
         "approve_count": 5,
         "pitched_by": [
@@ -133,15 +133,15 @@
           "Viktor"
         ],
         "no_councilors": [],
-        "summary": "All 5 Councilors approved and the trade is +273.79 CHF so far."
+        "summary": "All 5 Councilors approved and the trade is +302.95 CHF so far."
       },
       {
         "trade_id": "T02",
         "name": "USD / CHF",
         "ticker": "USDCHF=X",
         "direction": "SHORT",
-        "pnl_chf": 96.28,
-        "roe_pct": 6.88,
+        "pnl_chf": 97.88,
+        "roe_pct": 6.99,
         "status_label": "Winning",
         "approve_count": 5,
         "pitched_by": [
@@ -156,7 +156,7 @@
           "Viktor"
         ],
         "no_councilors": [],
-        "summary": "All 5 Councilors approved and the trade is +96.28 CHF so far."
+        "summary": "All 5 Councilors approved and the trade is +97.88 CHF so far."
       },
       {
         "trade_id": "T01",
@@ -215,8 +215,8 @@
         "ticker": "EURUSD=X",
         "direction": "LONG",
         "ref_price": 1.0675,
-        "live_price": 1.0709,
-        "pct_move": 0.32,
+        "live_price": 1.0711,
+        "pct_move": 0.34,
         "verdict": "Flat",
         "approve_count": 1,
         "pitched_by": [
@@ -230,8 +230,8 @@
         "ticker": "SI=F",
         "direction": "LONG",
         "ref_price": 42.665,
-        "live_price": 42.895,
-        "pct_move": 0.54,
+        "live_price": 42.82,
+        "pct_move": 0.36,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -245,8 +245,8 @@
         "ticker": "CL=F",
         "direction": "LONG",
         "ref_price": 78.75,
-        "live_price": 80.87,
-        "pct_move": 2.69,
+        "live_price": 81.23,
+        "pct_move": 3.15,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -366,6 +366,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612211230",
+      "t_utc": "2026-12-21T12:30:28.653781+00:00",
+      "t_cet": "21 Dec 13:30",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,244.56 CHF (+244.56 CHF)",
+      "body": "Winning: Brent Crude Oil (+302.95 CHF), USD / CHF (+97.88 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
+    },
     {
       "id": "cp-202612211200",
       "t_utc": "2026-12-21T12:00:26.000721+00:00",
