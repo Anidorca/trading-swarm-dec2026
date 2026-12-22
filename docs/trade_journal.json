@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-22T14:03:19.680314+00:00",
-  "updated_cet": "22 Dec 15:03",
-  "current_slot_utc": "2026-12-22T14:00:00+00:00",
-  "last_checkpoint_slot": "202612221400",
-  "last_processed_bar_ts": 1797948198,
-  "live_equity_chf": 5626.03,
-  "live_pnl_chf": 626.03,
+  "updated_utc": "2026-12-22T14:33:29.874599+00:00",
+  "updated_cet": "22 Dec 15:33",
+  "current_slot_utc": "2026-12-22T14:30:00+00:00",
+  "last_checkpoint_slot": "202612221430",
+  "last_processed_bar_ts": 1797950009,
+  "live_equity_chf": 5582.03,
+  "live_pnl_chf": 582.03,
   "peak_noted_chf": 5603.52,
   "low_noted_chf": 5000.0,
   "trade_states": {
@@ -38,10 +38,10 @@
       "leverage": 10.0,
       "allocation_chf": 1400.0,
       "status": "OPEN",
-      "live_price": 0.8635,
-      "current_pnl_chf": 144.41,
-      "current_roe_pct": 10.32,
-      "max_pnl_chf": 152.44,
+      "live_price": 0.8629,
+      "current_pnl_chf": 154.04,
+      "current_roe_pct": 11.0,
+      "max_pnl_chf": 154.68,
       "min_pnl_chf": -21.18,
       "final_pnl_chf": null,
       "tp1_hit_cet": null,
@@ -59,9 +59,9 @@
       "leverage": 5.0,
       "allocation_chf": 1600.0,
       "status": "TP1_HIT",
-      "live_price": 91.81,
-      "current_pnl_chf": 637.89,
-      "current_roe_pct": 39.87,
+      "live_price": 91.24,
+      "current_pnl_chf": 584.26,
+      "current_roe_pct": 36.52,
       "max_pnl_chf": 657.65,
       "min_pnl_chf": -1.88,
       "final_pnl_chf": null,
@@ -96,16 +96,16 @@
   },
   "next_week_lessons": {
     "what_works": [
-      "5/5 unanimous trades (Brent Crude Oil, USD / CHF) are making +782.30 CHF, vs -156.27 CHF on 4/5 split trades.",
-      "Brent Crude Oil is our #1 winner at +637.89 CHF (+39.87%). Simple seasonal + supply stories are beating noisy picks.",
-      "Saying NO worked too: skipping Silver avoided drops up to -4.0%."
+      "5/5 unanimous trades (Brent Crude Oil, USD / CHF) are making +738.30 CHF, vs -156.27 CHF on 4/5 split trades.",
+      "Brent Crude Oil is our #1 winner at +584.26 CHF (+36.52%). Simple seasonal + supply stories are beating noisy picks.",
+      "Saying NO worked too: skipping Silver avoided drops up to -3.4%."
     ],
     "watch_out": [
       "Natural Gas is our weakest trade (-178.74 CHF). C02 Marcus warned about news swings and voted NO \u2014 listen closely to lone NO votes next week.",
-      "We skipped 4 trade(s) that went up anyway (biggest: Nvidia +14.7%). Worth reviewing why it got vetoed."
+      "We skipped 4 trade(s) that went up anyway (biggest: Nvidia +9.7%). Worth reviewing why it got vetoed."
     ],
     "rules_for_next_week": [
-      "Put bigger money into 5/5 unanimous trades and smaller money into 4/5 trades (currently +782.30 CHF vs -156.27 CHF).",
+      "Put bigger money into 5/5 unanimous trades and smaller money into 4/5 trades (currently +738.30 CHF vs -156.27 CHF).",
       "Keep skipping hype crypto/meme bets when Fear & Greed is extreme \u2014 our filter is saving real losses.",
       "Take partial profit at Optional Out (TP1) on jumpy assets like Natural Gas or Oil, then slide the stop to entry so a green trade never turns red."
     ]
@@ -117,8 +117,8 @@
         "name": "Brent Crude Oil",
         "ticker": "BZ=F",
         "direction": "LONG",
-        "pnl_chf": 637.89,
-        "roe_pct": 39.87,
+        "pnl_chf": 584.26,
+        "roe_pct": 36.52,
         "status_label": "Optional Out Hit (TP1)",
         "approve_count": 5,
         "pitched_by": [
@@ -133,15 +133,15 @@
           "Viktor"
         ],
         "no_councilors": [],
-        "summary": "All 5 Councilors approved and the trade is +637.89 CHF so far."
+        "summary": "All 5 Councilors approved and the trade is +584.26 CHF so far."
       },
       {
         "trade_id": "T02",
         "name": "USD / CHF",
         "ticker": "USDCHF=X",
         "direction": "SHORT",
-        "pnl_chf": 144.41,
-        "roe_pct": 10.32,
+        "pnl_chf": 154.04,
+        "roe_pct": 11.0,
         "status_label": "Winning",
         "approve_count": 5,
         "pitched_by": [
@@ -156,7 +156,7 @@
           "Viktor"
         ],
         "no_councilors": [],
-        "summary": "All 5 Councilors approved and the trade is +144.41 CHF so far."
+        "summary": "All 5 Councilors approved and the trade is +154.04 CHF so far."
       },
       {
         "trade_id": "T01",
@@ -215,8 +215,8 @@
         "ticker": "SI=F",
         "direction": "LONG",
         "ref_price": 42.665,
-        "live_price": 40.975,
-        "pct_move": -3.96,
+        "live_price": 41.205,
+        "pct_move": -3.42,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -230,8 +230,8 @@
         "ticker": "EURUSD=X",
         "direction": "LONG",
         "ref_price": 1.0675,
-        "live_price": 1.0697,
-        "pct_move": 0.21,
+        "live_price": 1.0708,
+        "pct_move": 0.31,
         "verdict": "Flat",
         "approve_count": 1,
         "pitched_by": [
@@ -240,13 +240,27 @@
         ]
       },
       {
+        "trade_id": "T22",
+        "name": "Semis ETF (SMH)",
+        "ticker": "SMH",
+        "direction": "LONG",
+        "ref_price": 432.29,
+        "live_price": 441.97,
+        "pct_move": 2.24,
+        "verdict": "Missed Gain",
+        "approve_count": 0,
+        "pitched_by": [
+          "Ethan Wu"
+        ]
+      },
+      {
         "trade_id": "T09",
         "name": "S&P 500",
         "ticker": "^GSPC",
         "direction": "LONG",
         "ref_price": 6893.46,
-        "live_price": 7349.16,
-        "pct_move": 6.61,
+        "live_price": 7304.73,
+        "pct_move": 5.97,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -255,27 +269,13 @@
         ]
       },
       {
-        "trade_id": "T22",
-        "name": "Semis ETF (SMH)",
-        "ticker": "SMH",
-        "direction": "LONG",
-        "ref_price": 432.29,
-        "live_price": 465.93,
-        "pct_move": 7.78,
-        "verdict": "Missed Gain",
-        "approve_count": 0,
-        "pitched_by": [
-          "Ethan Wu"
-        ]
-      },
-      {
         "trade_id": "T13",
         "name": "WTI Crude Oil",
         "ticker": "CL=F",
         "direction": "LONG",
         "ref_price": 78.75,
-        "live_price": 84.93,
-        "pct_move": 7.85,
+        "live_price": 84.43,
+        "pct_move": 7.21,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -289,8 +289,8 @@
         "ticker": "NVDA",
         "direction": "LONG",
         "ref_price": 123.28,
-        "live_price": 141.44,
-        "pct_move": 14.73,
+        "live_price": 135.275,
+        "pct_move": 9.73,
         "verdict": "Missed Gain",
         "approve_count": 2,
         "pitched_by": [
@@ -366,6 +366,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612221430",
+      "t_utc": "2026-12-22T14:33:29.874599+00:00",
+      "t_cet": "22 Dec 15:33",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,582.03 CHF (+582.03 CHF)",
+      "body": "Winning: Brent Crude Oil (+584.26 CHF), USD / CHF (+154.04 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
+    },
     {
       "id": "cp-202612221400",
       "t_utc": "2026-12-22T14:03:19.680314+00:00",
