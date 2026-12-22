@@ -1,9 +1,15 @@
-name: Refresh Live Prices (Every 30 Min)
+name: Refresh Live Prices & Continuous Trade Swarm (Every 30 Min)
 
 on:
   schedule:
     - cron: '7,37 * * * *'
   workflow_dispatch:
+    inputs:
+      force_scan:
+        description: 'Force an immediate continuous trade hunt scan'
+        required: false
+        default: 'false'
+        type: string
 
 concurrency:
   group: refresh-live-prices
@@ -23,9 +29,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Check if current UTC half-hour is already fresh
+      - name: Check if refresh or 3h trade hunt is due
         id: freshness
         run: |
+          if [ "${{ github.event.inputs.force_scan }}" = "true" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if python3 engine/live_tracker.py --check-fresh; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
@@ -36,17 +46,37 @@ jobs:
               exit "$rc"
             fi
           fi
-      - name: Refresh live_prices and trade_journal
-        if: steps.freshness.outputs.skip != 'true'
-        run: python3 engine/live_tracker.py
-      - name: Commit updated live_prices and trade_journal files if changed
+      - name: Refresh live prices, exits, continuous trade hunt, journal & push cleanly
         if: steps.freshness.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/trade_journal.json docs/live_prices.json docs/live_prices.js docs/trade_journal.json docs/trade_journal.js dashboard/live_prices.json dashboard/live_prices.js dashboard/trade_journal.json dashboard/trade_journal.js
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: refresh live market prices & trade journal"
-            git pull --rebase origin main
-            git push origin main
+          RUN_ARGS=""
+          if [ "${{ github.event.inputs.force_scan }}" = "true" ]; then
+            RUN_ARGS="--force-scan"
           fi
+          for attempt in 1 2 3; do
+            python3 engine/live_tracker.py $RUN_ARGS
+            git add \
+              data/trade_journal.json data/trade_book.json \
+              docs/live_prices.json docs/live_prices.js \
+              docs/trade_journal.json docs/trade_journal.js \
+              docs/trade_book.json docs/trade_book.js \
+              dashboard/live_prices.json dashboard/live_prices.js \
+              dashboard/trade_journal.json dashboard/trade_journal.js \
+              dashboard/trade_book.json dashboard/trade_book.js
+            if git diff --staged --quiet; then
+              echo "No data changes to commit."
+              exit 0
+            fi
+            git commit -m "chore: refresh live market prices, trade book & journal"
+            if git push origin main; then
+              exit 0
+            fi
+            echo "Push conflict on attempt $attempt — resetting cleanly to latest origin/main and re-running engine..."
+            git fetch origin main
+            git reset --hard origin/main
+            sleep 3
+          done
+          echo "Failed to push after 3 clean attempts."
+          exit 1

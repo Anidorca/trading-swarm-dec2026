@@ -68,6 +68,15 @@ html, body {
   background: var(--green-bg); border: 1px solid rgba(16, 185, 129, 0.3);
   color: var(--green-bright); font-size: 11.5px; font-weight: 700;
 }
+.live-pill.stale {
+  background: var(--amber-bg);
+  border-color: rgba(245, 158, 11, 0.4);
+  color: var(--amber);
+}
+.live-pill.stale .pulse {
+  background: var(--amber);
+  animation: none;
+}
 .pulse {
   width: 7px; height: 7px; border-radius: 50%;
   background: var(--green-bright); animation: ping 1.8s infinite;
@@ -311,10 +320,44 @@ details.t-more[open] summary::before { content: "▾ "; }
 .note-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
 .note-badge { padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; text-transform: uppercase; }
 .note-badge.entry { background: var(--blue-bg); color: #8ec0ff; }
+.note-badge.new_trade { background: var(--purple-bg); color: #c4b5fd; }
 .note-badge.move { background: var(--green-bg); color: var(--green-bright); }
 .note-badge.milestone { background: var(--amber-bg); color: var(--amber); }
 .note-badge.checkpoint { background: rgba(255,255,255,0.08); color: var(--muted); }
 .note-body { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+.pill-amber { background: var(--amber-bg); color: var(--amber); }
+.pill-muted { background: rgba(255,255,255,0.08); color: var(--muted); }
+
+/* Closed Trades List */
+.closed-list { display: flex; flex-direction: column; gap: 8px; }
+.closed-row {
+  background: var(--inset);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.closed-left { display: flex; flex-direction: column; gap: 3px; }
+.closed-title { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 13.5px; font-weight: 700; }
+.closed-sub { font-size: 11.5px; color: var(--muted); }
+.closed-right { text-align: right; margin-left: auto; }
+.closed-pnl { font-size: 14.5px; font-weight: 800; }
+.closed-roe { font-size: 11px; }
+
+.empty-card {
+  background: var(--card);
+  border: 1px dashed rgba(255,255,255,0.14);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
 
 .foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 12px; color: var(--dim); padding-top: 4px; }
 .pro-link { color: #7db4ff; text-decoration: none; font-weight: 600; }

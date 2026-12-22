@@ -19,9 +19,21 @@
   };
 
   let livePrices = {};
+  let bookedById = {};
   let liveChfUsd = PORT.fx_chf_usd || 1.1478;
   let liveUpdatedUtc = PORT.generated_utc;
-  let feedSourceLabel = "Snapshot";
+  let feedSourceLabel = "Round 1 Archive";
+  const CLOSED_STATUSES = new Set(["STOPPED_OUT", "BREAKEVEN_STOP", "TP2_TRAIL_STOP", "TP3_CLOSED", "CLOSED_TIME"]);
+
+  function absorbTradeBook(tb) {
+    if (!tb || !Array.isArray(tb.trades)) return;
+    tb.trades.forEach((tr) => {
+      bookedById[tr.trade_id] = tr;
+    });
+    if (tb.fx_chf_usd) liveChfUsd = Number(tb.fx_chf_usd);
+    if (tb.updated_utc) liveUpdatedUtc = tb.updated_utc;
+  }
+  if (window.TRADE_BOOK) absorbTradeBook(window.TRADE_BOOK);
   let activeScenario = "all";
   let councilFilter = "all";
   let simState = loadSimState();
@@ -65,6 +77,18 @@
   }
 
   function computeTradePnl(t) {
+    const booked = bookedById[t.trade_id];
+    const hasOverride = simState.overrides[t.trade_id] !== undefined;
+    if (!hasOverride && booked && CLOSED_STATUSES.has(booked.status) && booked.final_pnl_chf !== null && booked.final_pnl_chf !== undefined) {
+      const curPx = Number(booked.exit_price || booked.live_price || t.entry_price);
+      const entry = Number(t.entry_price);
+      const sign = t.direction === "LONG" ? 1 : -1;
+      const rawMovePct = ((curPx - entry) / entry) * 100.0 * sign;
+      const pnlChf = Number(booked.final_pnl_chf);
+      const alloc = Number(t.allocation_chf || 1);
+      const roePct = (pnlChf / alloc) * 100.0;
+      return { curPx, rawMovePct, roePct, pnlChf, xMult: 1.0 + roePct / 100.0 };
+    }
     const curPx = getEffectivePrice(t);
     const entry = Number(t.entry_price);
     const sign = t.direction === "LONG" ? 1 : -1;
@@ -126,71 +150,59 @@
 
   async function refreshLivePrices() {
     const statusEl = document.getElementById("live-status-text");
-    statusEl.textContent = "SYNCING...";
+    statusEl.textContent = "ARCHIVE";
     let fetched = false;
 
-    // 1. Try local Python live proxy (/api/live-prices) first
+    // 1. Try local Python proxy (/api/trade-book + /api/live-prices) when running on localhost
     try {
-      const r = await fetch("/api/live-prices", { cache: "no-store" });
-      if (r.ok) {
-        const j = await r.json();
-        if (j && j.prices) {
-          Object.assign(livePrices, j.prices);
-          if (j.fx_chf && j.fx_chf.USD) liveChfUsd = j.fx_chf.USD;
-          liveUpdatedUtc = j.updated_utc;
-          feedSourceLabel = "Localhost Live";
-          fetched = true;
-        }
-      }
-    } catch (_) {}
-
-    // 2. Fallback for GitHub Pages / file://: read ./live_prices.json + CORS Frankfurter + CORS Binance
-    if (!fetched) {
-      try {
-        const r = await fetch("./live_prices.json", { cache: "no-store" });
-        if (r.ok) {
-          const j = await r.json();
+      const proto = window.location.protocol;
+      const host = window.location.hostname;
+      if ((proto === "http:" || proto === "https:") && (host === "127.0.0.1" || host === "localhost")) {
+        const [rb, rp] = await Promise.all([
+          fetch("/api/trade-book?t=" + Date.now(), { cache: "no-store" }),
+          fetch("/api/live-prices?t=" + Date.now(), { cache: "no-store" }),
+        ]);
+        if (rb.ok) absorbTradeBook(await rb.json());
+        if (rp.ok) {
+          const j = await rp.json();
           if (j && j.prices) {
             Object.assign(livePrices, j.prices);
             if (j.fx_chf && j.fx_chf.USD) liveChfUsd = j.fx_chf.USD;
             liveUpdatedUtc = j.updated_utc || liveUpdatedUtc;
-            feedSourceLabel = "GH Actions + FX Live";
+            feedSourceLabel = "Round 1 Archive (Local)";
             fetched = true;
           }
         }
-      } catch (_) {}
+      }
+    } catch (_) {}
 
+    // 2. GitHub Pages / static mode: read booked ./trade_book.json & ./live_prices.json (no ECB overwrites!)
+    if (!fetched) {
       try {
-        const fxR = await fetch("https://api.frankfurter.dev/v1/latest?base=CHF&symbols=USD,EUR,GBP,JPY", { cache: "no-store" });
-        if (fxR.ok) {
-          const fx = await fxR.json();
-          if (fx.rates && fx.rates.USD) {
-            liveChfUsd = fx.rates.USD;
-            livePrices["USDCHF=X"] = Number((1.0 / fx.rates.USD).toFixed(5));
-            if (fx.rates.JPY) {
-              livePrices["USDJPY=X"] = Number((fx.rates.JPY / fx.rates.USD).toFixed(3));
-            }
-            liveUpdatedUtc = new Date().toISOString();
-            feedSourceLabel = fetched ? "GH + Frankfurter Live" : "Frankfurter Live";
+        const [rb, rp] = await Promise.all([
+          fetch("./trade_book.json?t=" + Date.now(), { cache: "no-store" }),
+          fetch("./live_prices.json?t=" + Date.now(), { cache: "no-store" }),
+        ]);
+        if (rb.ok) absorbTradeBook(await rb.json());
+        if (rp.ok) {
+          const j = await rp.json();
+          if (j && j.prices) {
+            Object.assign(livePrices, j.prices);
+            if (j.fx_chf && j.fx_chf.USD) liveChfUsd = j.fx_chf.USD;
+            liveUpdatedUtc = j.updated_utc || liveUpdatedUtc;
+            feedSourceLabel = "Round 1 Archive";
             fetched = true;
           }
-        }
-      } catch (_) {}
-
-      try {
-        const bR = await fetch("https://api.binance.com/api/v3/ticker/price?symbols=%5B%22BTCUSDT%22,%22ETHUSDT%22,%22SOLUSDT%22,%22TAOUSDT%22%5D");
-        if (bR.ok) {
-          const arr = await bR.json();
-          arr.forEach((it) => {
-            livePrices[it.symbol] = Number(it.price);
-          });
         }
       } catch (_) {}
     }
 
-    const tsStr = new Date(liveUpdatedUtc).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    const dt = new Date(liveUpdatedUtc);
+    const tsStr = Number.isNaN(dt.getTime())
+      ? "--"
+      : dt.toLocaleString("en-GB", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
     document.getElementById("last-price-ts").textContent = `Updated: ${tsStr} (${feedSourceLabel})`;
-    statusEl.textContent = fetched ? "LIVE · 30s" : "SNAPSHOT";
+    statusEl.textContent = "ARCHIVE";
     renderPortfolioCardsAndTable();
     updateRibbonAndCountdowns();
   }
@@ -676,7 +688,7 @@
         </div>
         <div class="pos" style="font-size:11.5px;">${l.era_and_proof}</div>
         <div style="font-size:12.5px;">${l.core_principle}</div>
-        <div class="muted" style="font-size:12px;"><strong>1–7d Execution Rule:</strong> ${l.1_to_7_day_rule}</div>
+        <div class="muted" style="font-size:12px;"><strong>1–7d Execution Rule:</strong> ${l["1_to_7_day_rule"]}</div>
       </div>
     `).join("");
   }

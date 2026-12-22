@@ -18,15 +18,15 @@
         </div>
       </div>
 
-      <a href="./index.html" style="display:block;padding:8px 12px;margin-bottom:6px;border-radius:9px;background:rgba(59,130,246,0.14);border:1px solid rgba(59,130,246,0.35);color:#9bc5ff;text-decoration:none;font-size:12px;font-weight:600;">← Back to Simple One-Pager</a>
+      <a href="./index.html" style="display:block;padding:8px 12px;margin-bottom:6px;border-radius:9px;background:rgba(16,185,129,0.16);border:1px solid rgba(16,185,129,0.38);color:#34d399;text-decoration:none;font-size:12px;font-weight:700;">← Live Continuous Trading Desk</a>
       <div class="mode-pill">
-        <span>VIRTUAL PAPER BOOK</span>
+        <span>ROUND 1 RESEARCH ARCHIVE</span>
         <span class="mono">DEC 17–24</span>
       </div>
 
       <nav class="nav-list" id="nav-list">
         <button class="nav-btn active" data-tab="portfolio">
-          <span>Live Virtual Trades</span>
+          <span>Round 1 Archive</span>
           <span class="nav-count" id="nav-count-active">4</span>
         </button>
         <button class="nav-btn" data-tab="timeline">
@@ -89,8 +89,8 @@
 
         <div class="live-controls">
           <div class="live-badge">
-            <span class="pulse-dot"></span>
-            <span id="live-status-text">LIVE · 30s</span>
+            <span class="pulse-dot" style="animation:none;background:#f59e0b;"></span>
+            <span id="live-status-text">ARCHIVE</span>
           </div>
           <button class="btn" id="btn-refresh-live">Refresh Now</button>
           <button class="btn" id="btn-reset-sim" title="Reset simulated paper overrides">Reset Sim</button>
@@ -102,11 +102,11 @@
         <section class="view-panel active" id="tab-portfolio">
           <div class="section-head">
             <div>
-              <h1 class="section-title">Active Virtual Placements (5,000.00 CHF · 100% Deployed)</h1>
-              <p class="section-sub">Every trade survived the 5-Head Council strict ≥3/5 gate from 50 specialists. Click any card or row to inspect the full ticket or simulate target fills.</p>
+              <h1 class="section-title">Round 1 Research Archive (Dec 17–24 · 5,000.00 CHF)</h1>
+              <p class="section-sub">Historical Round 1 dossier from 50 specialists and the 5-Head Council. For ongoing automated rounds, open the Live Continuous Desk.</p>
             </div>
             <div class="pill-bar" style="margin:0;">
-              <span class="badge badge-amber">VIRTUAL PAPER TRADES ONLY</span>
+              <span class="badge badge-amber">ROUND 1 ARCHIVE</span>
               <span class="badge badge-blue" id="last-price-ts">Updated: --</span>
             </div>
           </div>
@@ -322,7 +322,8 @@
     <div class="drawer" id="drawer-content"></div>
   </div>
 
-  <script src="./portfolio_bundle.js"></script>
-  <script src="./pro.js"></script>
+  <script src="./portfolio_bundle.js?v=20261222-7"></script>
+  <script src="./trade_book.js?v=20261222-7"></script>
+  <script src="./pro.js?v=20261222-7"></script>
 </body>
 </html>

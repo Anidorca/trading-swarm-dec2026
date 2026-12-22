@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Always-live HTTP server for the 5,000 CHF Trading Swarm Dashboard (port 8765)."""
+"""Always-live HTTP server for the Continuous 5,000 CHF Trading Swarm Dashboard (port 8765)."""
 import json
 import os
 import sys
+import threading
 import time
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -12,29 +13,28 @@ ROOT_DIR = DASH_DIR.parent
 if str(ROOT_DIR / "engine") not in sys.path:
     sys.path.insert(0, str(ROOT_DIR / "engine"))
 
-from live_tracker import compute_live_snapshot
-from trade_journal import update_trade_journal
+from live_tracker import run_full_cycle
 
-_CACHE = {"ts": 0.0, "payload": None, "raw_bars": None, "journal": None}
-
-
-def get_live_prices():
-    now = time.time()
-    if _CACHE["payload"] and (now - _CACHE["ts"] < 15.0):
-        return _CACHE["payload"]
-    payload, raw_bars = compute_live_snapshot("live_localhost_proxy", return_raw_bars=True)
-    _CACHE["ts"] = now
-    _CACHE["payload"] = payload
-    _CACHE["raw_bars"] = raw_bars
-    _CACHE["journal"] = None
-    return payload
+_LOCK = threading.Lock()
+_CACHE = {"ts": 0.0, "book": None, "prices": None, "journal": None}
 
 
-def get_trade_journal():
-    prices = get_live_prices()
-    if _CACHE["journal"] is None:
-        _CACHE["journal"] = update_trade_journal(prices, raw_bars=_CACHE["raw_bars"], persist=False)
-    return _CACHE["journal"]
+def _get_snapshot():
+    """Return consistent (book, prices, journal) tuple; read-only (allow_hunt=False) and thread-safe!"""
+    with _LOCK:
+        now = time.time()
+        if not _CACHE["prices"] or (now - _CACHE["ts"] >= 20.0):
+            book, snap, journal, _ = run_full_cycle(
+                source_label="live_localhost_proxy",
+                force_scan=False,
+                persist=False,
+                allow_hunt=False,
+            )
+            _CACHE["ts"] = time.time()
+            _CACHE["book"] = book
+            _CACHE["prices"] = snap
+            _CACHE["journal"] = journal
+        return _CACHE["book"], _CACHE["prices"], _CACHE["journal"]
 
 
 class SwarmHandler(SimpleHTTPRequestHandler):
@@ -47,8 +47,14 @@ class SwarmHandler(SimpleHTTPRequestHandler):
         super().end_headers()
 
     def do_GET(self):
-        if self.path.startswith("/api/live-prices") or self.path.startswith("/api/trade-journal"):
-            data_obj = get_trade_journal() if self.path.startswith("/api/trade-journal") else get_live_prices()
+        if self.path.startswith("/api/live-prices") or self.path.startswith("/api/trade-journal") or self.path.startswith("/api/trade-book"):
+            book, prices, journal = _get_snapshot()
+            if self.path.startswith("/api/trade-journal"):
+                data_obj = journal
+            elif self.path.startswith("/api/trade-book"):
+                data_obj = book
+            else:
+                data_obj = prices
             data = json.dumps(data_obj).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
@@ -61,13 +67,13 @@ class SwarmHandler(SimpleHTTPRequestHandler):
         return super().do_GET()
 
     def log_message(self, format, *args):
-        pass
+        return
 
 
 def main():
-    port = int(os.environ.get("SWARM_PORT", "8765"))
+    port = int(os.environ.get("PORT", "8765"))
     srv = ThreadingHTTPServer(("127.0.0.1", port), SwarmHandler)
-    print(f"Swarm Live Dashboard listening on http://127.0.0.1:{port}", flush=True)
+    print(f"Always-live Continuous Swarm Dashboard running at http://127.0.0.1:{port}", flush=True)
     srv.serve_forever()
 
 
