@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-22T17:34:21.089009+00:00",
-  "updated_cet": "22 Dec 18:34",
-  "current_slot_utc": "2026-12-22T17:30:00+00:00",
-  "last_checkpoint_slot": "202612221730",
-  "last_processed_bar_ts": 1797960859,
-  "live_equity_chf": 5518.51,
-  "live_pnl_chf": 518.51,
+  "updated_utc": "2026-12-22T18:04:27.469713+00:00",
+  "updated_cet": "22 Dec 19:04",
+  "current_slot_utc": "2026-12-22T18:00:00+00:00",
+  "last_checkpoint_slot": "202612221800",
+  "last_processed_bar_ts": 1797962664,
+  "live_equity_chf": 5537.16,
+  "live_pnl_chf": 537.16,
   "peak_noted_chf": 5603.52,
   "low_noted_chf": 5000.0,
   "trade_states": {
@@ -38,9 +38,9 @@
       "leverage": 10.0,
       "allocation_chf": 1400.0,
       "status": "TP1_HIT",
-      "live_price": 0.8651,
-      "current_pnl_chf": 118.74,
-      "current_roe_pct": 8.48,
+      "live_price": 0.8647,
+      "current_pnl_chf": 125.16,
+      "current_roe_pct": 8.94,
       "max_pnl_chf": 159.66,
       "min_pnl_chf": -21.18,
       "final_pnl_chf": null,
@@ -59,9 +59,9 @@
       "leverage": 5.0,
       "allocation_chf": 1600.0,
       "status": "TP1_HIT",
-      "live_price": 90.94,
-      "current_pnl_chf": 556.04,
-      "current_roe_pct": 34.75,
+      "live_price": 91.07,
+      "current_pnl_chf": 568.27,
+      "current_roe_pct": 35.52,
       "max_pnl_chf": 657.65,
       "min_pnl_chf": -1.88,
       "final_pnl_chf": null,
@@ -96,16 +96,16 @@
   },
   "next_week_lessons": {
     "what_works": [
-      "5/5 unanimous trades (Brent Crude Oil, USD / CHF) are making +674.78 CHF, vs -156.27 CHF on 4/5 split trades.",
-      "Brent Crude Oil is our #1 winner at +556.04 CHF (+34.75%). Simple seasonal + supply stories are beating noisy picks.",
-      "Saying NO worked too: skipping Silver avoided drops up to -3.2%."
+      "5/5 unanimous trades (Brent Crude Oil, USD / CHF) are making +693.43 CHF, vs -156.27 CHF on 4/5 split trades.",
+      "Brent Crude Oil is our #1 winner at +568.27 CHF (+35.52%). Simple seasonal + supply stories are beating noisy picks.",
+      "Saying NO worked too: skipping Silver avoided drops up to -3.3%."
     ],
     "watch_out": [
       "Natural Gas is our weakest trade (-178.74 CHF). C02 Marcus warned about news swings and voted NO \u2014 listen closely to lone NO votes next week.",
-      "We skipped 4 trade(s) that went up anyway (biggest: Nvidia +9.0%). Worth reviewing why it got vetoed."
+      "We skipped 4 trade(s) that went up anyway (biggest: Nvidia +9.4%). Worth reviewing why it got vetoed."
     ],
     "rules_for_next_week": [
-      "Put bigger money into 5/5 unanimous trades and smaller money into 4/5 trades (currently +674.78 CHF vs -156.27 CHF).",
+      "Put bigger money into 5/5 unanimous trades and smaller money into 4/5 trades (currently +693.43 CHF vs -156.27 CHF).",
       "Keep skipping hype crypto/meme bets when Fear & Greed is extreme \u2014 our filter is saving real losses.",
       "Take partial profit at Optional Out (TP1) on jumpy assets like Natural Gas or Oil, then slide the stop to entry so a green trade never turns red."
     ]
@@ -117,8 +117,8 @@
         "name": "Brent Crude Oil",
         "ticker": "BZ=F",
         "direction": "LONG",
-        "pnl_chf": 556.04,
-        "roe_pct": 34.75,
+        "pnl_chf": 568.27,
+        "roe_pct": 35.52,
         "status_label": "Optional Out Hit (TP1)",
         "approve_count": 5,
         "pitched_by": [
@@ -133,15 +133,15 @@
           "Viktor"
         ],
         "no_councilors": [],
-        "summary": "All 5 Councilors approved and the trade is +556.04 CHF so far."
+        "summary": "All 5 Councilors approved and the trade is +568.27 CHF so far."
       },
       {
         "trade_id": "T02",
         "name": "USD / CHF",
         "ticker": "USDCHF=X",
         "direction": "SHORT",
-        "pnl_chf": 118.74,
-        "roe_pct": 8.48,
+        "pnl_chf": 125.16,
+        "roe_pct": 8.94,
         "status_label": "Optional Out Hit (TP1)",
         "approve_count": 5,
         "pitched_by": [
@@ -156,7 +156,7 @@
           "Viktor"
         ],
         "no_councilors": [],
-        "summary": "All 5 Councilors approved and the trade is +118.74 CHF so far."
+        "summary": "All 5 Councilors approved and the trade is +125.16 CHF so far."
       },
       {
         "trade_id": "T01",
@@ -215,8 +215,8 @@
         "ticker": "SI=F",
         "direction": "LONG",
         "ref_price": 42.665,
-        "live_price": 41.31,
-        "pct_move": -3.18,
+        "live_price": 41.265,
+        "pct_move": -3.28,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -230,8 +230,8 @@
         "ticker": "EURUSD=X",
         "direction": "LONG",
         "ref_price": 1.0675,
-        "live_price": 1.0701,
-        "pct_move": 0.24,
+        "live_price": 1.0704,
+        "pct_move": 0.27,
         "verdict": "Flat",
         "approve_count": 1,
         "pitched_by": [
@@ -245,8 +245,8 @@
         "ticker": "SMH",
         "direction": "LONG",
         "ref_price": 432.29,
-        "live_price": 438.19,
-        "pct_move": 1.36,
+        "live_price": 440.245,
+        "pct_move": 1.84,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -259,8 +259,8 @@
         "ticker": "^GSPC",
         "direction": "LONG",
         "ref_price": 6893.46,
-        "live_price": 7282.27,
-        "pct_move": 5.64,
+        "live_price": 7295.68,
+        "pct_move": 5.83,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -274,8 +274,8 @@
         "ticker": "CL=F",
         "direction": "LONG",
         "ref_price": 78.75,
-        "live_price": 84.12,
-        "pct_move": 6.82,
+        "live_price": 84.25,
+        "pct_move": 6.98,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -289,8 +289,8 @@
         "ticker": "NVDA",
         "direction": "LONG",
         "ref_price": 123.28,
-        "live_price": 134.405,
-        "pct_move": 9.02,
+        "live_price": 134.85,
+        "pct_move": 9.39,
         "verdict": "Missed Gain",
         "approve_count": 2,
         "pitched_by": [
@@ -366,6 +366,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612221800",
+      "t_utc": "2026-12-22T18:04:27.469713+00:00",
+      "t_cet": "22 Dec 19:04",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,537.16 CHF (+537.16 CHF)",
+      "body": "Winning: Brent Crude Oil (+568.27 CHF), USD / CHF (+125.16 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 2 target(s) hit."
+    },
     {
       "id": "cp-202612221730",
       "t_utc": "2026-12-22T17:34:21.089009+00:00",
