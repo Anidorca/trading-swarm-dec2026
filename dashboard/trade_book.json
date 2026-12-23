@@ -12,9 +12,9 @@
   "market_hours_window": "Mon\u2013Fri 07:00\u201322:00 Zurich",
   "round_counter": 2,
   "fx_chf_usd": 1.1561,
-  "last_scan_slot": "20261222-19",
-  "last_scan_utc": "2026-12-22T18:45:01.231367+00:00",
-  "last_scan_cet": "22 Dec 19:45",
+  "last_scan_slot": "20261223-07",
+  "last_scan_utc": "2026-12-23T06:12:47.505179+00:00",
+  "last_scan_cet": "23 Dec 07:12",
   "trades": [
     {
       "trade_id": "T01",
@@ -271,7 +271,7 @@
       "duration_hours": 158.79,
       "duration_label": "6d 15h (158.8h)",
       "entry_price": 0.8725,
-      "live_price": 0.8658,
+      "live_price": 0.8662,
       "stop_loss_price": 0.8803,
       "liquidation_price": 0.951,
       "tp1_price": 0.8626,
@@ -441,9 +441,9 @@
       "name": "USD / CHF",
       "active_stop_price": 0.8725,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798003917,
-      "current_pnl_chf": 107.51,
-      "current_roe_pct": 7.68,
+      "last_bar_ts": 1798006366,
+      "current_pnl_chf": 101.09,
+      "current_roe_pct": 7.22,
       "max_pnl_chf": 159.66,
       "min_pnl_chf": -21.18,
       "final_pnl_chf": null,
@@ -651,7 +651,7 @@
       "name": "Brent Crude Oil",
       "active_stop_price": 88.27,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798003229,
+      "last_bar_ts": 1798005762,
       "current_pnl_chf": 519.35,
       "current_roe_pct": 32.46,
       "max_pnl_chf": 657.65,
@@ -1032,6 +1032,122 @@
   ],
   "recent_rejected": [
     {
+      "scan_slot": "20261223-07",
+      "scanned_cet": "23 Dec 07:12",
+      "ticker": "SI=F",
+      "name": "Silver",
+      "direction": "SHORT",
+      "playbook": "Trend & 1h Momentum Short",
+      "entry_price_at_review": 41.225,
+      "approve_count": 4,
+      "avg_council_score": 7.72,
+      "supporting_agent_ids": [
+        "A16",
+        "A17"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Clean diversifier in METALS (0/1 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "APPROVE",
+          "score": 8.6,
+          "critique": "Stable vol regime (0.71x), stop (4.45%) sits 5.06x inside liquidation."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "REJECT",
+          "score": 5.4,
+          "critique": "Quant factor score (7.55/10) is below 7.6/10 conviction threshold."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "APPROVE",
+          "score": 9.1,
+          "critique": "Strong convexity: +41.8% TP2 ROE (+62.3% TP3) with aligned 3h flow (-0.91%)."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.3,
+          "critique": "Not crowded (5d move -0.4%, RSI14=39) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C03 (REJECT): Quant factor score (7.55/10) is below 7.6/10 conviction threshold."
+    },
+    {
+      "scan_slot": "20261223-07",
+      "scanned_cet": "23 Dec 07:12",
+      "ticker": "GC=F",
+      "name": "Gold",
+      "direction": "SHORT",
+      "playbook": "Trend & 1h Momentum Short",
+      "entry_price_at_review": 3606.9,
+      "approve_count": 4,
+      "avg_council_score": 7.7,
+      "supporting_agent_ids": [
+        "A16",
+        "A17"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Clean diversifier in METALS (0/1 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "APPROVE",
+          "score": 8.6,
+          "critique": "Stable vol regime (0.69x), stop (3.31%) sits 5.44x inside liquidation."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "REJECT",
+          "score": 5.3,
+          "critique": "Quant factor score (6.5/10) is below 7.6/10 conviction threshold."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "APPROVE",
+          "score": 9.1,
+          "critique": "Strong convexity: +38.9% TP2 ROE (+58.0% TP3) with aligned 3h flow (-0.30%)."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.3,
+          "critique": "Not crowded (5d move -0.9%, RSI14=39) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C03 (REJECT): Quant factor score (6.5/10) is below 7.6/10 conviction threshold."
+    },
+    {
       "scan_slot": "20261222-19",
       "scanned_cet": "22 Dec 19:45",
       "ticker": "SI=F",
@@ -1265,6 +1381,19 @@
     }
   ],
   "scan_history": [
+    {
+      "slot": "20261223-07",
+      "t_utc": "2026-12-23T06:12:47.505179+00:00",
+      "t_cet": "23 Dec 07:12",
+      "status": "NO_QUALIFYING_SETUP",
+      "assets_checked": 15,
+      "candidates_found": 2,
+      "council_passed_count": 0,
+      "opened_count": 0,
+      "opened_ids": [],
+      "fear_and_greed": 10.0,
+      "summary": "Checked 15 live assets (2 signals) \u2192 0 passed the strict Council bar; keeping 921.86 CHF safe."
+    },
     {
       "slot": "20261222-19",
       "t_utc": "2026-12-22T18:45:01.231367+00:00",
@@ -3563,24 +3692,72 @@
       "pnl_chf": 469.4
     },
     {
-      "t_utc": "2026-12-23T05:31:57.406625+00:00",
-      "t_cet": "23 Dec 06:31",
-      "equity_chf": 5468.28,
-      "pnl_chf": 468.28
+      "t_utc": "2026-12-23T05:30:00+00:00",
+      "t_cet": "23 Dec 06:30",
+      "equity_chf": 5464.32,
+      "pnl_chf": 464.32
+    },
+    {
+      "t_utc": "2026-12-23T05:35:00+00:00",
+      "t_cet": "23 Dec 06:35",
+      "equity_chf": 5466.86,
+      "pnl_chf": 466.86
+    },
+    {
+      "t_utc": "2026-12-23T05:40:00+00:00",
+      "t_cet": "23 Dec 06:40",
+      "equity_chf": 5466.03,
+      "pnl_chf": 466.03
+    },
+    {
+      "t_utc": "2026-12-23T05:45:00+00:00",
+      "t_cet": "23 Dec 06:45",
+      "equity_chf": 5473.33,
+      "pnl_chf": 473.33
+    },
+    {
+      "t_utc": "2026-12-23T05:50:00+00:00",
+      "t_cet": "23 Dec 06:50",
+      "equity_chf": 5466.1,
+      "pnl_chf": 466.1
+    },
+    {
+      "t_utc": "2026-12-23T05:55:00+00:00",
+      "t_cet": "23 Dec 06:55",
+      "equity_chf": 5466.74,
+      "pnl_chf": 466.74
+    },
+    {
+      "t_utc": "2026-12-23T06:02:42+00:00",
+      "t_cet": "23 Dec 07:02",
+      "equity_chf": 5460.42,
+      "pnl_chf": 460.42
+    },
+    {
+      "t_utc": "2026-12-23T06:05:00+00:00",
+      "t_cet": "23 Dec 07:05",
+      "equity_chf": 5459.93,
+      "pnl_chf": 459.93
+    },
+    {
+      "t_utc": "2026-12-23T06:12:47.505179+00:00",
+      "t_cet": "23 Dec 07:12",
+      "equity_chf": 5461.86,
+      "pnl_chf": 461.86
     }
   ],
-  "updated_utc": "2026-12-23T05:31:57.406625+00:00",
-  "updated_cet": "23 Dec 06:31",
-  "market_is_open": false,
-  "market_status_label": "After Hours (Hunts run Mon\u2013Fri 07:00\u201322:00 Zurich)",
-  "next_scan_utc": "2026-12-23T06:00:00+00:00",
-  "next_scan_cet": "23 Dec 07:00",
+  "updated_utc": "2026-12-23T06:12:47.505179+00:00",
+  "updated_cet": "23 Dec 07:12",
+  "market_is_open": true,
+  "market_status_label": "Market Open (Hunting every 3h)",
+  "next_scan_utc": "2026-12-23T09:00:00+00:00",
+  "next_scan_cet": "23 Dec 10:00",
   "account": {
     "starting_capital_chf": 5000.0,
     "realized_pnl_chf": -156.27,
-    "unrealized_pnl_chf": 624.55,
-    "total_pnl_chf": 468.28,
-    "total_equity_chf": 5468.28,
+    "unrealized_pnl_chf": 618.13,
+    "total_pnl_chf": 461.86,
+    "total_equity_chf": 5461.86,
     "deployed_margin_chf": 3921.87,
     "free_cash_chf": 921.86,
     "open_count": 3,
