@@ -1225,7 +1225,7 @@
       "stop_loss_price": 92.218,
       "active_stop_price": 92.218,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798061095,
+      "last_bar_ts": 1798062896,
       "liquidation_price": 105.876,
       "tp1_price": 83.245,
       "tp2_price": 78.86,
@@ -5670,14 +5670,44 @@
       "pnl_chf": 293.89
     },
     {
-      "t_utc": "2026-12-23T21:34:58.345347+00:00",
-      "t_cet": "23 Dec 22:34",
+      "t_utc": "2026-12-23T21:30:00+00:00",
+      "t_cet": "23 Dec 22:30",
+      "equity_chf": 5291.76,
+      "pnl_chf": 291.76
+    },
+    {
+      "t_utc": "2026-12-23T21:35:00+00:00",
+      "t_cet": "23 Dec 22:35",
+      "equity_chf": 5291.23,
+      "pnl_chf": 291.23
+    },
+    {
+      "t_utc": "2026-12-23T21:40:00+00:00",
+      "t_cet": "23 Dec 22:40",
+      "equity_chf": 5291.76,
+      "pnl_chf": 291.76
+    },
+    {
+      "t_utc": "2026-12-23T21:45:00+00:00",
+      "t_cet": "23 Dec 22:45",
+      "equity_chf": 5286.97,
+      "pnl_chf": 286.97
+    },
+    {
+      "t_utc": "2026-12-23T21:54:56+00:00",
+      "t_cet": "23 Dec 22:54",
+      "equity_chf": 5293.89,
+      "pnl_chf": 293.89
+    },
+    {
+      "t_utc": "2026-12-23T22:05:02.724154+00:00",
+      "t_cet": "23 Dec 23:05",
       "equity_chf": 5293.89,
       "pnl_chf": 293.89
     }
   ],
-  "updated_utc": "2026-12-23T21:34:58.345347+00:00",
-  "updated_cet": "23 Dec 22:34",
+  "updated_utc": "2026-12-23T22:05:02.724154+00:00",
+  "updated_cet": "23 Dec 23:05",
   "market_is_open": false,
   "market_status_label": "After Hours (Hunts run Mon\u2013Fri 07:00\u201322:00 Zurich)",
   "next_scan_utc": "2026-12-24T06:00:00+00:00",
