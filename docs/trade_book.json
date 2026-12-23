@@ -271,7 +271,7 @@
       "duration_hours": 158.79,
       "duration_label": "6d 15h (158.8h)",
       "entry_price": 0.8725,
-      "live_price": 0.8648,
+      "live_price": 0.8652,
       "stop_loss_price": 0.8803,
       "liquidation_price": 0.951,
       "tp1_price": 0.8626,
@@ -441,9 +441,9 @@
       "name": "USD / CHF",
       "active_stop_price": 0.8725,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1797993088,
-      "current_pnl_chf": 123.55,
-      "current_roe_pct": 8.83,
+      "last_bar_ts": 1797994892,
+      "current_pnl_chf": 117.13,
+      "current_roe_pct": 8.37,
       "max_pnl_chf": 159.66,
       "min_pnl_chf": -21.18,
       "final_pnl_chf": null,
@@ -483,7 +483,7 @@
       "duration_hours": 159.79,
       "duration_label": "6d 16h (159.8h)",
       "entry_price": 85.03,
-      "live_price": 90.82,
+      "live_price": 90.92,
       "stop_loss_price": 82.26,
       "liquidation_price": 69.72,
       "tp1_price": 88.27,
@@ -651,9 +651,9 @@
       "name": "Brent Crude Oil",
       "active_stop_price": 88.27,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1797992367,
-      "current_pnl_chf": 544.75,
-      "current_roe_pct": 34.05,
+      "last_bar_ts": 1797994272,
+      "current_pnl_chf": 554.16,
+      "current_roe_pct": 34.63,
       "max_pnl_chf": 657.65,
       "min_pnl_chf": -1.88,
       "final_pnl_chf": null,
@@ -3347,14 +3347,50 @@
       "pnl_chf": 509.4
     },
     {
-      "t_utc": "2026-12-23T02:31:28.385236+00:00",
-      "t_cet": "23 Dec 03:31",
-      "equity_chf": 5509.72,
-      "pnl_chf": 509.72
+      "t_utc": "2026-12-23T02:30:00+00:00",
+      "t_cet": "23 Dec 03:30",
+      "equity_chf": 5501.99,
+      "pnl_chf": 501.99
+    },
+    {
+      "t_utc": "2026-12-23T02:35:00+00:00",
+      "t_cet": "23 Dec 03:35",
+      "equity_chf": 5502.11,
+      "pnl_chf": 502.11
+    },
+    {
+      "t_utc": "2026-12-23T02:40:00+00:00",
+      "t_cet": "23 Dec 03:40",
+      "equity_chf": 5507.68,
+      "pnl_chf": 507.68
+    },
+    {
+      "t_utc": "2026-12-23T02:45:00+00:00",
+      "t_cet": "23 Dec 03:45",
+      "equity_chf": 5504.06,
+      "pnl_chf": 504.06
+    },
+    {
+      "t_utc": "2026-12-23T02:51:12+00:00",
+      "t_cet": "23 Dec 03:51",
+      "equity_chf": 5510.47,
+      "pnl_chf": 510.47
+    },
+    {
+      "t_utc": "2026-12-23T02:55:00+00:00",
+      "t_cet": "23 Dec 03:55",
+      "equity_chf": 5511.59,
+      "pnl_chf": 511.59
+    },
+    {
+      "t_utc": "2026-12-23T03:01:33.542147+00:00",
+      "t_cet": "23 Dec 04:01",
+      "equity_chf": 5512.71,
+      "pnl_chf": 512.71
     }
   ],
-  "updated_utc": "2026-12-23T02:31:28.385236+00:00",
-  "updated_cet": "23 Dec 03:31",
+  "updated_utc": "2026-12-23T03:01:33.542147+00:00",
+  "updated_cet": "23 Dec 04:01",
   "market_is_open": false,
   "market_status_label": "After Hours (Hunts run Mon\u2013Fri 07:00\u201322:00 Zurich)",
   "next_scan_utc": "2026-12-23T06:00:00+00:00",
@@ -3362,9 +3398,9 @@
   "account": {
     "starting_capital_chf": 5000.0,
     "realized_pnl_chf": -156.27,
-    "unrealized_pnl_chf": 665.99,
-    "total_pnl_chf": 509.72,
-    "total_equity_chf": 5509.72,
+    "unrealized_pnl_chf": 668.98,
+    "total_pnl_chf": 512.71,
+    "total_equity_chf": 5512.71,
     "deployed_margin_chf": 3921.87,
     "free_cash_chf": 921.86,
     "open_count": 3,
