@@ -1221,11 +1221,11 @@
       "duration_hours": 24.9,
       "duration_label": "1d 1h (24.9h)",
       "entry_price": 88.23,
-      "live_price": 88.31,
+      "live_price": 88.15,
       "stop_loss_price": 92.218,
       "active_stop_price": 92.218,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798078778,
+      "last_bar_ts": 1798080628,
       "liquidation_price": 105.876,
       "tp1_price": 83.245,
       "tp2_price": 78.86,
@@ -1331,8 +1331,8 @@
         "Sized at 100% conviction weight for 5/5 Council vote.",
         "Auto breakeven stop enabled after Optional Out (TP1) hit so green trades stay protected."
       ],
-      "current_pnl_chf": -4.26,
-      "current_roe_pct": -0.41,
+      "current_pnl_chf": 4.26,
+      "current_roe_pct": 0.41,
       "max_pnl_chf": 17.04,
       "min_pnl_chf": -37.81,
       "final_pnl_chf": null,
@@ -5868,14 +5868,44 @@
       "pnl_chf": 291.76
     },
     {
-      "t_utc": "2026-12-24T02:30:57.508017+00:00",
+      "t_utc": "2026-12-24T02:30:00+00:00",
       "t_cet": "24 Dec 03:30",
-      "equity_chf": 5291.76,
-      "pnl_chf": 291.76
+      "equity_chf": 5288.03,
+      "pnl_chf": 288.03
+    },
+    {
+      "t_utc": "2026-12-24T02:35:00+00:00",
+      "t_cet": "24 Dec 03:35",
+      "equity_chf": 5289.63,
+      "pnl_chf": 289.63
+    },
+    {
+      "t_utc": "2026-12-24T02:40:00+00:00",
+      "t_cet": "24 Dec 03:40",
+      "equity_chf": 5298.68,
+      "pnl_chf": 298.68
+    },
+    {
+      "t_utc": "2026-12-24T02:45:00+00:00",
+      "t_cet": "24 Dec 03:45",
+      "equity_chf": 5300.28,
+      "pnl_chf": 300.28
+    },
+    {
+      "t_utc": "2026-12-24T02:50:28+00:00",
+      "t_cet": "24 Dec 03:50",
+      "equity_chf": 5300.28,
+      "pnl_chf": 300.28
+    },
+    {
+      "t_utc": "2026-12-24T03:00:54.688537+00:00",
+      "t_cet": "24 Dec 04:00",
+      "equity_chf": 5300.28,
+      "pnl_chf": 300.28
     }
   ],
-  "updated_utc": "2026-12-24T02:30:57.508017+00:00",
-  "updated_cet": "24 Dec 03:30",
+  "updated_utc": "2026-12-24T03:00:54.688537+00:00",
+  "updated_cet": "24 Dec 04:00",
   "market_is_open": false,
   "market_status_label": "After Hours (Hunts run Mon\u2013Fri 07:00\u201322:00 Zurich)",
   "next_scan_utc": "2026-12-24T06:00:00+00:00",
@@ -5883,9 +5913,9 @@
   "account": {
     "starting_capital_chf": 5000.0,
     "realized_pnl_chf": 238.74,
-    "unrealized_pnl_chf": 53.02,
-    "total_pnl_chf": 291.76,
-    "total_equity_chf": 5291.76,
+    "unrealized_pnl_chf": 61.54,
+    "total_pnl_chf": 300.28,
+    "total_equity_chf": 5300.28,
     "deployed_margin_chf": 2887.83,
     "free_cash_chf": 2350.91,
     "open_count": 3,
@@ -5895,7 +5925,7 @@
     "losses_count": 1,
     "win_rate_pct": 75.0,
     "total_notional_chf": 12995.23,
-    "effective_leverage": 2.46,
+    "effective_leverage": 2.45,
     "open_max_loss_chf": -388.63
   }
 }
