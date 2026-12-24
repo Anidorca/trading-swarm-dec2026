@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-24T20:35:12.189240+00:00",
-  "updated_cet": "24 Dec 21:35",
-  "current_slot_utc": "2026-12-24T20:30:00+00:00",
-  "last_checkpoint_slot": "202612242030",
+  "updated_utc": "2026-12-24T21:00:21.484910+00:00",
+  "updated_cet": "24 Dec 22:00",
+  "current_slot_utc": "2026-12-24T21:00:00+00:00",
+  "last_checkpoint_slot": "202612242100",
   "last_processed_bar_ts": 1798128172,
   "round_counter": 4,
   "live_equity_chf": 5301.85,
@@ -228,7 +228,7 @@
     "what_works": [
       "5/5 unanimous trades (5) are making +458.12 CHF, vs -156.27 CHF on split-vote trades (2) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Solana, Bitcoin, Bitcoin avoided moves down to -10.3%."
+      "Council vetoes saved losses: skipping Solana, Bitcoin, Bitcoin avoided moves down to -11.0%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
@@ -442,8 +442,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 59.92,
-        "pct_move": -10.33,
+        "live_price": 60.3,
+        "pct_move": -11.03,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -457,8 +457,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 48358.6,
-        "pct_move": -9.47,
+        "live_price": 48560.87,
+        "pct_move": -9.92,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -473,8 +473,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 45288.84,
-        "live_price": 48358.6,
-        "pct_move": -6.78,
+        "live_price": 48560.87,
+        "pct_move": -7.22,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
         "pitched_by": [
@@ -668,8 +668,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 49256.82,
-        "live_price": 48358.6,
-        "pct_move": 1.82,
+        "live_price": 48560.87,
+        "pct_move": 1.41,
         "verdict": "Missed Gain",
         "approve_count": 2,
         "pitched_by": [
@@ -742,8 +742,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 48358.6,
-        "pct_move": 9.47,
+        "live_price": 48560.87,
+        "pct_move": 9.92,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -756,8 +756,8 @@
         "ticker": "TAOUSDT",
         "direction": "LONG",
         "ref_price": 150.9,
-        "live_price": 166.2,
-        "pct_move": 10.14,
+        "live_price": 167.8,
+        "pct_move": 11.2,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -770,8 +770,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1538.0,
-        "pct_move": 12.69,
+        "live_price": 1545.45,
+        "pct_move": 13.24,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -876,6 +876,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612242100",
+      "t_utc": "2026-12-24T21:00:21.484910+00:00",
+      "t_cet": "24 Dec 22:00",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
+      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
+    },
     {
       "id": "cp-202612242030",
       "t_utc": "2026-12-24T20:35:12.189240+00:00",
@@ -3000,14 +3008,6 @@
       "id": "cp-202612191630",
       "t_utc": "2026-12-19T16:32:44.801527+00:00",
       "t_cet": "19 Dec 17:32",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,155.69 CHF (+155.69 CHF)",
-      "body": "Winning: Brent Crude Oil (+260.61 CHF), USD / CHF (+51.35 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
-    },
-    {
-      "id": "cp-202612191600",
-      "t_utc": "2026-12-19T16:02:45.863174+00:00",
-      "t_cet": "19 Dec 17:02",
       "kind": "checkpoint",
       "title": "Check-in: 5,155.69 CHF (+155.69 CHF)",
       "body": "Winning: Brent Crude Oil (+260.61 CHF), USD / CHF (+51.35 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
