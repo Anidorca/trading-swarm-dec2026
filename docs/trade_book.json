@@ -6071,10 +6071,16 @@
       "t_cet": "24 Dec 08:31",
       "equity_chf": 5319.98,
       "pnl_chf": 319.98
+    },
+    {
+      "t_utc": "2026-12-24T08:01:53.236310+00:00",
+      "t_cet": "24 Dec 09:01",
+      "equity_chf": 5319.98,
+      "pnl_chf": 319.98
     }
   ],
-  "updated_utc": "2026-12-24T07:31:47.414598+00:00",
-  "updated_cet": "24 Dec 08:31",
+  "updated_utc": "2026-12-24T08:01:53.236310+00:00",
+  "updated_cet": "24 Dec 09:01",
   "market_is_open": true,
   "market_status_label": "Market Open (Hunting every 3h)",
   "next_scan_utc": "2026-12-24T09:00:00+00:00",
