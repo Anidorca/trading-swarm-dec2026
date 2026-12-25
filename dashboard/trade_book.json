@@ -6859,10 +6859,16 @@
       "t_cet": "25 Dec 19:05",
       "equity_chf": 5301.85,
       "pnl_chf": 301.85
+    },
+    {
+      "t_utc": "2026-12-25T18:30:18.710233+00:00",
+      "t_cet": "25 Dec 19:30",
+      "equity_chf": 5301.85,
+      "pnl_chf": 301.85
     }
   ],
-  "updated_utc": "2026-12-25T18:05:11.549483+00:00",
-  "updated_cet": "25 Dec 19:05",
+  "updated_utc": "2026-12-25T18:30:18.710233+00:00",
+  "updated_cet": "25 Dec 19:30",
   "market_is_open": false,
   "market_status_label": "Market Holiday (Traditional exchanges closed)",
   "next_scan_utc": "2026-12-28T06:00:00+00:00",
