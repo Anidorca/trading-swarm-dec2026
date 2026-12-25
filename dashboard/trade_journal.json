@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-25T09:33:15.737744+00:00",
-  "updated_cet": "25 Dec 10:33",
-  "current_slot_utc": "2026-12-25T09:30:00+00:00",
-  "last_checkpoint_slot": "202612250930",
+  "updated_utc": "2026-12-25T10:03:12.791259+00:00",
+  "updated_cet": "25 Dec 11:03",
+  "current_slot_utc": "2026-12-25T10:00:00+00:00",
+  "last_checkpoint_slot": "202612251000",
   "last_processed_bar_ts": 1798128172,
   "round_counter": 4,
   "live_equity_chf": 5301.85,
@@ -228,11 +228,11 @@
     "what_works": [
       "5/5 unanimous trades (5) are making +458.12 CHF, vs -156.27 CHF on split-vote trades (2) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Solana, Bitcoin, Bitcoin avoided moves down to -14.1%."
+      "Council vetoes saved losses: skipping Solana, Bitcoin, Bitcoin avoided moves down to -14.3%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
-      "Skipped 12 idea(s) that went up anyway (biggest: Ethereum +16.8%). Still better than chasing weak setups."
+      "Skipped 12 idea(s) that went up anyway (biggest: Ethereum +17.1%). Still better than chasing weak setups."
     ],
     "rules_for_next_week": [
       "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +458.12 CHF vs -156.27 CHF).",
@@ -442,8 +442,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 61.95,
-        "pct_move": -14.07,
+        "live_price": 62.06,
+        "pct_move": -14.27,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -457,8 +457,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 50079.79,
-        "pct_move": -13.36,
+        "live_price": 50364.89,
+        "pct_move": -14.01,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -473,8 +473,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 45288.84,
-        "live_price": 50079.79,
-        "pct_move": -10.58,
+        "live_price": 50364.89,
+        "pct_move": -11.21,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
         "pitched_by": [
@@ -513,6 +513,21 @@
         ]
       },
       {
+        "trade_id": "20261224-19",
+        "name": "Bitcoin",
+        "ticker": "BTCUSDT",
+        "direction": "SHORT",
+        "ref_price": 49256.82,
+        "live_price": 50364.89,
+        "pct_move": -2.25,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 2,
+        "pitched_by": [
+          "Devon 'Tape' Mercer",
+          "Yuki Tanaka"
+        ]
+      },
+      {
         "trade_id": "20261223-16",
         "name": "Natural Gas",
         "ticker": "NG=F",
@@ -525,21 +540,6 @@
         "pitched_by": [
           "Tariq Al-Mansoor",
           "Captain Henrik Lindqvist"
-        ]
-      },
-      {
-        "trade_id": "20261224-19",
-        "name": "Bitcoin",
-        "ticker": "BTCUSDT",
-        "direction": "SHORT",
-        "ref_price": 49256.82,
-        "live_price": 50079.79,
-        "pct_move": -1.67,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 2,
-        "pitched_by": [
-          "Devon 'Tape' Mercer",
-          "Yuki Tanaka"
         ]
       },
       {
@@ -737,20 +737,6 @@
         ]
       },
       {
-        "trade_id": "T21",
-        "name": "Bitcoin",
-        "ticker": "BTCUSDT",
-        "direction": "LONG",
-        "ref_price": 44176.48,
-        "live_price": 50079.79,
-        "pct_move": 13.36,
-        "verdict": "Missed Gain",
-        "approve_count": 0,
-        "pitched_by": [
-          "Clara Lindberg"
-        ]
-      },
-      {
         "trade_id": "T06",
         "name": "Bittensor (TAO)",
         "ticker": "TAOUSDT",
@@ -762,6 +748,20 @@
         "approve_count": 1,
         "pitched_by": [
           "Julian Vance"
+        ]
+      },
+      {
+        "trade_id": "T21",
+        "name": "Bitcoin",
+        "ticker": "BTCUSDT",
+        "direction": "LONG",
+        "ref_price": 44176.48,
+        "live_price": 50364.89,
+        "pct_move": 14.01,
+        "verdict": "Missed Gain",
+        "approve_count": 0,
+        "pitched_by": [
+          "Clara Lindberg"
         ]
       },
       {
@@ -785,8 +785,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1594.57,
-        "pct_move": 16.84,
+        "live_price": 1597.99,
+        "pct_move": 17.09,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -876,6 +876,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612251000",
+      "t_utc": "2026-12-25T10:03:12.791259+00:00",
+      "t_cet": "25 Dec 11:03",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
+      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
+    },
     {
       "id": "cp-202612250930",
       "t_utc": "2026-12-25T09:33:15.737744+00:00",
@@ -3000,14 +3008,6 @@
       "id": "cp-202612200530",
       "t_utc": "2026-12-20T05:30:00+00:00",
       "t_cet": "20 Dec 06:30",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,155.69 CHF (+155.69 CHF)",
-      "body": "Winning: Brent Crude Oil (+260.61 CHF), USD / CHF (+51.35 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
-    },
-    {
-      "id": "cp-202612200500",
-      "t_utc": "2026-12-20T05:00:00+00:00",
-      "t_cet": "20 Dec 06:00",
       "kind": "checkpoint",
       "title": "Check-in: 5,155.69 CHF (+155.69 CHF)",
       "body": "Winning: Brent Crude Oil (+260.61 CHF), USD / CHF (+51.35 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
