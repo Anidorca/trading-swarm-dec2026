@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-26T07:32:51.047289+00:00",
-  "updated_cet": "26 Dec 08:32",
-  "current_slot_utc": "2026-12-26T07:30:00+00:00",
-  "last_checkpoint_slot": "202612260730",
+  "updated_utc": "2026-12-26T08:02:56.009005+00:00",
+  "updated_cet": "26 Dec 09:02",
+  "current_slot_utc": "2026-12-26T08:00:00+00:00",
+  "last_checkpoint_slot": "202612260800",
   "last_processed_bar_ts": 1798128172,
   "round_counter": 4,
   "live_equity_chf": 5301.85,
@@ -228,11 +228,11 @@
     "what_works": [
       "5/5 unanimous trades (5) are making +458.12 CHF, vs -156.27 CHF on split-vote trades (2) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Bitcoin, Solana, Bitcoin avoided moves down to -11.0%."
+      "Council vetoes saved losses: skipping Bitcoin, Solana, Bitcoin avoided moves down to -11.4%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
-      "Skipped 12 idea(s) that went up anyway (biggest: Nvidia +15.1%). Still better than chasing weak setups."
+      "Skipped 11 idea(s) that went up anyway (biggest: Nvidia +15.1%). Still better than chasing weak setups."
     ],
     "rules_for_next_week": [
       "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +458.12 CHF vs -156.27 CHF).",
@@ -442,8 +442,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 49055.24,
-        "pct_move": -11.04,
+        "live_price": 49220.42,
+        "pct_move": -11.42,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -458,8 +458,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 59.79,
-        "pct_move": -10.09,
+        "live_price": 59.91,
+        "pct_move": -10.31,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -473,8 +473,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 45288.84,
-        "live_price": 49055.24,
-        "pct_move": -8.32,
+        "live_price": 49220.42,
+        "pct_move": -8.68,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
         "pitched_by": [
@@ -618,18 +618,18 @@
         ]
       },
       {
-        "trade_id": "20261224-19",
-        "name": "Bitcoin",
-        "ticker": "BTCUSDT",
-        "direction": "SHORT",
-        "ref_price": 49256.82,
-        "live_price": 49055.24,
-        "pct_move": 0.41,
-        "verdict": "Missed Gain",
-        "approve_count": 2,
+        "trade_id": "T10",
+        "name": "EUR / USD",
+        "ticker": "EURUSD=X",
+        "direction": "LONG",
+        "ref_price": 1.0675,
+        "live_price": 1.0704,
+        "pct_move": 0.27,
+        "verdict": "Flat",
+        "approve_count": 1,
         "pitched_by": [
-          "Devon 'Tape' Mercer",
-          "Yuki Tanaka"
+          "Lorenzo Conti",
+          "Camille Laurent"
         ]
       },
       {
@@ -742,8 +742,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 49055.24,
-        "pct_move": 11.04,
+        "live_price": 49220.42,
+        "pct_move": 11.42,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -756,8 +756,8 @@
         "ticker": "TAOUSDT",
         "direction": "LONG",
         "ref_price": 150.9,
-        "live_price": 171.3,
-        "pct_move": 13.52,
+        "live_price": 172.1,
+        "pct_move": 14.05,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -770,8 +770,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1560.47,
-        "pct_move": 14.34,
+        "live_price": 1567.88,
+        "pct_move": 14.88,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -876,6 +876,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612260800",
+      "t_utc": "2026-12-26T08:02:56.009005+00:00",
+      "t_cet": "26 Dec 09:02",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
+      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
+    },
     {
       "id": "cp-202612260730",
       "t_utc": "2026-12-26T07:32:51.047289+00:00",
@@ -3003,14 +3011,6 @@
       "kind": "checkpoint",
       "title": "Check-in: 5,205.66 CHF (+205.66 CHF)",
       "body": "Winning: Brent Crude Oil (+278.49 CHF), USD / CHF (+83.44 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
-    },
-    {
-      "id": "cp-202612210300",
-      "t_utc": "2026-12-21T03:05:15.570748+00:00",
-      "t_cet": "21 Dec 04:05",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,226.52 CHF (+226.52 CHF)",
-      "body": "Winning: Brent Crude Oil (+305.77 CHF), USD / CHF (+77.02 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
     },
     {
       "id": "ms-T01-time",
