@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-26T10:03:21.134221+00:00",
-  "updated_cet": "26 Dec 11:03",
-  "current_slot_utc": "2026-12-26T10:00:00+00:00",
-  "last_checkpoint_slot": "202612261000",
+  "updated_utc": "2026-12-26T10:34:17.623661+00:00",
+  "updated_cet": "26 Dec 11:34",
+  "current_slot_utc": "2026-12-26T10:30:00+00:00",
+  "last_checkpoint_slot": "202612261030",
   "last_processed_bar_ts": 1798128172,
   "round_counter": 4,
   "live_equity_chf": 5301.85,
@@ -228,11 +228,11 @@
     "what_works": [
       "5/5 unanimous trades (5) are making +458.12 CHF, vs -156.27 CHF on split-vote trades (2) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Bitcoin, Solana, Bitcoin avoided moves down to -10.6%."
+      "Council vetoes saved losses: skipping Bitcoin, Solana, Bitcoin avoided moves down to -11.0%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
-      "Skipped 12 idea(s) that went up anyway (biggest: Nvidia +15.1%). Still better than chasing weak setups."
+      "Skipped 12 idea(s) that went up anyway (biggest: Bittensor (TAO) +15.2%). Still better than chasing weak setups."
     ],
     "rules_for_next_week": [
       "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +458.12 CHF vs -156.27 CHF).",
@@ -442,8 +442,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 48841.01,
-        "pct_move": -10.56,
+        "live_price": 49045.37,
+        "pct_move": -11.02,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -458,8 +458,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 59.72,
-        "pct_move": -9.96,
+        "live_price": 59.87,
+        "pct_move": -10.24,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -473,8 +473,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 45288.84,
-        "live_price": 48841.01,
-        "pct_move": -7.84,
+        "live_price": 49045.37,
+        "pct_move": -8.29,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
         "pitched_by": [
@@ -618,6 +618,21 @@
         ]
       },
       {
+        "trade_id": "20261224-19",
+        "name": "Bitcoin",
+        "ticker": "BTCUSDT",
+        "direction": "SHORT",
+        "ref_price": 49256.82,
+        "live_price": 49045.37,
+        "pct_move": 0.43,
+        "verdict": "Missed Gain",
+        "approve_count": 2,
+        "pitched_by": [
+          "Devon 'Tape' Mercer",
+          "Yuki Tanaka"
+        ]
+      },
+      {
         "trade_id": "20261223-16",
         "name": "Lockheed Martin",
         "ticker": "LMT",
@@ -645,21 +660,6 @@
         "pitched_by": [
           "Dr. Eleanor Sterling",
           "Lorenzo Conti"
-        ]
-      },
-      {
-        "trade_id": "20261224-19",
-        "name": "Bitcoin",
-        "ticker": "BTCUSDT",
-        "direction": "SHORT",
-        "ref_price": 49256.82,
-        "live_price": 48841.01,
-        "pct_move": 0.84,
-        "verdict": "Missed Gain",
-        "approve_count": 2,
-        "pitched_by": [
-          "Devon 'Tape' Mercer",
-          "Yuki Tanaka"
         ]
       },
       {
@@ -742,8 +742,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 48841.01,
-        "pct_move": 10.56,
+        "live_price": 49045.37,
+        "pct_move": 11.02,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -756,26 +756,12 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1559.09,
-        "pct_move": 14.24,
+        "live_price": 1567.53,
+        "pct_move": 14.86,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
           "Yuki Tanaka"
-        ]
-      },
-      {
-        "trade_id": "T06",
-        "name": "Bittensor (TAO)",
-        "ticker": "TAOUSDT",
-        "direction": "LONG",
-        "ref_price": 150.9,
-        "live_price": 173.4,
-        "pct_move": 14.91,
-        "verdict": "Missed Gain",
-        "approve_count": 1,
-        "pitched_by": [
-          "Julian Vance"
         ]
       },
       {
@@ -791,6 +777,20 @@
         "pitched_by": [
           "Kieran O'Connor",
           "Chloe Park"
+        ]
+      },
+      {
+        "trade_id": "T06",
+        "name": "Bittensor (TAO)",
+        "ticker": "TAOUSDT",
+        "direction": "LONG",
+        "ref_price": 150.9,
+        "live_price": 173.9,
+        "pct_move": 15.24,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Julian Vance"
         ]
       }
     ],
@@ -876,6 +876,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612261030",
+      "t_utc": "2026-12-26T10:34:17.623661+00:00",
+      "t_cet": "26 Dec 11:34",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
+      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
+    },
     {
       "id": "cp-202612261000",
       "t_utc": "2026-12-26T10:03:21.134221+00:00",
@@ -3003,14 +3011,6 @@
       "kind": "checkpoint",
       "title": "Check-in: 5,199.35 CHF (+199.35 CHF)",
       "body": "Winning: Brent Crude Oil (+273.79 CHF), USD / CHF (+81.83 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
-    },
-    {
-      "id": "cp-202612210530",
-      "t_utc": "2026-12-21T05:30:43.180087+00:00",
-      "t_cet": "21 Dec 06:30",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,229.73 CHF (+229.73 CHF)",
-      "body": "Winning: Brent Crude Oil (+305.77 CHF), USD / CHF (+80.23 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
     },
     {
       "id": "ms-T01-time",
