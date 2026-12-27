@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27T07:32:42.122870+00:00",
+  "updated_utc": "2026-12-27T08:02:47.602509+00:00",
   "source": "github_actions_cron",
   "fx_chf": {
     "AUD": 1.7745,
@@ -26,10 +26,10 @@
     "^GDAXI": 26305.62,
     "LMT": 624.79,
     "^SSMI": 15090.84,
-    "BTCUSDT": 49514.58,
-    "ETHUSDT": 1585.37,
-    "SOLUSDT": 60.23,
-    "TAOUSDT": 182.4
+    "BTCUSDT": 49588.01,
+    "ETHUSDT": 1590.71,
+    "SOLUSDT": 60.25,
+    "TAOUSDT": 183.4
   },
   "changes_pct": {
     "BZ=F": -2.99,
@@ -48,10 +48,10 @@
     "^GDAXI": 3.736,
     "LMT": 1.635,
     "^SSMI": 1.067,
-    "BTCUSDT": 0.953,
-    "ETHUSDT": 1.626,
-    "SOLUSDT": 0.77,
-    "TAOUSDT": 6.48
+    "BTCUSDT": 0.715,
+    "ETHUSDT": 1.432,
+    "SOLUSDT": 0.551,
+    "TAOUSDT": 6.566
   },
   "quote_timestamps": {
     "BZ=F": 1798137817,
@@ -70,10 +70,10 @@
     "^GDAXI": 1798045200,
     "LMT": 1798135202,
     "^SSMI": 1798043505,
-    "BTCUSDT": 1798356762,
-    "ETHUSDT": 1798356762,
-    "SOLUSDT": 1798356761,
-    "TAOUSDT": 1798356761
+    "BTCUSDT": 1798358567,
+    "ETHUSDT": 1798358567,
+    "SOLUSDT": 1798358566,
+    "TAOUSDT": 1798358566
   },
   "per_trade_intraday": {
     "T01": {
@@ -1637,8 +1637,8 @@
       "pnl_chf": 301.85
     },
     {
-      "t_utc": "2026-12-27T07:32:41.366666+00:00",
-      "t_cet": "27 Dec 08:32",
+      "t_utc": "2026-12-27T08:02:46.735001+00:00",
+      "t_cet": "27 Dec 09:02",
       "equity_chf": 5301.85,
       "pnl_chf": 301.85
     }
