@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-27T21:30:28.391243+00:00",
-  "updated_cet": "27 Dec 22:30",
-  "current_slot_utc": "2026-12-27T21:30:00+00:00",
-  "last_checkpoint_slot": "202612272130",
+  "updated_utc": "2026-12-27T22:00:36.564333+00:00",
+  "updated_cet": "27 Dec 23:00",
+  "current_slot_utc": "2026-12-27T22:00:00+00:00",
+  "last_checkpoint_slot": "202612272200",
   "last_processed_bar_ts": 1798128172,
   "round_counter": 4,
   "live_equity_chf": 5301.85,
@@ -228,7 +228,7 @@
     "what_works": [
       "5/5 unanimous trades (5) are making +458.12 CHF, vs -156.27 CHF on split-vote trades (2) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Bitcoin, Solana, Bitcoin avoided moves down to -12.5%."
+      "Council vetoes saved losses: skipping Bitcoin, Solana, Bitcoin avoided moves down to -12.4%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
@@ -442,8 +442,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 49699.13,
-        "pct_move": -12.5,
+        "live_price": 49665.17,
+        "pct_move": -12.42,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -458,8 +458,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 60.46,
-        "pct_move": -11.32,
+        "live_price": 60.28,
+        "pct_move": -10.99,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -473,8 +473,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 45288.84,
-        "live_price": 49699.13,
-        "pct_move": -9.74,
+        "live_price": 49665.17,
+        "pct_move": -9.66,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
         "pitched_by": [
@@ -563,8 +563,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 49256.82,
-        "live_price": 49699.13,
-        "pct_move": -0.9,
+        "live_price": 49665.17,
+        "pct_move": -0.83,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
         "pitched_by": [
@@ -742,8 +742,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 49699.13,
-        "pct_move": 12.5,
+        "live_price": 49665.17,
+        "pct_move": 12.42,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -771,8 +771,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1588.61,
-        "pct_move": 16.4,
+        "live_price": 1585.84,
+        "pct_move": 16.2,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -876,6 +876,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612272200",
+      "t_utc": "2026-12-27T22:00:36.564333+00:00",
+      "t_cet": "27 Dec 23:00",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
+      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
+    },
     {
       "id": "cp-202612272130",
       "t_utc": "2026-12-27T21:30:28.391243+00:00",
@@ -2923,14 +2931,6 @@
       "kind": "checkpoint",
       "title": "Check-in: 5,518.51 CHF (+518.51 CHF)",
       "body": "Winning: Brent Crude Oil (+556.04 CHF), USD / CHF (+118.74 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 2 target(s) hit."
-    },
-    {
-      "id": "cp-202612221700",
-      "t_utc": "2026-12-22T17:04:14.204021+00:00",
-      "t_cet": "22 Dec 18:04",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,523.15 CHF (+523.15 CHF)",
-      "body": "Winning: Brent Crude Oil (+549.45 CHF), USD / CHF (+129.97 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 2 target(s) hit."
     },
     {
       "id": "ms-T02-tp1",
