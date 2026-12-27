@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-26T23:31:05.781141+00:00",
-  "updated_cet": "27 Dec 00:31",
-  "current_slot_utc": "2026-12-26T23:30:00+00:00",
-  "last_checkpoint_slot": "202612262330",
+  "updated_utc": "2026-12-27T00:01:29.376347+00:00",
+  "updated_cet": "27 Dec 01:01",
+  "current_slot_utc": "2026-12-27T00:00:00+00:00",
+  "last_checkpoint_slot": "202612270000",
   "last_processed_bar_ts": 1798128172,
   "round_counter": 4,
   "live_equity_chf": 5301.85,
@@ -442,8 +442,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 49315.77,
-        "pct_move": -11.63,
+        "live_price": 49320.0,
+        "pct_move": -11.64,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -458,8 +458,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 60.03,
-        "pct_move": -10.53,
+        "live_price": 59.93,
+        "pct_move": -10.35,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -473,8 +473,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 45288.84,
-        "live_price": 49315.77,
-        "pct_move": -8.89,
+        "live_price": 49320.0,
+        "pct_move": -8.9,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
         "pitched_by": [
@@ -742,8 +742,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 49315.77,
-        "pct_move": 11.63,
+        "live_price": 49320.0,
+        "pct_move": 11.64,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -771,8 +771,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1578.52,
-        "pct_move": 15.66,
+        "live_price": 1579.06,
+        "pct_move": 15.7,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -876,6 +876,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612270000",
+      "t_utc": "2026-12-27T00:01:29.376347+00:00",
+      "t_cet": "27 Dec 01:01",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
+      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
+    },
     {
       "id": "cp-202612262330",
       "t_utc": "2026-12-26T23:31:05.781141+00:00",
@@ -2987,14 +2995,6 @@
       "kind": "checkpoint",
       "title": "Check-in: 5,250.87 CHF (+250.87 CHF)",
       "body": "Winning: Brent Crude Oil (+307.66 CHF), USD / CHF (+99.48 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
-    },
-    {
-      "id": "cp-202612211900",
-      "t_utc": "2026-12-21T19:03:46.910133+00:00",
-      "t_cet": "21 Dec 20:03",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,251.25 CHF (+251.25 CHF)",
-      "body": "Winning: Brent Crude Oil (+304.83 CHF), USD / CHF (+102.69 CHF), USD / JPY (+22.47 CHF). Behind: Natural Gas (-178.74 CHF). 1 stop(s) hit, 1 target(s) hit."
     },
     {
       "id": "move-hi-202612211410",
