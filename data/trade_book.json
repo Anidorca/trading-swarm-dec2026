@@ -7423,10 +7423,16 @@
       "t_cet": "27 Dec 18:04",
       "equity_chf": 5301.85,
       "pnl_chf": 301.85
+    },
+    {
+      "t_utc": "2026-12-27T17:34:38.238757+00:00",
+      "t_cet": "27 Dec 18:34",
+      "equity_chf": 5301.85,
+      "pnl_chf": 301.85
     }
   ],
-  "updated_utc": "2026-12-27T17:04:31.095386+00:00",
-  "updated_cet": "27 Dec 18:04",
+  "updated_utc": "2026-12-27T17:34:38.238757+00:00",
+  "updated_cet": "27 Dec 18:34",
   "market_is_open": false,
   "market_status_label": "Weekend (Markets Closed \u2014 resumes Mon 07:00 Zurich)",
   "next_scan_utc": "2026-12-28T06:00:00+00:00",
