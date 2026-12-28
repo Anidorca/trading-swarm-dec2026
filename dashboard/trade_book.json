@@ -9016,10 +9016,16 @@
       "t_cet": "28 Dec 23:31",
       "equity_chf": 5255.78,
       "pnl_chf": 255.78
+    },
+    {
+      "t_utc": "2026-12-28T23:01:39.952214+00:00",
+      "t_cet": "29 Dec 00:01",
+      "equity_chf": 5255.78,
+      "pnl_chf": 255.78
     }
   ],
-  "updated_utc": "2026-12-28T22:31:32.879451+00:00",
-  "updated_cet": "28 Dec 23:31",
+  "updated_utc": "2026-12-28T23:01:39.952214+00:00",
+  "updated_cet": "29 Dec 00:01",
   "market_is_open": false,
   "market_status_label": "After Hours (Hunts run Mon\u2013Fri 07:00\u201322:00 Zurich)",
   "next_scan_utc": "2026-12-29T06:00:00+00:00",
