@@ -10,11 +10,11 @@
   "scan_interval_hours": 3,
   "market_hours_tz": "Europe/Zurich",
   "market_hours_window": "Mon\u2013Fri 07:00\u201322:00 Zurich",
-  "round_counter": 4,
+  "round_counter": 5,
   "fx_chf_usd": 1.1563,
-  "last_scan_slot": "20261228-10",
-  "last_scan_utc": "2026-12-28T09:02:51.440498+00:00",
-  "last_scan_cet": "28 Dec 10:02",
+  "last_scan_slot": "20261228-13",
+  "last_scan_utc": "2026-12-28T12:03:28.970674+00:00",
+  "last_scan_cet": "28 Dec 13:03",
   "trades": [
     {
       "trade_id": "T01",
@@ -1346,9 +1346,226 @@
       "stopped_out_cet": null,
       "closed_cet": "24 Dec 17:03",
       "closed_utc": "2026-12-24T16:03:43.009730+00:00"
+    },
+    {
+      "trade_id": "R5-01",
+      "round_id": 5,
+      "round_label": "Round 5 (28 Dec)",
+      "status": "OPEN",
+      "ticker": "^GDAXI",
+      "name": "DAX Germany",
+      "display_name": "DAX Germany (^GDAXI)",
+      "asset_class": "Indices",
+      "cluster": "EQUITY_INDEX",
+      "source": "yahoo",
+      "session": "EU_EQ",
+      "fee_bps": 5.0,
+      "fee_chf": 0.0,
+      "direction": "SHORT",
+      "instrument": "DAX Germany Virtual 5.0x Paper Position",
+      "title": "DAX Germany Connors Overbought Fade",
+      "playbook": "Connors Overbought Fade",
+      "allocation_chf": 1063.59,
+      "weight_pct": 20.0,
+      "allocation_usd": 1229.83,
+      "leverage": 5.0,
+      "notional_chf": 5317.95,
+      "notional_usd": 6149.15,
+      "units": 0.2336,
+      "unit_label": "idx",
+      "placed_at_cet": "2026-12-28 13:03 CET",
+      "placed_at_utc": "2026-12-28T12:03:28.970674+00:00",
+      "planned_exit_time_cet": "2026-12-30 13:03 CET",
+      "planned_exit_time_utc": "2026-12-30T12:03:28.970674+00:00",
+      "duration_hours": 48.0,
+      "duration_label": "2d 0h (48.0h)",
+      "entry_price": 26323.05,
+      "live_price": 26323.05,
+      "stop_loss_price": 26736.32,
+      "active_stop_price": 26736.32,
+      "breakeven_stop_enabled": true,
+      "last_bar_ts": 1798459408,
+      "liquidation_price": 31061.2,
+      "tp1_price": 25807.12,
+      "tp2_price": 25351.73,
+      "tp3_price": 24875.28,
+      "stop_distance_pct": 1.57,
+      "approx_liquidation_pct": 18.0,
+      "liquidation_buffer_ratio": 11.46,
+      "tp1_move_pct": 1.96,
+      "tp2_move_pct": 3.69,
+      "tp3_move_pct": 5.5,
+      "stop_roe_pct": -7.85,
+      "tp1_roe_pct": 9.8,
+      "tp2_roe_pct": 18.45,
+      "tp3_roe_pct": 27.5,
+      "rr_tp2_to_sl": 2.35,
+      "max_loss_chf": -83.49,
+      "tp1_profit_chf": 104.23,
+      "tp2_profit_chf": 196.23,
+      "tp3_profit_chf": 292.49,
+      "blended_ladder_profit_chf": 183.5,
+      "why_thesis": "DAX Germany is stretched overbought (Z=+1.85\u03c3, RSI2=98) with 1h cooling (-0.10%).",
+      "trailing_stop_rule": "Auto-managed: Move stop to breakeven (26323.05) once TP1 (25807.12) hits; lock TP1 profit once TP2 (25351.73) hits; auto-book full win at TP3 (24875.28) or time-stop at 2026-12-30 13:03 CET (gap-aware stops + 5 bps modeled fee).",
+      "supporting_agents": [
+        {
+          "id": "A06",
+          "name": "Dr. Eleanor Sterling",
+          "model": "gpt-6-astra",
+          "division": "Central Banks, Rates & Macro Volatility"
+        },
+        {
+          "id": "A07",
+          "name": "Lorenzo Conti",
+          "model": "claude-sonnet-5-5",
+          "division": "Central Banks, Rates & Macro Volatility"
+        }
+      ],
+      "approve_count": 4,
+      "avg_council_score": 7.52,
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Clean diversifier in EQUITY_INDEX (0/1 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "APPROVE",
+          "score": 8.6,
+          "critique": "Stable vol regime (1.00x), stop (1.57%) sits 11.46x inside liquidation."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "APPROVE",
+          "score": 8.0,
+          "critique": "Connors Overbought Fade confirmed by RSI2=98, RSI14=61, Z=+1.85\u03c3."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "REJECT",
+          "score": 5.0,
+          "critique": "3h intraday impulse (-0.10%) is too weak for SHORT entry."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.8,
+          "critique": "Not crowded (5d move +4.6%, RSI14=61) and passes cooldown/session guards."
+        }
+      ],
+      "indicators_at_entry": {
+        "price": 26323.05,
+        "atr14": 330.287807,
+        "atr_pct": 1.255,
+        "vol_ratio": 1.002,
+        "sma20": 25633.918516,
+        "sma50": 25716.693695,
+        "z20": 1.852,
+        "bb_pct_b": 0.963,
+        "rsi2": 97.59,
+        "rsi14": 60.72,
+        "ret_1d_pct": 0.07,
+        "ret_5d_pct": 4.56,
+        "ret_20d_pct": 4.39,
+        "donchian_hi_20": 26419.689453,
+        "donchian_lo_20": 24778.390625,
+        "ema8_h": 26320.285024,
+        "ema21_h": 26180.276117,
+        "ema_spread_h_pct": 0.535,
+        "ret_3h_pct": -0.1
+      },
+      "lessons_applied": [
+        "Sized at 80% conviction weight for 4/5 Council vote.",
+        "Auto breakeven stop enabled after Optional Out (TP1) hit so green trades stay protected."
+      ],
+      "current_pnl_chf": 0.0,
+      "current_roe_pct": 0.0,
+      "max_pnl_chf": 0.0,
+      "min_pnl_chf": 0.0,
+      "final_pnl_chf": null,
+      "exit_price": null,
+      "tp1_hit_cet": null,
+      "tp1_hit_utc": null,
+      "tp2_hit_cet": null,
+      "tp2_hit_utc": null,
+      "tp3_hit_cet": null,
+      "tp3_hit_utc": null,
+      "stopped_out_cet": null,
+      "closed_cet": null,
+      "closed_utc": null
     }
   ],
   "recent_rejected": [
+    {
+      "scan_slot": "20261228-13",
+      "scanned_cet": "28 Dec 13:03",
+      "ticker": "AUDJPY=X",
+      "name": "AUD / JPY",
+      "direction": "SHORT",
+      "playbook": "Downtrend Bounce Short",
+      "entry_price_at_review": 105.674,
+      "approve_count": 4,
+      "avg_council_score": 7.26,
+      "supporting_agent_ids": [
+        "A11",
+        "A08"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Clean diversifier in FX_CROSS (0/1 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "APPROVE",
+          "score": 8.6,
+          "critique": "Stable vol regime (0.74x), stop (1.08%) sits 13.89x inside liquidation."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "APPROVE",
+          "score": 7.6,
+          "critique": "Downtrend Bounce Short confirmed by RSI2=98, RSI14=49, Z=+0.43\u03c3."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "REJECT",
+          "score": 4.6,
+          "critique": "TP2 upside (+15.2% ROE) is below 18% asymmetry target."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.3,
+          "critique": "Not crowded (5d move +1.5%, RSI14=49) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C04 (REJECT): TP2 upside (+15.2% ROE) is below 18% asymmetry target."
+    },
     {
       "scan_slot": "20261228-10",
       "scanned_cet": "28 Dec 10:02",
@@ -2627,6 +2844,21 @@
     }
   ],
   "scan_history": [
+    {
+      "slot": "20261228-13",
+      "t_utc": "2026-12-28T12:03:28.970674+00:00",
+      "t_cet": "28 Dec 13:03",
+      "status": "OPENED",
+      "assets_checked": 17,
+      "candidates_found": 2,
+      "council_passed_count": 1,
+      "opened_count": 1,
+      "opened_ids": [
+        "R5-01"
+      ],
+      "fear_and_greed": 13.0,
+      "summary": "Round 5: Checked 17 live assets (2 signals, 1 passed Council) \u2192 opened 1: DAX Germany (SHORT 5.0x, 1064 CHF)."
+    },
     {
       "slot": "20261228-10",
       "t_utc": "2026-12-28T09:02:51.440498+00:00",
@@ -7939,30 +8171,36 @@
       "t_cet": "28 Dec 12:33",
       "equity_chf": 5317.96,
       "pnl_chf": 317.96
+    },
+    {
+      "t_utc": "2026-12-28T12:03:28.970674+00:00",
+      "t_cet": "28 Dec 13:03",
+      "equity_chf": 5317.96,
+      "pnl_chf": 317.96
     }
   ],
-  "updated_utc": "2026-12-28T11:33:21.585133+00:00",
-  "updated_cet": "28 Dec 12:33",
+  "updated_utc": "2026-12-28T12:03:28.970674+00:00",
+  "updated_cet": "28 Dec 13:03",
   "market_is_open": true,
   "market_status_label": "Market Open (Hunting every 3h)",
-  "next_scan_utc": "2026-12-28T12:00:00+00:00",
-  "next_scan_cet": "28 Dec 13:00",
+  "next_scan_utc": "2026-12-28T15:00:00+00:00",
+  "next_scan_cet": "28 Dec 16:00",
   "account": {
     "starting_capital_chf": 5000.0,
     "realized_pnl_chf": 317.96,
     "unrealized_pnl_chf": 0.0,
     "total_pnl_chf": 317.96,
     "total_equity_chf": 5317.96,
-    "deployed_margin_chf": 0.0,
-    "free_cash_chf": 5317.96,
-    "open_count": 0,
+    "deployed_margin_chf": 1063.59,
+    "free_cash_chf": 4254.37,
+    "open_count": 1,
     "closed_count": 7,
     "wins_count": 6,
     "breakeven_count": 0,
     "losses_count": 1,
     "win_rate_pct": 85.7,
-    "total_notional_chf": 0.0,
-    "effective_leverage": 0.0,
-    "open_max_loss_chf": 0.0
+    "total_notional_chf": 5317.95,
+    "effective_leverage": 1.0,
+    "open_max_loss_chf": -83.49
   }
 }
