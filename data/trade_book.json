@@ -1380,11 +1380,11 @@
       "duration_hours": 48.0,
       "duration_label": "2d 0h (48.0h)",
       "entry_price": 26323.05,
-      "live_price": 26323.05,
+      "live_price": 26329.26,
       "stop_loss_price": 26736.32,
       "active_stop_price": 26736.32,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798459408,
+      "last_bar_ts": 1798460331,
       "liquidation_price": 31061.2,
       "tp1_price": 25807.12,
       "tp2_price": 25351.73,
@@ -1490,10 +1490,10 @@
         "Sized at 80% conviction weight for 4/5 Council vote.",
         "Auto breakeven stop enabled after Optional Out (TP1) hit so green trades stay protected."
       ],
-      "current_pnl_chf": 0.0,
-      "current_roe_pct": 0.0,
-      "max_pnl_chf": 0.0,
-      "min_pnl_chf": 0.0,
+      "current_pnl_chf": -1.25,
+      "current_roe_pct": -0.12,
+      "max_pnl_chf": 1.09,
+      "min_pnl_chf": -1.25,
       "final_pnl_chf": null,
       "exit_price": null,
       "tp1_hit_cet": null,
@@ -8177,10 +8177,34 @@
       "t_cet": "28 Dec 13:03",
       "equity_chf": 5317.96,
       "pnl_chf": 317.96
+    },
+    {
+      "t_utc": "2026-12-28T12:05:00+00:00",
+      "t_cet": "28 Dec 13:05",
+      "equity_chf": 5318.24,
+      "pnl_chf": 318.24
+    },
+    {
+      "t_utc": "2026-12-28T12:10:00+00:00",
+      "t_cet": "28 Dec 13:10",
+      "equity_chf": 5317.29,
+      "pnl_chf": 317.29
+    },
+    {
+      "t_utc": "2026-12-28T12:18:51+00:00",
+      "t_cet": "28 Dec 13:18",
+      "equity_chf": 5316.71,
+      "pnl_chf": 316.71
+    },
+    {
+      "t_utc": "2026-12-28T12:33:52.179307+00:00",
+      "t_cet": "28 Dec 13:33",
+      "equity_chf": 5316.71,
+      "pnl_chf": 316.71
     }
   ],
-  "updated_utc": "2026-12-28T12:03:28.970674+00:00",
-  "updated_cet": "28 Dec 13:03",
+  "updated_utc": "2026-12-28T12:33:52.179307+00:00",
+  "updated_cet": "28 Dec 13:33",
   "market_is_open": true,
   "market_status_label": "Market Open (Hunting every 3h)",
   "next_scan_utc": "2026-12-28T15:00:00+00:00",
@@ -8188,9 +8212,9 @@
   "account": {
     "starting_capital_chf": 5000.0,
     "realized_pnl_chf": 317.96,
-    "unrealized_pnl_chf": 0.0,
-    "total_pnl_chf": 317.96,
-    "total_equity_chf": 5317.96,
+    "unrealized_pnl_chf": -1.25,
+    "total_pnl_chf": 316.71,
+    "total_equity_chf": 5316.71,
     "deployed_margin_chf": 1063.59,
     "free_cash_chf": 4254.37,
     "open_count": 1,
