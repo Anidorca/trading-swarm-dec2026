@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-29T07:34:03.210363+00:00",
-  "updated_cet": "29 Dec 08:34",
-  "current_slot_utc": "2026-12-29T07:30:00+00:00",
-  "last_checkpoint_slot": "202612290730",
+  "updated_utc": "2026-12-29T08:04:05.259144+00:00",
+  "updated_cet": "29 Dec 09:04",
+  "current_slot_utc": "2026-12-29T08:00:00+00:00",
+  "last_checkpoint_slot": "202612290800",
   "last_processed_bar_ts": 1798491600,
   "round_counter": 6,
   "live_equity_chf": 5255.78,
@@ -288,11 +288,11 @@
     "what_works": [
       "5/5 unanimous trades (6) are making +438.62 CHF, vs -182.84 CHF on split-vote trades (3) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Natural Gas, Bitcoin, Solana avoided moves down to -13.5%."
+      "Council vetoes saved losses: skipping Natural Gas, Bitcoin, Solana avoided moves down to -13.4%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
-      "Skipped 12 idea(s) that went up anyway (biggest: Bittensor (TAO) +17.4%). Still better than chasing weak setups."
+      "Skipped 12 idea(s) that went up anyway (biggest: Bittensor (TAO) +16.8%). Still better than chasing weak setups."
     ],
     "rules_for_next_week": [
       "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +438.62 CHF vs -182.84 CHF).",
@@ -557,8 +557,8 @@
         "ticker": "NG=F",
         "direction": "LONG",
         "ref_price": 3.186,
-        "live_price": 2.756,
-        "pct_move": -13.5,
+        "live_price": 2.76,
+        "pct_move": -13.37,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
@@ -572,8 +572,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 48828.97,
-        "pct_move": -10.53,
+        "live_price": 48467.24,
+        "pct_move": -9.71,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -588,8 +588,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 60.0,
-        "pct_move": -10.48,
+        "live_price": 59.55,
+        "pct_move": -9.65,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -603,8 +603,8 @@
         "ticker": "SI=F",
         "direction": "SHORT",
         "ref_price": 41.88,
-        "live_price": 42.775,
-        "pct_move": -2.14,
+        "live_price": 42.75,
+        "pct_move": -2.08,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
@@ -618,8 +618,8 @@
         "ticker": "SI=F",
         "direction": "SHORT",
         "ref_price": 41.925,
-        "live_price": 42.775,
-        "pct_move": -2.03,
+        "live_price": 42.75,
+        "pct_move": -1.97,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
@@ -633,8 +633,8 @@
         "ticker": "SI=F",
         "direction": "SHORT",
         "ref_price": 42.0,
-        "live_price": 42.775,
-        "pct_move": -1.85,
+        "live_price": 42.75,
+        "pct_move": -1.79,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
@@ -648,25 +648,10 @@
         "ticker": "BZ=F",
         "direction": "SHORT",
         "ref_price": 87.78,
-        "live_price": 88.83,
-        "pct_move": -1.2,
+        "live_price": 88.37,
+        "pct_move": -0.67,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
-        "pitched_by": [
-          "Tariq Al-Mansoor",
-          "Captain Henrik Lindqvist"
-        ]
-      },
-      {
-        "trade_id": "20261228-16",
-        "name": "WTI Crude Oil",
-        "ticker": "CL=F",
-        "direction": "SHORT",
-        "ref_price": 80.3,
-        "live_price": 80.81,
-        "pct_move": -0.64,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 4,
         "pitched_by": [
           "Tariq Al-Mansoor",
           "Captain Henrik Lindqvist"
@@ -693,8 +678,8 @@
         "ticker": "AUDJPY=X",
         "direction": "SHORT",
         "ref_price": 105.674,
-        "live_price": 106.015,
-        "pct_move": -0.32,
+        "live_price": 105.938,
+        "pct_move": -0.25,
         "verdict": "Flat",
         "approve_count": 4,
         "pitched_by": [
@@ -704,32 +689,47 @@
       },
       {
         "trade_id": "20261228-19",
+        "name": "20Y Treasury ETF",
+        "ticker": "TLT",
+        "direction": "SHORT",
+        "ref_price": 79.5,
+        "live_price": 79.67,
+        "pct_move": -0.21,
+        "verdict": "Flat",
+        "approve_count": 4,
+        "pitched_by": [
+          "Dr. Eleanor Sterling",
+          "Haruto Sato"
+        ]
+      },
+      {
+        "trade_id": "20261228-16",
+        "name": "WTI Crude Oil",
+        "ticker": "CL=F",
+        "direction": "SHORT",
+        "ref_price": 80.3,
+        "live_price": 80.47,
+        "pct_move": -0.21,
+        "verdict": "Flat",
+        "approve_count": 4,
+        "pitched_by": [
+          "Tariq Al-Mansoor",
+          "Captain Henrik Lindqvist"
+        ]
+      },
+      {
+        "trade_id": "20261228-19",
         "name": "AUD / JPY",
         "ticker": "AUDJPY=X",
         "direction": "SHORT",
         "ref_price": 105.761,
-        "live_price": 106.015,
-        "pct_move": -0.24,
+        "live_price": 105.938,
+        "pct_move": -0.17,
         "verdict": "Flat",
         "approve_count": 4,
         "pitched_by": [
           "Kenzo Watanabe",
           "Haruto Sato"
-        ]
-      },
-      {
-        "trade_id": "20261224-16",
-        "name": "WTI Crude Oil",
-        "ticker": "CL=F",
-        "direction": "SHORT",
-        "ref_price": 80.62,
-        "live_price": 80.81,
-        "pct_move": -0.24,
-        "verdict": "Flat",
-        "approve_count": 3,
-        "pitched_by": [
-          "Tariq Al-Mansoor",
-          "Captain Henrik Lindqvist"
         ]
       },
       {
@@ -768,8 +768,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 49256.82,
-        "live_price": 48828.97,
-        "pct_move": 0.87,
+        "live_price": 48467.24,
+        "pct_move": 1.6,
         "verdict": "Missed Gain",
         "approve_count": 2,
         "pitched_by": [
@@ -783,12 +783,27 @@
         "ticker": "AUDJPY=X",
         "direction": "LONG",
         "ref_price": 103.708,
-        "live_price": 106.015,
-        "pct_move": 2.22,
+        "live_price": 105.938,
+        "pct_move": 2.15,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
           "Callum Fraser"
+        ]
+      },
+      {
+        "trade_id": "T13",
+        "name": "WTI Crude Oil",
+        "ticker": "CL=F",
+        "direction": "LONG",
+        "ref_price": 78.75,
+        "live_price": 80.47,
+        "pct_move": 2.18,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Professor Alistair Finch",
+          "Caleb 'Barrel' Vance"
         ]
       },
       {
@@ -804,21 +819,6 @@
         "pitched_by": [
           "Dr. Eleanor Sterling",
           "Alistair MacLeod"
-        ]
-      },
-      {
-        "trade_id": "T13",
-        "name": "WTI Crude Oil",
-        "ticker": "CL=F",
-        "direction": "LONG",
-        "ref_price": 78.75,
-        "live_price": 80.81,
-        "pct_move": 2.62,
-        "verdict": "Missed Gain",
-        "approve_count": 1,
-        "pitched_by": [
-          "Professor Alistair Finch",
-          "Caleb 'Barrel' Vance"
         ]
       },
       {
@@ -856,8 +856,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 48828.97,
-        "pct_move": 10.53,
+        "live_price": 48467.24,
+        "pct_move": 9.71,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -870,8 +870,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1566.74,
-        "pct_move": 14.8,
+        "live_price": 1553.27,
+        "pct_move": 13.81,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -899,8 +899,8 @@
         "ticker": "TAOUSDT",
         "direction": "LONG",
         "ref_price": 150.9,
-        "live_price": 177.2,
-        "pct_move": 17.43,
+        "live_price": 176.3,
+        "pct_move": 16.83,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -999,6 +999,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612290800",
+      "t_utc": "2026-12-29T08:04:05.259144+00:00",
+      "t_cet": "29 Dec 09:04",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,255.78 CHF (+255.78 CHF)",
+      "body": "Open (2/4): DAX Germany (-26.57 CHF), Lockheed Martin (-35.61 CHF). Closed (7): +317.96 CHF realized. Free cash: 2,836.25 CHF."
+    },
     {
       "id": "cp-202612290730",
       "t_utc": "2026-12-29T07:34:03.210363+00:00",
@@ -3030,14 +3038,6 @@
       "kind": "checkpoint",
       "title": "Check-in: 5,297.09 CHF (+297.09 CHF)",
       "body": "Open (3/4): Lockheed Martin (+32.58 CHF), DAX Germany (+24.70 CHF), Brent Crude Oil (+1.07 CHF). Closed (4): +238.74 CHF realized. Free cash: 2,350.91 CHF."
-    },
-    {
-      "id": "cp-202612240300",
-      "t_utc": "2026-12-24T03:00:54.688537+00:00",
-      "t_cet": "24 Dec 04:00",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,300.28 CHF (+300.28 CHF)",
-      "body": "Open (3/4): Lockheed Martin (+32.58 CHF), DAX Germany (+24.70 CHF), Brent Crude Oil (+4.26 CHF). Closed (4): +238.74 CHF realized. Free cash: 2,350.91 CHF."
     },
     {
       "id": "ms-T02-time",
