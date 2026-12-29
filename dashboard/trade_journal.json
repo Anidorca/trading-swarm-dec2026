@@ -1,14 +1,14 @@
 {
-  "updated_utc": "2026-12-29T11:04:45.392209+00:00",
-  "updated_cet": "29 Dec 12:04",
-  "current_slot_utc": "2026-12-29T11:00:00+00:00",
-  "last_checkpoint_slot": "202612291100",
-  "last_processed_bar_ts": 1798541685,
+  "updated_utc": "2026-12-29T11:35:00.589635+00:00",
+  "updated_cet": "29 Dec 12:35",
+  "current_slot_utc": "2026-12-29T11:30:00+00:00",
+  "last_checkpoint_slot": "202612291130",
+  "last_processed_bar_ts": 1798543459,
   "round_counter": 7,
-  "live_equity_chf": 5251.76,
-  "live_pnl_chf": 251.76,
+  "live_equity_chf": 5264.83,
+  "live_pnl_chf": 264.83,
   "realized_pnl_chf": 317.96,
-  "unrealized_pnl_chf": -66.2,
+  "unrealized_pnl_chf": -53.13,
   "free_cash_chf": 1715.69,
   "peak_noted_chf": 5603.52,
   "low_noted_chf": 5000.0,
@@ -233,11 +233,11 @@
       "leverage": 5.0,
       "allocation_chf": 1063.59,
       "status": "OPEN",
-      "live_price": 26469.44,
+      "live_price": 26455.04,
       "active_stop_price": 26736.32,
       "fee_chf": 0.0,
-      "current_pnl_chf": -29.57,
-      "current_roe_pct": -2.78,
+      "current_pnl_chf": -26.67,
+      "current_roe_pct": -2.51,
       "max_pnl_chf": 1.09,
       "min_pnl_chf": -43.15,
       "final_pnl_chf": null,
@@ -293,11 +293,11 @@
       "leverage": 2.5,
       "allocation_chf": 1120.56,
       "status": "OPEN",
-      "live_price": 2.754,
+      "live_price": 2.764,
       "active_stop_price": 2.5484,
       "fee_chf": 0.0,
-      "current_pnl_chf": -1.02,
-      "current_roe_pct": -0.09,
+      "current_pnl_chf": 9.15,
+      "current_roe_pct": 0.82,
       "max_pnl_chf": 14.24,
       "min_pnl_chf": -4.07,
       "final_pnl_chf": null,
@@ -316,16 +316,16 @@
   },
   "next_week_lessons": {
     "what_works": [
-      "5/5 unanimous trades (6) are making +438.62 CHF, vs -186.86 CHF on split-vote trades (4) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
+      "5/5 unanimous trades (6) are making +438.62 CHF, vs -173.79 CHF on split-vote trades (4) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Natural Gas, Solana, Bitcoin avoided moves down to -13.6%."
+      "Council vetoes saved losses: skipping Natural Gas, Solana, Bitcoin avoided moves down to -13.2%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
-      "Skipped 11 idea(s) that went up anyway (biggest: Bittensor (TAO) +15.8%). Still better than chasing weak setups."
+      "Skipped 12 idea(s) that went up anyway (biggest: Bittensor (TAO) +16.3%). Still better than chasing weak setups."
     ],
     "rules_for_next_week": [
-      "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +438.62 CHF vs -186.86 CHF).",
+      "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +438.62 CHF vs -173.79 CHF).",
       "ACTIVE RULE \u2014 Gap-aware stops & breakeven protection: once any trade hits Optional Out (TP1), its stop moves to entry; stops fill realistically on gaps plus modeled paper fees.",
       "ACTIVE RULE \u2014 Continuous hunting: scans 30 liquid assets every 3h (Mon\u2013Fri 07:00\u201322:00 Zurich), requires active live exchange sessions, enforces 48h stop-out cooldown & holiday/weekend guards."
     ]
@@ -340,10 +340,10 @@
         "name": "Natural Gas",
         "ticker": "NG=F",
         "direction": "LONG",
-        "pnl_chf": -1.02,
-        "roe_pct": -0.09,
+        "pnl_chf": 9.15,
+        "roe_pct": 0.82,
         "status": "OPEN",
-        "status_label": "Behind",
+        "status_label": "Winning",
         "approve_count": 4,
         "pitched_by": [
           "Tariq Al-Mansoor",
@@ -358,7 +358,7 @@
         "no_councilors": [
           "Marcus"
         ],
-        "summary": "Marcus voted NO to warn us \u2014 result is -1.02 CHF, so that caution helped."
+        "summary": "Helena, Kenji, Sofia, Viktor voted YES (4/5) \u2014 result is +9.15 CHF; Marcus stayed cautious."
       },
       {
         "trade_id": "R5-01",
@@ -368,8 +368,8 @@
         "name": "DAX Germany",
         "ticker": "^GDAXI",
         "direction": "SHORT",
-        "pnl_chf": -29.57,
-        "roe_pct": -2.78,
+        "pnl_chf": -26.67,
+        "roe_pct": -2.51,
         "status": "OPEN",
         "status_label": "Behind",
         "approve_count": 4,
@@ -386,7 +386,7 @@
         "no_councilors": [
           "Sofia"
         ],
-        "summary": "Sofia voted NO to warn us \u2014 result is -29.57 CHF, so that caution helped."
+        "summary": "Sofia voted NO to warn us \u2014 result is -26.67 CHF, so that caution helped."
       },
       {
         "trade_id": "R6-01",
@@ -615,8 +615,8 @@
         "ticker": "NG=F",
         "direction": "LONG",
         "ref_price": 3.186,
-        "live_price": 2.754,
-        "pct_move": -13.56,
+        "live_price": 2.764,
+        "pct_move": -13.25,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
@@ -630,8 +630,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 59.41,
-        "pct_move": -9.39,
+        "live_price": 59.55,
+        "pct_move": -9.65,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -645,8 +645,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 48300.51,
-        "pct_move": -9.34,
+        "live_price": 48337.5,
+        "pct_move": -9.42,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -661,8 +661,8 @@
         "ticker": "SI=F",
         "direction": "SHORT",
         "ref_price": 41.88,
-        "live_price": 42.565,
-        "pct_move": -1.64,
+        "live_price": 42.58,
+        "pct_move": -1.67,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
@@ -676,8 +676,8 @@
         "ticker": "SI=F",
         "direction": "SHORT",
         "ref_price": 41.925,
-        "live_price": 42.565,
-        "pct_move": -1.53,
+        "live_price": 42.58,
+        "pct_move": -1.56,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
@@ -691,8 +691,8 @@
         "ticker": "SI=F",
         "direction": "SHORT",
         "ref_price": 42.0,
-        "live_price": 42.565,
-        "pct_move": -1.35,
+        "live_price": 42.58,
+        "pct_move": -1.38,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
@@ -706,8 +706,8 @@
         "ticker": "BZ=F",
         "direction": "SHORT",
         "ref_price": 87.78,
-        "live_price": 88.55,
-        "pct_move": -0.88,
+        "live_price": 88.41,
+        "pct_move": -0.72,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
         "pitched_by": [
@@ -736,8 +736,8 @@
         "ticker": "AUDJPY=X",
         "direction": "SHORT",
         "ref_price": 105.674,
-        "live_price": 106.032,
-        "pct_move": -0.34,
+        "live_price": 106.04,
+        "pct_move": -0.35,
         "verdict": "Flat",
         "approve_count": 4,
         "pitched_by": [
@@ -751,7 +751,7 @@
         "ticker": "AUDJPY=X",
         "direction": "SHORT",
         "ref_price": 105.761,
-        "live_price": 106.032,
+        "live_price": 106.04,
         "pct_move": -0.26,
         "verdict": "Flat",
         "approve_count": 4,
@@ -762,27 +762,12 @@
       },
       {
         "trade_id": "20261228-16",
-        "name": "WTI Crude Oil",
-        "ticker": "CL=F",
-        "direction": "SHORT",
-        "ref_price": 80.3,
-        "live_price": 80.5,
-        "pct_move": -0.25,
-        "verdict": "Flat",
-        "approve_count": 4,
-        "pitched_by": [
-          "Tariq Al-Mansoor",
-          "Captain Henrik Lindqvist"
-        ]
-      },
-      {
-        "trade_id": "20261228-16",
         "name": "AUD / JPY",
         "ticker": "AUDJPY=X",
         "direction": "SHORT",
         "ref_price": 105.79,
-        "live_price": 106.032,
-        "pct_move": -0.23,
+        "live_price": 106.04,
+        "pct_move": -0.24,
         "verdict": "Flat",
         "approve_count": 4,
         "pitched_by": [
@@ -791,18 +776,18 @@
         ]
       },
       {
-        "trade_id": "20261223-16",
-        "name": "DAX Germany",
-        "ticker": "^GDAXI",
-        "direction": "LONG",
-        "ref_price": 26392.88,
-        "live_price": 26469.44,
-        "pct_move": 0.29,
+        "trade_id": "20261228-19",
+        "name": "20Y Treasury ETF",
+        "ticker": "TLT",
+        "direction": "SHORT",
+        "ref_price": 79.5,
+        "live_price": 79.67,
+        "pct_move": -0.21,
         "verdict": "Flat",
         "approve_count": 4,
         "pitched_by": [
           "Dr. Eleanor Sterling",
-          "Lorenzo Conti"
+          "Haruto Sato"
         ]
       },
       {
@@ -821,13 +806,28 @@
         ]
       },
       {
+        "trade_id": "20261224-16",
+        "name": "WTI Crude Oil",
+        "ticker": "CL=F",
+        "direction": "SHORT",
+        "ref_price": 80.62,
+        "live_price": 80.23,
+        "pct_move": 0.48,
+        "verdict": "Missed Gain",
+        "approve_count": 3,
+        "pitched_by": [
+          "Tariq Al-Mansoor",
+          "Captain Henrik Lindqvist"
+        ]
+      },
+      {
         "trade_id": "20261224-19",
         "name": "Bitcoin",
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 49256.82,
-        "live_price": 48300.51,
-        "pct_move": 1.94,
+        "live_price": 48337.5,
+        "pct_move": 1.87,
         "verdict": "Missed Gain",
         "approve_count": 2,
         "pitched_by": [
@@ -841,8 +841,8 @@
         "ticker": "CL=F",
         "direction": "LONG",
         "ref_price": 78.75,
-        "live_price": 80.5,
-        "pct_move": 2.22,
+        "live_price": 80.23,
+        "pct_move": 1.88,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -856,8 +856,8 @@
         "ticker": "AUDJPY=X",
         "direction": "LONG",
         "ref_price": 103.708,
-        "live_price": 106.032,
-        "pct_move": 2.24,
+        "live_price": 106.04,
+        "pct_move": 2.25,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -914,8 +914,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 48300.51,
-        "pct_move": 9.34,
+        "live_price": 48337.5,
+        "pct_move": 9.42,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -928,8 +928,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1548.29,
-        "pct_move": 13.45,
+        "live_price": 1550.55,
+        "pct_move": 13.61,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -957,8 +957,8 @@
         "ticker": "TAOUSDT",
         "direction": "LONG",
         "ref_price": 150.9,
-        "live_price": 174.7,
-        "pct_move": 15.77,
+        "live_price": 175.5,
+        "pct_move": 16.3,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -982,8 +982,8 @@
           "R6-01",
           "R7-01"
         ],
-        "active_yes_green": 6,
-        "active_yes_red": 4,
+        "active_yes_green": 7,
+        "active_yes_red": 3,
         "helpful_skips": 0
       },
       {
@@ -1001,7 +1001,7 @@
         ],
         "active_yes_green": 6,
         "active_yes_red": 2,
-        "helpful_skips": 2
+        "helpful_skips": 1
       },
       {
         "council_id": "C03",
@@ -1018,8 +1018,8 @@
           "R6-01",
           "R7-01"
         ],
-        "active_yes_green": 6,
-        "active_yes_red": 4,
+        "active_yes_green": 7,
+        "active_yes_red": 3,
         "helpful_skips": 0
       },
       {
@@ -1036,8 +1036,8 @@
           "R6-01",
           "R7-01"
         ],
-        "active_yes_green": 6,
-        "active_yes_red": 3,
+        "active_yes_green": 7,
+        "active_yes_red": 2,
         "helpful_skips": 1
       },
       {
@@ -1054,13 +1054,21 @@
           "R6-01",
           "R7-01"
         ],
-        "active_yes_green": 5,
-        "active_yes_red": 4,
+        "active_yes_green": 6,
+        "active_yes_red": 3,
         "helpful_skips": 0
       }
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612291130",
+      "t_utc": "2026-12-29T11:35:00.589635+00:00",
+      "t_cet": "29 Dec 12:35",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,264.83 CHF (+264.83 CHF)",
+      "body": "Open (3/4): Natural Gas (+9.15 CHF), DAX Germany (-26.67 CHF), Lockheed Martin (-35.61 CHF). Closed (7): +317.96 CHF realized. Free cash: 1,715.69 CHF."
+    },
     {
       "id": "cp-202612291100",
       "t_utc": "2026-12-29T11:04:45.392209+00:00",
@@ -3100,14 +3108,6 @@
       "kind": "checkpoint",
       "title": "Check-in: 5,319.45 CHF (+319.45 CHF)",
       "body": "Open (3/4): Lockheed Martin (+32.58 CHF), DAX Germany (+24.70 CHF), Brent Crude Oil (+23.43 CHF). Closed (4): +238.74 CHF realized. Free cash: 2,350.91 CHF."
-    },
-    {
-      "id": "cp-202612240630",
-      "t_utc": "2026-12-24T06:31:34.220431+00:00",
-      "t_cet": "24 Dec 07:31",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,334.36 CHF (+334.36 CHF)",
-      "body": "Open (3/4): Brent Crude Oil (+38.34 CHF), Lockheed Martin (+32.58 CHF), DAX Germany (+24.70 CHF). Closed (4): +238.74 CHF realized. Free cash: 2,350.91 CHF."
     },
     {
       "id": "ms-T02-time",
