@@ -1,14 +1,14 @@
 {
-  "updated_utc": "2026-12-29T19:31:39.620540+00:00",
-  "updated_cet": "29 Dec 20:31",
-  "current_slot_utc": "2026-12-29T19:30:00+00:00",
-  "last_checkpoint_slot": "202612291930",
-  "last_processed_bar_ts": 1798572687,
+  "updated_utc": "2026-12-29T20:01:42.283309+00:00",
+  "updated_cet": "29 Dec 21:01",
+  "current_slot_utc": "2026-12-29T20:00:00+00:00",
+  "last_checkpoint_slot": "202612292000",
+  "last_processed_bar_ts": 1798574487,
   "round_counter": 8,
-  "live_equity_chf": 5296.25,
-  "live_pnl_chf": 296.25,
+  "live_equity_chf": 5296.27,
+  "live_pnl_chf": 296.27,
   "realized_pnl_chf": 317.96,
-  "unrealized_pnl_chf": -21.71,
+  "unrealized_pnl_chf": -21.69,
   "free_cash_chf": 391.76,
   "peak_noted_chf": 5603.52,
   "low_noted_chf": 5000.0,
@@ -263,11 +263,11 @@
       "leverage": 4.0,
       "allocation_chf": 1418.12,
       "status": "OPEN",
-      "live_price": 626.325,
+      "live_price": 627.32,
       "active_stop_price": 612.11,
       "fee_chf": 0.0,
-      "current_pnl_chf": -11.07,
-      "current_roe_pct": -0.78,
+      "current_pnl_chf": -2.08,
+      "current_roe_pct": -0.15,
       "max_pnl_chf": 22.15,
       "min_pnl_chf": -66.8,
       "final_pnl_chf": null,
@@ -293,11 +293,11 @@
       "leverage": 2.5,
       "allocation_chf": 1120.56,
       "status": "OPEN",
-      "live_price": 2.768,
+      "live_price": 2.759,
       "active_stop_price": 2.5484,
       "fee_chf": 0.0,
-      "current_pnl_chf": 13.22,
-      "current_roe_pct": 1.18,
+      "current_pnl_chf": 4.07,
+      "current_roe_pct": 0.36,
       "max_pnl_chf": 52.88,
       "min_pnl_chf": -18.3,
       "final_pnl_chf": null,
@@ -323,12 +323,12 @@
       "leverage": 5.0,
       "allocation_chf": 1323.93,
       "status": "OPEN",
-      "live_price": 3555.4,
+      "live_price": 3555.3,
       "active_stop_price": 3675.06,
       "fee_chf": 0.0,
-      "current_pnl_chf": 10.6,
-      "current_roe_pct": 0.8,
-      "max_pnl_chf": 12.64,
+      "current_pnl_chf": 10.78,
+      "current_roe_pct": 0.81,
+      "max_pnl_chf": 20.26,
       "min_pnl_chf": -8.55,
       "final_pnl_chf": null,
       "exit_price": null,
@@ -346,22 +346,49 @@
   },
   "next_week_lessons": {
     "what_works": [
-      "5/5 unanimous trades (7) are making +473.76 CHF, vs -177.51 CHF on split-vote trades (4) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
+      "5/5 unanimous trades (7) are making +482.93 CHF, vs -186.66 CHF on split-vote trades (4) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Solana, Bitcoin, Silver avoided moves down to -8.3%."
+      "Council vetoes saved losses: skipping Solana, Bitcoin, Silver avoided moves down to -8.5%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
       "Skipped 12 idea(s) that went up anyway (biggest: Bittensor (TAO) +15.0%). Still better than chasing weak setups."
     ],
     "rules_for_next_week": [
-      "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +473.76 CHF vs -177.51 CHF).",
+      "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +482.93 CHF vs -186.66 CHF).",
       "ACTIVE RULE \u2014 Gap-aware stops & breakeven protection: once any trade hits Optional Out (TP1), its stop moves to entry; stops fill realistically on gaps plus modeled paper fees.",
       "ACTIVE RULE \u2014 Continuous hunting: scans 30 liquid assets every 3h (Mon\u2013Fri 07:00\u201322:00 Zurich), requires active live exchange sessions, enforces 48h stop-out cooldown & holiday/weekend guards."
     ]
   },
   "scorecard": {
     "active_calls": [
+      {
+        "trade_id": "R8-01",
+        "round_id": 8,
+        "round_label": "Round 8 (29 Dec)",
+        "is_open": true,
+        "name": "Gold",
+        "ticker": "GC=F",
+        "direction": "SHORT",
+        "pnl_chf": 10.78,
+        "roe_pct": 0.81,
+        "status": "OPEN",
+        "status_label": "Winning",
+        "approve_count": 5,
+        "pitched_by": [
+          "Heinrich von Berg",
+          "Maya Deshmukh"
+        ],
+        "yes_councilors": [
+          "Helena",
+          "Marcus",
+          "Kenji",
+          "Sofia",
+          "Viktor"
+        ],
+        "no_councilors": [],
+        "summary": "All 5 Councilors approved (Round 8 (29 Dec)) \u2014 currently +10.78 CHF."
+      },
       {
         "trade_id": "R7-01",
         "round_id": 7,
@@ -370,8 +397,8 @@
         "name": "Natural Gas",
         "ticker": "NG=F",
         "direction": "LONG",
-        "pnl_chf": 13.22,
-        "roe_pct": 1.18,
+        "pnl_chf": 4.07,
+        "roe_pct": 0.36,
         "status": "OPEN",
         "status_label": "Winning",
         "approve_count": 4,
@@ -388,34 +415,7 @@
         "no_councilors": [
           "Marcus"
         ],
-        "summary": "Helena, Kenji, Sofia, Viktor voted YES (4/5) \u2014 result is +13.22 CHF; Marcus stayed cautious."
-      },
-      {
-        "trade_id": "R8-01",
-        "round_id": 8,
-        "round_label": "Round 8 (29 Dec)",
-        "is_open": true,
-        "name": "Gold",
-        "ticker": "GC=F",
-        "direction": "SHORT",
-        "pnl_chf": 10.6,
-        "roe_pct": 0.8,
-        "status": "OPEN",
-        "status_label": "Winning",
-        "approve_count": 5,
-        "pitched_by": [
-          "Heinrich von Berg",
-          "Maya Deshmukh"
-        ],
-        "yes_councilors": [
-          "Helena",
-          "Marcus",
-          "Kenji",
-          "Sofia",
-          "Viktor"
-        ],
-        "no_councilors": [],
-        "summary": "All 5 Councilors approved (Round 8 (29 Dec)) \u2014 currently +10.60 CHF."
+        "summary": "Helena, Kenji, Sofia, Viktor voted YES (4/5) \u2014 result is +4.07 CHF; Marcus stayed cautious."
       },
       {
         "trade_id": "R6-01",
@@ -425,8 +425,8 @@
         "name": "Lockheed Martin",
         "ticker": "LMT",
         "direction": "LONG",
-        "pnl_chf": -11.07,
-        "roe_pct": -0.78,
+        "pnl_chf": -2.08,
+        "roe_pct": -0.15,
         "status": "OPEN",
         "status_label": "Behind",
         "approve_count": 5,
@@ -442,7 +442,7 @@
           "Viktor"
         ],
         "no_councilors": [],
-        "summary": "All 5 Councilors approved (Round 6 (28 Dec)) \u2014 currently -11.07 CHF."
+        "summary": "All 5 Councilors approved (Round 6 (28 Dec)) \u2014 currently -2.08 CHF."
       },
       {
         "trade_id": "R5-01",
@@ -672,8 +672,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 58.8,
-        "pct_move": -8.27,
+        "live_price": 58.93,
+        "pct_move": -8.51,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -687,8 +687,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 47817.47,
-        "pct_move": -8.24,
+        "live_price": 47852.54,
+        "pct_move": -8.32,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -703,8 +703,8 @@
         "ticker": "SI=F",
         "direction": "LONG",
         "ref_price": 42.665,
-        "live_price": 41.275,
-        "pct_move": -3.26,
+        "live_price": 41.285,
+        "pct_move": -3.23,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -718,8 +718,8 @@
         "ticker": "NG=F",
         "direction": "LONG",
         "ref_price": 2.78,
-        "live_price": 2.768,
-        "pct_move": -0.43,
+        "live_price": 2.759,
+        "pct_move": -0.76,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 3,
         "pitched_by": [
@@ -733,8 +733,8 @@
         "ticker": "EURUSD=X",
         "direction": "LONG",
         "ref_price": 1.0675,
-        "live_price": 1.0629,
-        "pct_move": -0.43,
+        "live_price": 1.0627,
+        "pct_move": -0.45,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -748,8 +748,8 @@
         "ticker": "LMT",
         "direction": "LONG",
         "ref_price": 628.36,
-        "live_price": 626.325,
-        "pct_move": -0.32,
+        "live_price": 627.32,
+        "pct_move": -0.17,
         "verdict": "Flat",
         "approve_count": 4,
         "pitched_by": [
@@ -778,7 +778,22 @@
         "ticker": "USDJPY=X",
         "direction": "SHORT",
         "ref_price": 162.663,
-        "live_price": 162.711,
+        "live_price": 162.739,
+        "pct_move": -0.05,
+        "verdict": "Flat",
+        "approve_count": 4,
+        "pitched_by": [
+          "Kenzo Watanabe",
+          "Camille Laurent"
+        ]
+      },
+      {
+        "trade_id": "20261229-19",
+        "name": "USD / JPY",
+        "ticker": "USDJPY=X",
+        "direction": "SHORT",
+        "ref_price": 162.689,
+        "live_price": 162.739,
         "pct_move": -0.03,
         "verdict": "Flat",
         "approve_count": 4,
@@ -793,8 +808,8 @@
         "ticker": "TLT",
         "direction": "SHORT",
         "ref_price": 79.38,
-        "live_price": 79.395,
-        "pct_move": -0.02,
+        "live_price": 79.4,
+        "pct_move": -0.03,
         "verdict": "Flat",
         "approve_count": 4,
         "pitched_by": [
@@ -803,28 +818,13 @@
         ]
       },
       {
-        "trade_id": "20261229-19",
-        "name": "USD / JPY",
-        "ticker": "USDJPY=X",
-        "direction": "SHORT",
-        "ref_price": 162.689,
-        "live_price": 162.711,
-        "pct_move": -0.01,
-        "verdict": "Flat",
-        "approve_count": 4,
-        "pitched_by": [
-          "Kenzo Watanabe",
-          "Camille Laurent"
-        ]
-      },
-      {
         "trade_id": "20261229-16",
         "name": "USD / JPY",
         "ticker": "USDJPY=X",
         "direction": "SHORT",
         "ref_price": 162.699,
-        "live_price": 162.711,
-        "pct_move": -0.01,
+        "live_price": 162.739,
+        "pct_move": -0.02,
         "verdict": "Flat",
         "approve_count": 4,
         "pitched_by": [
@@ -838,8 +838,8 @@
         "ticker": "CL=F",
         "direction": "SHORT",
         "ref_price": 79.3,
-        "live_price": 78.82,
-        "pct_move": 0.61,
+        "live_price": 78.87,
+        "pct_move": 0.54,
         "verdict": "Missed Gain",
         "approve_count": 4,
         "pitched_by": [
@@ -853,37 +853,8 @@
         "ticker": "SI=F",
         "direction": "SHORT",
         "ref_price": 41.88,
-        "live_price": 41.275,
-        "pct_move": 1.44,
-        "verdict": "Missed Gain",
-        "approve_count": 4,
-        "pitched_by": [
-          "Heinrich von Berg",
-          "Maya Deshmukh"
-        ]
-      },
-      {
-        "trade_id": "T17",
-        "name": "AUD / JPY",
-        "ticker": "AUDJPY=X",
-        "direction": "LONG",
-        "ref_price": 103.708,
-        "live_price": 105.693,
-        "pct_move": 1.91,
-        "verdict": "Missed Gain",
-        "approve_count": 1,
-        "pitched_by": [
-          "Callum Fraser"
-        ]
-      },
-      {
-        "trade_id": "20261229-16",
-        "name": "Silver",
-        "ticker": "SI=F",
-        "direction": "SHORT",
-        "ref_price": 42.105,
-        "live_price": 41.275,
-        "pct_move": 1.97,
+        "live_price": 41.285,
+        "pct_move": 1.42,
         "verdict": "Missed Gain",
         "approve_count": 4,
         "pitched_by": [
@@ -897,8 +868,8 @@
         "ticker": "CL=F",
         "direction": "SHORT",
         "ref_price": 80.4,
-        "live_price": 78.82,
-        "pct_move": 1.97,
+        "live_price": 78.87,
+        "pct_move": 1.9,
         "verdict": "Missed Gain",
         "approve_count": 3,
         "pitched_by": [
@@ -907,13 +878,42 @@
         ]
       },
       {
+        "trade_id": "T17",
+        "name": "AUD / JPY",
+        "ticker": "AUDJPY=X",
+        "direction": "LONG",
+        "ref_price": 103.708,
+        "live_price": 105.698,
+        "pct_move": 1.92,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Callum Fraser"
+        ]
+      },
+      {
+        "trade_id": "20261229-16",
+        "name": "Silver",
+        "ticker": "SI=F",
+        "direction": "SHORT",
+        "ref_price": 42.105,
+        "live_price": 41.285,
+        "pct_move": 1.95,
+        "verdict": "Missed Gain",
+        "approve_count": 4,
+        "pitched_by": [
+          "Heinrich von Berg",
+          "Maya Deshmukh"
+        ]
+      },
+      {
         "trade_id": "T22",
         "name": "Semis ETF (SMH)",
         "ticker": "SMH",
         "direction": "LONG",
         "ref_price": 432.29,
-        "live_price": 443.1999,
-        "pct_move": 2.52,
+        "live_price": 443.385,
+        "pct_move": 2.57,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -926,8 +926,8 @@
         "ticker": "TLT",
         "direction": "SHORT",
         "ref_price": 81.64,
-        "live_price": 79.395,
-        "pct_move": 2.75,
+        "live_price": 79.4,
+        "pct_move": 2.74,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -941,8 +941,8 @@
         "ticker": "^GSPC",
         "direction": "LONG",
         "ref_price": 6893.46,
-        "live_price": 7382.99,
-        "pct_move": 7.1,
+        "live_price": 7388.67,
+        "pct_move": 7.18,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -956,8 +956,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 47817.47,
-        "pct_move": 8.24,
+        "live_price": 47852.54,
+        "pct_move": 8.32,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -970,8 +970,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1528.87,
-        "pct_move": 12.03,
+        "live_price": 1530.28,
+        "pct_move": 12.13,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -984,8 +984,8 @@
         "ticker": "NVDA",
         "direction": "LONG",
         "ref_price": 123.28,
-        "live_price": 139.645,
-        "pct_move": 13.27,
+        "live_price": 139.775,
+        "pct_move": 13.38,
         "verdict": "Missed Gain",
         "approve_count": 2,
         "pitched_by": [
@@ -999,8 +999,8 @@
         "ticker": "TAOUSDT",
         "direction": "LONG",
         "ref_price": 150.9,
-        "live_price": 173.5,
-        "pct_move": 14.98,
+        "live_price": 173.6,
+        "pct_move": 15.04,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -1108,6 +1108,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612292000",
+      "t_utc": "2026-12-29T20:01:42.283309+00:00",
+      "t_cet": "29 Dec 21:01",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,296.27 CHF (+296.27 CHF)",
+      "body": "Open (4/4): Gold (+10.78 CHF), Natural Gas (+4.07 CHF), Lockheed Martin (-2.08 CHF), DAX Germany (-34.46 CHF). Closed (7): +317.96 CHF realized. Free cash: 391.76 CHF."
+    },
     {
       "id": "cp-202612291930",
       "t_utc": "2026-12-29T19:31:39.620540+00:00",
@@ -3155,14 +3163,6 @@
       "kind": "checkpoint",
       "title": "Check-in: 5,329.89 CHF (+329.89 CHF)",
       "body": "Open (3/4): Lockheed Martin (+47.81 CHF), DAX Germany (+24.70 CHF), Brent Crude Oil (+18.64 CHF). Closed (4): +238.74 CHF realized. Free cash: 2,350.91 CHF."
-    },
-    {
-      "id": "cp-202612241500",
-      "t_utc": "2026-12-24T15:03:30.498579+00:00",
-      "t_cet": "24 Dec 16:03",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,323.64 CHF (+323.64 CHF)",
-      "body": "Open (3/4): Lockheed Martin (+36.24 CHF), DAX Germany (+24.70 CHF), Brent Crude Oil (+23.96 CHF). Closed (4): +238.74 CHF realized. Free cash: 2,350.91 CHF."
     },
     {
       "id": "ms-T02-time",
