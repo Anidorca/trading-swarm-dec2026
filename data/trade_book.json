@@ -12,9 +12,9 @@
   "market_hours_window": "Mon\u2013Fri 07:00\u201322:00 Zurich",
   "round_counter": 8,
   "fx_chf_usd": 1.1536,
-  "last_scan_slot": "20261230-10",
-  "last_scan_utc": "2026-12-30T09:04:34.960404+00:00",
-  "last_scan_cet": "30 Dec 10:04",
+  "last_scan_slot": "20261230-13",
+  "last_scan_utc": "2026-12-30T12:05:27.139553+00:00",
+  "last_scan_cet": "30 Dec 13:05",
   "trades": [
     {
       "trade_id": "T01",
@@ -1351,7 +1351,7 @@
       "trade_id": "R5-01",
       "round_id": 5,
       "round_label": "Round 5 (28 Dec)",
-      "status": "OPEN",
+      "status": "CLOSED_TIME",
       "ticker": "^GDAXI",
       "name": "DAX Germany",
       "display_name": "DAX Germany (^GDAXI)",
@@ -1360,7 +1360,7 @@
       "source": "yahoo",
       "session": "EU_EQ",
       "fee_bps": 5.0,
-      "fee_chf": 0.0,
+      "fee_chf": 2.66,
       "direction": "SHORT",
       "instrument": "DAX Germany Virtual 5.0x Paper Position",
       "title": "DAX Germany Connors Overbought Fade",
@@ -1380,11 +1380,11 @@
       "duration_hours": 48.0,
       "duration_label": "2d 0h (48.0h)",
       "entry_price": 26323.05,
-      "live_price": 26571.96,
+      "live_price": 26579.86,
       "stop_loss_price": 26736.32,
       "active_stop_price": 26736.32,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798629604,
+      "last_bar_ts": 1798631426,
       "liquidation_price": 31061.2,
       "tp1_price": 25807.12,
       "tp2_price": 25351.73,
@@ -1490,12 +1490,12 @@
         "Sized at 80% conviction weight for 4/5 Council vote.",
         "Auto breakeven stop enabled after Optional Out (TP1) hit so green trades stay protected."
       ],
-      "current_pnl_chf": -50.29,
-      "current_roe_pct": -4.73,
+      "current_pnl_chf": -54.54,
+      "current_roe_pct": -5.13,
       "max_pnl_chf": 1.09,
       "min_pnl_chf": -65.79,
-      "final_pnl_chf": null,
-      "exit_price": null,
+      "final_pnl_chf": -54.54,
+      "exit_price": 26579.86,
       "tp1_hit_cet": null,
       "tp1_hit_utc": null,
       "tp2_hit_cet": null,
@@ -1503,8 +1503,8 @@
       "tp3_hit_cet": null,
       "tp3_hit_utc": null,
       "stopped_out_cet": null,
-      "closed_cet": null,
-      "closed_utc": null
+      "closed_cet": "30 Dec 13:05",
+      "closed_utc": "2026-12-30T12:05:27.139553+00:00"
     },
     {
       "trade_id": "R6-01",
@@ -1698,7 +1698,7 @@
       "duration_hours": 48.0,
       "duration_label": "2d 0h (48.0h)",
       "entry_price": 2.755,
-      "live_price": 2.743,
+      "live_price": 2.738,
       "stop_loss_price": 2.5484,
       "active_stop_price": 2.5484,
       "breakeven_stop_enabled": true,
@@ -1808,8 +1808,8 @@
         "Sized at 80% conviction weight for 4/5 Council vote.",
         "Auto breakeven stop enabled after Optional Out (TP1) hit so green trades stay protected."
       ],
-      "current_pnl_chf": -12.2,
-      "current_roe_pct": -1.09,
+      "current_pnl_chf": -17.29,
+      "current_roe_pct": -1.54,
       "max_pnl_chf": 53.89,
       "min_pnl_chf": -66.09,
       "final_pnl_chf": null,
@@ -1857,11 +1857,11 @@
       "duration_hours": 46.0,
       "duration_label": "1d 22h (46.0h)",
       "entry_price": 3561.1,
-      "live_price": 3553.3,
+      "live_price": 3548.4,
       "stop_loss_price": 3675.06,
       "active_stop_price": 3675.06,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798629902,
+      "last_bar_ts": 1798631716,
       "liquidation_price": 4202.1,
       "tp1_price": 3418.66,
       "tp2_price": 3293.31,
@@ -1967,8 +1967,8 @@
         "Sized at 100% conviction weight for 5/5 Council vote.",
         "Auto breakeven stop enabled after Optional Out (TP1) hit so green trades stay protected."
       ],
-      "current_pnl_chf": 14.5,
-      "current_roe_pct": 1.1,
+      "current_pnl_chf": 23.61,
+      "current_roe_pct": 1.78,
       "max_pnl_chf": 36.81,
       "min_pnl_chf": -40.71,
       "final_pnl_chf": null,
@@ -1985,6 +1985,296 @@
     }
   ],
   "recent_rejected": [
+    {
+      "scan_slot": "20261230-13",
+      "scanned_cet": "30 Dec 13:05",
+      "ticker": "NG=F",
+      "name": "Natural Gas",
+      "direction": "LONG",
+      "playbook": "Connors Oversold Reversal",
+      "entry_price_at_review": 2.746,
+      "approve_count": 3,
+      "avg_council_score": 6.32,
+      "supporting_agent_ids": [
+        "A01",
+        "A02"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "REJECT",
+          "score": 2.0,
+          "critique": "Already holding an open position in NG=F."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "REJECT",
+          "score": 4.5,
+          "critique": "Daily ATR (9.0%) is too jumpy for clean stop execution."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "APPROVE",
+          "score": 8.6,
+          "critique": "Connors Oversold Reversal confirmed by RSI2=10, RSI14=31, Z=-2.61\u03c3."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "APPROVE",
+          "score": 8.7,
+          "critique": "Strong convexity: +44.0% TP2 ROE (+65.6% TP3) with aligned 3h flow (+0.51%)."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.8,
+          "critique": "Not crowded (5d move -23.3%, RSI14=31) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C01 (REJECT): Already holding an open position in NG=F.; C02 (REJECT): Daily ATR (9.0%) is too jumpy for clean stop execution."
+    },
+    {
+      "scan_slot": "20261230-13",
+      "scanned_cet": "30 Dec 13:05",
+      "ticker": "^GDAXI",
+      "name": "DAX Germany",
+      "direction": "SHORT",
+      "playbook": "Connors Overbought Fade",
+      "entry_price_at_review": 26579.86,
+      "approve_count": 4,
+      "avg_council_score": 7.48,
+      "supporting_agent_ids": [
+        "A06",
+        "A07"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Clean diversifier in EQUITY_INDEX (0/1 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "APPROVE",
+          "score": 8.6,
+          "critique": "Stable vol regime (0.80x), stop (1.51%) sits 11.92x inside liquidation."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Connors Overbought Fade confirmed by RSI2=99, RSI14=64, Z=+1.80\u03c3."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "REJECT",
+          "score": 4.6,
+          "critique": "TP2 upside (+17.8% ROE) is below 18% asymmetry target."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.8,
+          "critique": "Not crowded (5d move +3.1%, RSI14=64) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C04 (REJECT): TP2 upside (+17.8% ROE) is below 18% asymmetry target."
+    },
+    {
+      "scan_slot": "20261230-13",
+      "scanned_cet": "30 Dec 13:05",
+      "ticker": "TAOUSDT",
+      "name": "Bittensor (TAO)",
+      "direction": "SHORT",
+      "playbook": "Trend & 1h Momentum Short",
+      "entry_price_at_review": 154.7,
+      "approve_count": 3,
+      "avg_council_score": 6.84,
+      "supporting_agent_ids": [
+        "A21",
+        "A22"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 7.8,
+          "critique": "Clean diversifier in CRYPTO (0/1 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "REJECT",
+          "score": 4.8,
+          "critique": "Stop-loss drawdown (-19.0% ROE) is too wide for gap/crypto risk."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "APPROVE",
+          "score": 8.1,
+          "critique": "Trend & 1h Momentum Short confirmed by RSI2=4, RSI14=40, Z=-0.71\u03c3."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "APPROVE",
+          "score": 9.1,
+          "critique": "Strong convexity: +44.6% TP2 ROE (+66.5% TP3) with aligned 3h flow (-3.73%)."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "REJECT",
+          "score": 4.4,
+          "critique": "Crowded chase: already moved -11.0% in 5 days; wait for a pullback."
+        }
+      ],
+      "rejection_summary": "C02 (REJECT): Stop-loss drawdown (-19.0% ROE) is too wide for gap/crypto risk.; C05 (REJECT): Crowded chase: already moved -11.0% in 5 days; wait for a pullback."
+    },
+    {
+      "scan_slot": "20261230-13",
+      "scanned_cet": "30 Dec 13:05",
+      "ticker": "GC=F",
+      "name": "Gold",
+      "direction": "SHORT",
+      "playbook": "20-Day Breakdown Short",
+      "entry_price_at_review": 3548.4,
+      "approve_count": 3,
+      "avg_council_score": 6.04,
+      "supporting_agent_ids": [
+        "A16",
+        "A17"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "REJECT",
+          "score": 2.0,
+          "critique": "Already holding an open position in GC=F."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "REJECT",
+          "score": 4.2,
+          "critique": "Volatility elevated at 2.85x 20d norm \u2014 high whipsaw/gap-stop risk."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "APPROVE",
+          "score": 7.6,
+          "critique": "20-Day Breakdown Short confirmed by RSI2=9, RSI14=37, Z=-1.82\u03c3."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "APPROVE",
+          "score": 9.1,
+          "critique": "Strong convexity: +49.4% TP2 ROE (+73.5% TP3) with aligned 3h flow (-0.32%)."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.3,
+          "critique": "Not crowded (5d move -1.6%, RSI14=37) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C01 (REJECT): Already holding an open position in GC=F.; C02 (REJECT): Volatility elevated at 2.85x 20d norm \u2014 high whipsaw/gap-stop risk."
+    },
+    {
+      "scan_slot": "20261230-13",
+      "scanned_cet": "30 Dec 13:05",
+      "ticker": "HG=F",
+      "name": "Copper",
+      "direction": "SHORT",
+      "playbook": "Downtrend Bounce Short",
+      "entry_price_at_review": 5.5085,
+      "approve_count": 2,
+      "avg_council_score": 6.0,
+      "supporting_agent_ids": [
+        "A16",
+        "A17"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "REJECT",
+          "score": 3.5,
+          "critique": "METALS cluster is full (1/1 open); refusing correlated double-stack."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "APPROVE",
+          "score": 8.6,
+          "critique": "Stable vol regime (0.68x), stop (2.0%) sits 11.25x inside liquidation."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "REJECT",
+          "score": 5.4,
+          "critique": "Quant factor score (7.24/10) is below 7.6/10 conviction threshold."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "REJECT",
+          "score": 5.2,
+          "critique": "Hourly EMA trend (+0.31%) disagrees with SHORT momentum entry."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.3,
+          "critique": "Not crowded (5d move +2.2%, RSI14=49) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C01 (REJECT): METALS cluster is full (1/1 open); refusing correlated double-stack.; C03 (REJECT): Quant factor score (7.24/10) is below 7.6/10 conviction threshold.; C04 (REJECT): Hourly EMA trend (+0.31%) disagrees with SHORT momentum entry."
+    },
     {
       "scan_slot": "20261229-19",
       "scanned_cet": "29 Dec 19:01",
@@ -3086,299 +3376,22 @@
         }
       ],
       "rejection_summary": "C04 (REJECT): TP2 upside (+14.6% ROE) is below 18% asymmetry target."
-    },
-    {
-      "scan_slot": "20261228-19",
-      "scanned_cet": "28 Dec 19:05",
-      "ticker": "NG=F",
-      "name": "Natural Gas",
-      "direction": "LONG",
-      "playbook": "Connors Oversold Reversal",
-      "entry_price_at_review": 2.757,
-      "approve_count": 3,
-      "avg_council_score": 6.9,
-      "supporting_agent_ids": [
-        "A01",
-        "A02"
-      ],
-      "council_votes": [
-        {
-          "council_id": "C01",
-          "name": "Dr. Helena Vance-Keller",
-          "model": "claude-fable-5-2",
-          "vote": "APPROVE",
-          "score": 8.2,
-          "critique": "Clean diversifier in ENERGY (0/1 open) with defined hard stop."
-        },
-        {
-          "council_id": "C02",
-          "name": "Marcus 'Iron-Tape' Thorne",
-          "model": "gpt-6.3-astra",
-          "vote": "REJECT",
-          "score": 4.5,
-          "critique": "Daily ATR (8.7%) is too jumpy for clean stop execution."
-        },
-        {
-          "council_id": "C03",
-          "name": "Dr. Kenji Takahashi",
-          "model": "gemini-4-neon",
-          "vote": "APPROVE",
-          "score": 9.0,
-          "critique": "Connors Oversold Reversal confirmed by RSI2=1, RSI14=30, Z=-3.22\u03c3."
-        },
-        {
-          "council_id": "C04",
-          "name": "Sofia Delgado-Reyes",
-          "model": "claude-opus-5-5",
-          "vote": "REJECT",
-          "score": 5.0,
-          "critique": "3h intraday impulse (+0.04%) is too weak for LONG entry."
-        },
-        {
-          "council_id": "C05",
-          "name": "Viktor Novak",
-          "model": "gpt-6.2-astra",
-          "vote": "APPROVE",
-          "score": 7.8,
-          "critique": "Not crowded (5d move -22.8%, RSI14=30) and passes cooldown/session guards."
-        }
-      ],
-      "rejection_summary": "C02 (REJECT): Daily ATR (8.7%) is too jumpy for clean stop execution.; C04 (REJECT): 3h intraday impulse (+0.04%) is too weak for LONG entry."
-    },
-    {
-      "scan_slot": "20261228-19",
-      "scanned_cet": "28 Dec 19:05",
-      "ticker": "TLT",
-      "name": "20Y Treasury ETF",
-      "direction": "SHORT",
-      "playbook": "20-Day Breakdown Short",
-      "entry_price_at_review": 79.5,
-      "approve_count": 4,
-      "avg_council_score": 7.32,
-      "supporting_agent_ids": [
-        "A06",
-        "A08"
-      ],
-      "council_votes": [
-        {
-          "council_id": "C01",
-          "name": "Dr. Helena Vance-Keller",
-          "model": "claude-fable-5-2",
-          "vote": "APPROVE",
-          "score": 8.2,
-          "critique": "Clean diversifier in RATES (0/1 open) with defined hard stop."
-        },
-        {
-          "council_id": "C02",
-          "name": "Marcus 'Iron-Tape' Thorne",
-          "model": "gpt-6.3-astra",
-          "vote": "APPROVE",
-          "score": 8.6,
-          "critique": "Stable vol regime (0.58x), stop (1.0%) sits 18.0x inside liquidation."
-        },
-        {
-          "council_id": "C03",
-          "name": "Dr. Kenji Takahashi",
-          "model": "gemini-4-neon",
-          "vote": "APPROVE",
-          "score": 7.9,
-          "critique": "20-Day Breakdown Short confirmed by RSI2=1, RSI14=39, Z=-1.31\u03c3."
-        },
-        {
-          "council_id": "C04",
-          "name": "Sofia Delgado-Reyes",
-          "model": "claude-opus-5-5",
-          "vote": "REJECT",
-          "score": 4.6,
-          "critique": "TP2 upside (+11.8% ROE) is below 18% asymmetry target."
-        },
-        {
-          "council_id": "C05",
-          "name": "Viktor Novak",
-          "model": "gpt-6.2-astra",
-          "vote": "APPROVE",
-          "score": 7.3,
-          "critique": "Not crowded (5d move -1.1%, RSI14=39) and passes cooldown/session guards."
-        }
-      ],
-      "rejection_summary": "C04 (REJECT): TP2 upside (+11.8% ROE) is below 18% asymmetry target."
-    },
-    {
-      "scan_slot": "20261228-19",
-      "scanned_cet": "28 Dec 19:05",
-      "ticker": "XLE",
-      "name": "Energy ETF (XLE)",
-      "direction": "SHORT",
-      "playbook": "Downtrend Bounce Short",
-      "entry_price_at_review": 62.275,
-      "approve_count": 4,
-      "avg_council_score": 7.36,
-      "supporting_agent_ids": [
-        "A01",
-        "A02"
-      ],
-      "council_votes": [
-        {
-          "council_id": "C01",
-          "name": "Dr. Helena Vance-Keller",
-          "model": "claude-fable-5-2",
-          "vote": "APPROVE",
-          "score": 8.2,
-          "critique": "Clean diversifier in ENERGY (0/1 open) with defined hard stop."
-        },
-        {
-          "council_id": "C02",
-          "name": "Marcus 'Iron-Tape' Thorne",
-          "model": "gpt-6.3-astra",
-          "vote": "APPROVE",
-          "score": 8.6,
-          "critique": "Stable vol regime (0.73x), stop (2.38%) sits 9.45x inside liquidation."
-        },
-        {
-          "council_id": "C03",
-          "name": "Dr. Kenji Takahashi",
-          "model": "gemini-4-neon",
-          "vote": "APPROVE",
-          "score": 7.7,
-          "critique": "Downtrend Bounce Short confirmed by RSI2=99, RSI14=54, Z=+0.57\u03c3."
-        },
-        {
-          "council_id": "C04",
-          "name": "Sofia Delgado-Reyes",
-          "model": "claude-opus-5-5",
-          "vote": "REJECT",
-          "score": 5.0,
-          "critique": "3h intraday impulse (+0.03%) is too weak for SHORT entry."
-        },
-        {
-          "council_id": "C05",
-          "name": "Viktor Novak",
-          "model": "gpt-6.2-astra",
-          "vote": "APPROVE",
-          "score": 7.3,
-          "critique": "Not crowded (5d move +3.7%, RSI14=54) and passes cooldown/session guards."
-        }
-      ],
-      "rejection_summary": "C04 (REJECT): 3h intraday impulse (+0.03%) is too weak for SHORT entry."
-    },
-    {
-      "scan_slot": "20261228-19",
-      "scanned_cet": "28 Dec 19:05",
-      "ticker": "AUDJPY=X",
-      "name": "AUD / JPY",
-      "direction": "SHORT",
-      "playbook": "Downtrend Bounce Short",
-      "entry_price_at_review": 105.761,
-      "approve_count": 4,
-      "avg_council_score": 7.26,
-      "supporting_agent_ids": [
-        "A11",
-        "A08"
-      ],
-      "council_votes": [
-        {
-          "council_id": "C01",
-          "name": "Dr. Helena Vance-Keller",
-          "model": "claude-fable-5-2",
-          "vote": "APPROVE",
-          "score": 8.2,
-          "critique": "Clean diversifier in FX_CROSS (0/1 open) with defined hard stop."
-        },
-        {
-          "council_id": "C02",
-          "name": "Marcus 'Iron-Tape' Thorne",
-          "model": "gpt-6.3-astra",
-          "vote": "APPROVE",
-          "score": 8.6,
-          "critique": "Stable vol regime (0.75x), stop (1.08%) sits 13.89x inside liquidation."
-        },
-        {
-          "council_id": "C03",
-          "name": "Dr. Kenji Takahashi",
-          "model": "gemini-4-neon",
-          "vote": "APPROVE",
-          "score": 7.6,
-          "critique": "Downtrend Bounce Short confirmed by RSI2=98, RSI14=50, Z=+0.52\u03c3."
-        },
-        {
-          "council_id": "C04",
-          "name": "Sofia Delgado-Reyes",
-          "model": "claude-opus-5-5",
-          "vote": "REJECT",
-          "score": 4.6,
-          "critique": "TP2 upside (+15.2% ROE) is below 18% asymmetry target."
-        },
-        {
-          "council_id": "C05",
-          "name": "Viktor Novak",
-          "model": "gpt-6.2-astra",
-          "vote": "APPROVE",
-          "score": 7.3,
-          "critique": "Not crowded (5d move +1.6%, RSI14=50) and passes cooldown/session guards."
-        }
-      ],
-      "rejection_summary": "C04 (REJECT): TP2 upside (+15.2% ROE) is below 18% asymmetry target."
-    },
-    {
-      "scan_slot": "20261228-19",
-      "scanned_cet": "28 Dec 19:05",
-      "ticker": "SI=F",
-      "name": "Silver",
-      "direction": "SHORT",
-      "playbook": "Trend & 1h Momentum Short",
-      "entry_price_at_review": 41.88,
-      "approve_count": 4,
-      "avg_council_score": 7.72,
-      "supporting_agent_ids": [
-        "A16",
-        "A17"
-      ],
-      "council_votes": [
-        {
-          "council_id": "C01",
-          "name": "Dr. Helena Vance-Keller",
-          "model": "claude-fable-5-2",
-          "vote": "APPROVE",
-          "score": 8.2,
-          "critique": "Clean diversifier in METALS (0/1 open) with defined hard stop."
-        },
-        {
-          "council_id": "C02",
-          "name": "Marcus 'Iron-Tape' Thorne",
-          "model": "gpt-6.3-astra",
-          "vote": "APPROVE",
-          "score": 8.6,
-          "critique": "Stable vol regime (0.66x), stop (3.89%) sits 5.78x inside liquidation."
-        },
-        {
-          "council_id": "C03",
-          "name": "Dr. Kenji Takahashi",
-          "model": "gemini-4-neon",
-          "vote": "REJECT",
-          "score": 5.4,
-          "critique": "Quant factor score (6.88/10) is below 7.6/10 conviction threshold."
-        },
-        {
-          "council_id": "C04",
-          "name": "Sofia Delgado-Reyes",
-          "model": "claude-opus-5-5",
-          "vote": "APPROVE",
-          "score": 9.1,
-          "critique": "Strong convexity: +36.6% TP2 ROE (+54.5% TP3) with aligned 3h flow (-0.38%)."
-        },
-        {
-          "council_id": "C05",
-          "name": "Viktor Novak",
-          "model": "gpt-6.2-astra",
-          "vote": "APPROVE",
-          "score": 7.3,
-          "critique": "Not crowded (5d move -2.0%, RSI14=42) and passes cooldown/session guards."
-        }
-      ],
-      "rejection_summary": "C03 (REJECT): Quant factor score (6.88/10) is below 7.6/10 conviction threshold."
     }
   ],
   "scan_history": [
+    {
+      "slot": "20261230-13",
+      "t_utc": "2026-12-30T12:05:27.139553+00:00",
+      "t_cet": "30 Dec 13:05",
+      "status": "NO_QUALIFYING_SETUP",
+      "assets_checked": 18,
+      "candidates_found": 5,
+      "council_passed_count": 0,
+      "opened_count": 0,
+      "opened_ids": [],
+      "fear_and_greed": 10.0,
+      "summary": "Checked 18 live assets (5 signals) \u2192 0 passed the strict Council bar; keeping 1,400.81 CHF safe."
+    },
     {
       "slot": "20261230-10",
       "t_utc": "2026-12-30T09:04:34.960404+00:00",
@@ -11175,34 +11188,64 @@
       "pnl_chf": 267.89
     },
     {
-      "t_utc": "2026-12-30T11:35:04.637997+00:00",
+      "t_utc": "2026-12-30T11:35:00+00:00",
       "t_cet": "30 Dec 12:35",
-      "equity_chf": 5267.89,
-      "pnl_chf": 267.89
+      "equity_chf": 5275.88,
+      "pnl_chf": 275.88
+    },
+    {
+      "t_utc": "2026-12-30T11:40:00+00:00",
+      "t_cet": "30 Dec 12:40",
+      "equity_chf": 5272.55,
+      "pnl_chf": 272.55
+    },
+    {
+      "t_utc": "2026-12-30T11:45:00+00:00",
+      "t_cet": "30 Dec 12:45",
+      "equity_chf": 5273.54,
+      "pnl_chf": 273.54
+    },
+    {
+      "t_utc": "2026-12-30T11:50:26+00:00",
+      "t_cet": "30 Dec 12:50",
+      "equity_chf": 5275.04,
+      "pnl_chf": 275.04
+    },
+    {
+      "t_utc": "2026-12-30T11:55:16+00:00",
+      "t_cet": "30 Dec 12:55",
+      "equity_chf": 5275.41,
+      "pnl_chf": 275.41
+    },
+    {
+      "t_utc": "2026-12-30T12:05:27.139553+00:00",
+      "t_cet": "30 Dec 13:05",
+      "equity_chf": 5267.66,
+      "pnl_chf": 267.66
     }
   ],
-  "updated_utc": "2026-12-30T11:35:04.637997+00:00",
-  "updated_cet": "30 Dec 12:35",
+  "updated_utc": "2026-12-30T12:05:27.139553+00:00",
+  "updated_cet": "30 Dec 13:05",
   "market_is_open": true,
   "market_status_label": "Market Open (Hunting every 3h)",
-  "next_scan_utc": "2026-12-30T12:00:00+00:00",
-  "next_scan_cet": "30 Dec 13:00",
+  "next_scan_utc": "2026-12-30T15:00:00+00:00",
+  "next_scan_cet": "30 Dec 16:00",
   "account": {
     "starting_capital_chf": 5000.0,
-    "realized_pnl_chf": 317.96,
-    "unrealized_pnl_chf": -50.07,
-    "total_pnl_chf": 267.89,
-    "total_equity_chf": 5267.89,
-    "deployed_margin_chf": 4926.2,
-    "free_cash_chf": 391.76,
-    "open_count": 4,
-    "closed_count": 7,
+    "realized_pnl_chf": 263.42,
+    "unrealized_pnl_chf": 4.24,
+    "total_pnl_chf": 267.66,
+    "total_equity_chf": 5267.66,
+    "deployed_margin_chf": 3862.61,
+    "free_cash_chf": 1400.81,
+    "open_count": 3,
+    "closed_count": 8,
     "wins_count": 6,
     "breakeven_count": 0,
-    "losses_count": 1,
-    "win_rate_pct": 85.7,
-    "total_notional_chf": 20411.48,
-    "effective_leverage": 3.87,
-    "open_max_loss_chf": -644.96
+    "losses_count": 2,
+    "win_rate_pct": 75.0,
+    "total_notional_chf": 15093.53,
+    "effective_leverage": 2.87,
+    "open_max_loss_chf": -561.47
   }
 }
