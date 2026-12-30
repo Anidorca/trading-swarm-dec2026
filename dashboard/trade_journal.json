@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-30T21:31:55.254864+00:00",
-  "updated_cet": "30 Dec 22:31",
-  "current_slot_utc": "2026-12-30T21:30:00+00:00",
-  "last_checkpoint_slot": "202612302130",
+  "updated_utc": "2026-12-30T22:02:18.037445+00:00",
+  "updated_cet": "30 Dec 23:02",
+  "current_slot_utc": "2026-12-30T22:00:00+00:00",
+  "last_checkpoint_slot": "202612302200",
   "last_processed_bar_ts": 1798664698,
   "round_counter": 8,
   "live_equity_chf": 5384.99,
@@ -348,7 +348,7 @@
     "what_works": [
       "5/5 unanimous trades (7) are making +588.68 CHF, vs -203.69 CHF on split-vote trades (4) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Bitcoin, Solana, Silver avoided moves down to -10.6%."
+      "Council vetoes saved losses: skipping Bitcoin, Solana, Silver avoided moves down to -10.7%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
@@ -672,8 +672,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 48848.09,
-        "pct_move": -10.57,
+        "live_price": 48883.74,
+        "pct_move": -10.66,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -688,8 +688,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 59.29,
-        "pct_move": -9.17,
+        "live_price": 59.13,
+        "pct_move": -8.87,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -743,6 +743,21 @@
         ]
       },
       {
+        "trade_id": "T10",
+        "name": "EUR / USD",
+        "ticker": "EURUSD=X",
+        "direction": "LONG",
+        "ref_price": 1.0675,
+        "live_price": 1.0595,
+        "pct_move": -0.75,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 1,
+        "pitched_by": [
+          "Lorenzo Conti",
+          "Camille Laurent"
+        ]
+      },
+      {
         "trade_id": "20261230-16",
         "name": "Gold",
         "ticker": "GC=F",
@@ -755,21 +770,6 @@
         "pitched_by": [
           "Heinrich von Berg",
           "Maya Deshmukh"
-        ]
-      },
-      {
-        "trade_id": "T10",
-        "name": "EUR / USD",
-        "ticker": "EURUSD=X",
-        "direction": "LONG",
-        "ref_price": 1.0675,
-        "live_price": 1.0601,
-        "pct_move": -0.69,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 1,
-        "pitched_by": [
-          "Lorenzo Conti",
-          "Camille Laurent"
         ]
       },
       {
@@ -793,8 +793,8 @@
         "ticker": "EURUSD=X",
         "direction": "LONG",
         "ref_price": 1.0618,
-        "live_price": 1.0601,
-        "pct_move": -0.16,
+        "live_price": 1.0595,
+        "pct_move": -0.22,
         "verdict": "Flat",
         "approve_count": 3,
         "pitched_by": [
@@ -833,20 +833,6 @@
         ]
       },
       {
-        "trade_id": "T06",
-        "name": "Bittensor (TAO)",
-        "ticker": "TAOUSDT",
-        "direction": "LONG",
-        "ref_price": 150.9,
-        "live_price": 152.4,
-        "pct_move": 0.99,
-        "verdict": "Missed Gain",
-        "approve_count": 1,
-        "pitched_by": [
-          "Julian Vance"
-        ]
-      },
-      {
         "trade_id": "T22",
         "name": "Semis ETF (SMH)",
         "ticker": "SMH",
@@ -861,13 +847,27 @@
         ]
       },
       {
+        "trade_id": "T06",
+        "name": "Bittensor (TAO)",
+        "ticker": "TAOUSDT",
+        "direction": "LONG",
+        "ref_price": 150.9,
+        "live_price": 152.7,
+        "pct_move": 1.19,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Julian Vance"
+        ]
+      },
+      {
         "trade_id": "20261230-13",
         "name": "Bittensor (TAO)",
         "ticker": "TAOUSDT",
         "direction": "SHORT",
         "ref_price": 154.7,
-        "live_price": 152.4,
-        "pct_move": 1.49,
+        "live_price": 152.7,
+        "pct_move": 1.29,
         "verdict": "Missed Gain",
         "approve_count": 3,
         "pitched_by": [
@@ -956,8 +956,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 48848.09,
-        "pct_move": 10.57,
+        "live_price": 48883.74,
+        "pct_move": 10.66,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -985,8 +985,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1569.26,
-        "pct_move": 14.99,
+        "live_price": 1569.47,
+        "pct_move": 15.0,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -1094,6 +1094,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612302200",
+      "t_utc": "2026-12-30T22:02:18.037445+00:00",
+      "t_cet": "30 Dec 23:02",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,384.99 CHF (+384.99 CHF)",
+      "body": "Open (3/4): Lockheed Martin (+61.10 CHF), Gold (+53.35 CHF), Natural Gas (+7.12 CHF). Closed (8): +263.42 CHF realized. Free cash: 1,400.81 CHF."
+    },
     {
       "id": "cp-202612302130",
       "t_utc": "2026-12-30T21:31:55.254864+00:00",
@@ -3130,14 +3138,6 @@
       "id": "cp-202612251730",
       "t_utc": "2026-12-25T17:35:00.017013+00:00",
       "t_cet": "25 Dec 18:35",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612251700",
-      "t_utc": "2026-12-25T17:04:51.350000+00:00",
-      "t_cet": "25 Dec 18:04",
       "kind": "checkpoint",
       "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
       "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
