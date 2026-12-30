@@ -1539,11 +1539,11 @@
       "duration_hours": 71.9,
       "duration_label": "2d 24h (71.9h)",
       "entry_price": 627.55,
-      "live_price": 632.02,
+      "live_price": 631.44,
       "stop_loss_price": 612.11,
       "active_stop_price": 612.11,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798657248,
+      "last_bar_ts": 1798659057,
       "liquidation_price": 486.35,
       "tp1_price": 646.88,
       "tp2_price": 663.82,
@@ -1649,8 +1649,8 @@
         "Sized at 100% conviction weight for 5/5 Council vote.",
         "Auto breakeven stop enabled after Optional Out (TP1) hit so green trades stay protected."
       ],
-      "current_pnl_chf": 40.4,
-      "current_roe_pct": 2.85,
+      "current_pnl_chf": 35.16,
+      "current_roe_pct": 2.48,
       "max_pnl_chf": 76.29,
       "min_pnl_chf": -66.8,
       "final_pnl_chf": null,
@@ -1698,11 +1698,11 @@
       "duration_hours": 48.0,
       "duration_label": "2d 0h (48.0h)",
       "entry_price": 2.755,
-      "live_price": 2.742,
+      "live_price": 2.733,
       "stop_loss_price": 2.5484,
       "active_stop_price": 2.5484,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798653893,
+      "last_bar_ts": 1798657497,
       "liquidation_price": 1.7632,
       "tp1_price": 3.0134,
       "tp2_price": 3.2404,
@@ -1808,8 +1808,8 @@
         "Sized at 80% conviction weight for 4/5 Council vote.",
         "Auto breakeven stop enabled after Optional Out (TP1) hit so green trades stay protected."
       ],
-      "current_pnl_chf": -13.22,
-      "current_roe_pct": -1.18,
+      "current_pnl_chf": -22.37,
+      "current_roe_pct": -2.0,
       "max_pnl_chf": 53.89,
       "min_pnl_chf": -66.09,
       "final_pnl_chf": null,
@@ -1857,11 +1857,11 @@
       "duration_hours": 46.0,
       "duration_label": "1d 22h (46.0h)",
       "entry_price": 3561.1,
-      "live_price": 3528.6,
+      "live_price": 3539.8,
       "stop_loss_price": 3675.06,
       "active_stop_price": 3675.06,
       "breakeven_stop_enabled": true,
-      "last_bar_ts": 1798653896,
+      "last_bar_ts": 1798657497,
       "liquidation_price": 4202.1,
       "tp1_price": 3418.66,
       "tp2_price": 3293.31,
@@ -1967,8 +1967,8 @@
         "Sized at 100% conviction weight for 5/5 Council vote.",
         "Auto breakeven stop enabled after Optional Out (TP1) hit so green trades stay protected."
       ],
-      "current_pnl_chf": 60.41,
-      "current_roe_pct": 4.56,
+      "current_pnl_chf": 39.59,
+      "current_roe_pct": 2.99,
       "max_pnl_chf": 67.66,
       "min_pnl_chf": -40.71,
       "final_pnl_chf": null,
@@ -11712,14 +11712,50 @@
       "pnl_chf": 349.25
     },
     {
-      "t_utc": "2026-12-30T19:01:30.447969+00:00",
-      "t_cet": "30 Dec 20:01",
-      "equity_chf": 5351.01,
-      "pnl_chf": 351.01
+      "t_utc": "2026-12-30T19:04:57+00:00",
+      "t_cet": "30 Dec 20:04",
+      "equity_chf": 5325.34,
+      "pnl_chf": 325.34
+    },
+    {
+      "t_utc": "2026-12-30T19:05:00+00:00",
+      "t_cet": "30 Dec 20:05",
+      "equity_chf": 5321.5,
+      "pnl_chf": 321.5
+    },
+    {
+      "t_utc": "2026-12-30T19:10:00+00:00",
+      "t_cet": "30 Dec 20:10",
+      "equity_chf": 5319.15,
+      "pnl_chf": 319.15
+    },
+    {
+      "t_utc": "2026-12-30T19:15:00+00:00",
+      "t_cet": "30 Dec 20:15",
+      "equity_chf": 5314.67,
+      "pnl_chf": 314.67
+    },
+    {
+      "t_utc": "2026-12-30T19:20:00+00:00",
+      "t_cet": "30 Dec 20:20",
+      "equity_chf": 5313.0,
+      "pnl_chf": 313.0
+    },
+    {
+      "t_utc": "2026-12-30T19:25:00+00:00",
+      "t_cet": "30 Dec 20:25",
+      "equity_chf": 5311.4,
+      "pnl_chf": 311.4
+    },
+    {
+      "t_utc": "2026-12-30T19:31:33.367561+00:00",
+      "t_cet": "30 Dec 20:31",
+      "equity_chf": 5315.8,
+      "pnl_chf": 315.8
     }
   ],
-  "updated_utc": "2026-12-30T19:01:30.447969+00:00",
-  "updated_cet": "30 Dec 20:01",
+  "updated_utc": "2026-12-30T19:31:33.367561+00:00",
+  "updated_cet": "30 Dec 20:31",
   "market_is_open": true,
   "market_status_label": "Market Open (Hunting every 3h)",
   "next_scan_utc": "2026-12-31T06:00:00+00:00",
@@ -11727,9 +11763,9 @@
   "account": {
     "starting_capital_chf": 5000.0,
     "realized_pnl_chf": 263.42,
-    "unrealized_pnl_chf": 87.59,
-    "total_pnl_chf": 351.01,
-    "total_equity_chf": 5351.01,
+    "unrealized_pnl_chf": 52.38,
+    "total_pnl_chf": 315.8,
+    "total_equity_chf": 5315.8,
     "deployed_margin_chf": 3862.61,
     "free_cash_chf": 1400.81,
     "open_count": 3,
@@ -11739,7 +11775,7 @@
     "losses_count": 2,
     "win_rate_pct": 75.0,
     "total_notional_chf": 15093.53,
-    "effective_leverage": 2.82,
+    "effective_leverage": 2.84,
     "open_max_loss_chf": -561.47
   }
 }
