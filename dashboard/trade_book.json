@@ -12,9 +12,9 @@
   "market_hours_window": "Mon\u2013Fri 07:00\u201322:00 Zurich",
   "round_counter": 8,
   "fx_chf_usd": 1.1506,
-  "last_scan_slot": "20261231-07",
-  "last_scan_utc": "2026-12-31T06:03:40.876435+00:00",
-  "last_scan_cet": "31 Dec 07:03",
+  "last_scan_slot": "20261231-10",
+  "last_scan_utc": "2026-12-31T09:04:13.217402+00:00",
+  "last_scan_cet": "31 Dec 10:04",
   "trades": [
     {
       "trade_id": "T01",
@@ -1986,6 +1986,238 @@
   ],
   "recent_rejected": [
     {
+      "scan_slot": "20261231-10",
+      "scanned_cet": "31 Dec 10:04",
+      "ticker": "EURUSD=X",
+      "name": "EUR / USD",
+      "direction": "LONG",
+      "playbook": "Connors Oversold Reversal",
+      "entry_price_at_review": 1.0592,
+      "approve_count": 4,
+      "avg_council_score": 7.42,
+      "supporting_agent_ids": [
+        "A11",
+        "A12"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Clean diversifier in FX_USD (0/2 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "APPROVE",
+          "score": 8.6,
+          "critique": "Stable vol regime (0.89x), stop (0.8%) sits 14.06x inside liquidation."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "APPROVE",
+          "score": 7.9,
+          "critique": "Connors Oversold Reversal confirmed by RSI2=5, RSI14=28, Z=-1.86\u03c3."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "REJECT",
+          "score": 4.6,
+          "critique": "TP2 upside (+15.0% ROE) is below 18% asymmetry target."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.8,
+          "critique": "Not crowded (5d move -1.0%, RSI14=28) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C04 (REJECT): TP2 upside (+15.0% ROE) is below 18% asymmetry target."
+    },
+    {
+      "scan_slot": "20261231-10",
+      "scanned_cet": "31 Dec 10:04",
+      "ticker": "TAOUSDT",
+      "name": "Bittensor (TAO)",
+      "direction": "SHORT",
+      "playbook": "Trend & 1h Momentum Short",
+      "entry_price_at_review": 153.7,
+      "approve_count": 3,
+      "avg_council_score": 6.86,
+      "supporting_agent_ids": [
+        "A21",
+        "A22"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Clean diversifier in CRYPTO (0/1 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "REJECT",
+          "score": 4.8,
+          "critique": "Stop-loss drawdown (-19.0% ROE) is too wide for gap/crypto risk."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "APPROVE",
+          "score": 7.8,
+          "critique": "Trend & 1h Momentum Short confirmed by RSI2=3, RSI14=40, Z=-0.85\u03c3."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "APPROVE",
+          "score": 9.1,
+          "critique": "Strong convexity: +44.6% TP2 ROE (+66.5% TP3) with aligned 3h flow (-0.52%)."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "REJECT",
+          "score": 4.4,
+          "critique": "Crowded chase: already moved -17.3% in 5 days; wait for a pullback."
+        }
+      ],
+      "rejection_summary": "C02 (REJECT): Stop-loss drawdown (-19.0% ROE) is too wide for gap/crypto risk.; C05 (REJECT): Crowded chase: already moved -17.3% in 5 days; wait for a pullback."
+    },
+    {
+      "scan_slot": "20261231-10",
+      "scanned_cet": "31 Dec 10:04",
+      "ticker": "BTCUSDT",
+      "name": "Bitcoin",
+      "direction": "SHORT",
+      "playbook": "Downtrend Bounce Short",
+      "entry_price_at_review": 50987.18,
+      "approve_count": 2,
+      "avg_council_score": 6.14,
+      "supporting_agent_ids": [
+        "A21",
+        "A22"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Clean diversifier in CRYPTO (0/1 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "REJECT",
+          "score": 4.8,
+          "critique": "Stop-loss drawdown (-15.8% ROE) is too wide for gap/crypto risk."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "REJECT",
+          "score": 5.4,
+          "critique": "Quant factor score (6.8/10) is below 7.6/10 conviction threshold."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "REJECT",
+          "score": 5.0,
+          "critique": "3h intraday impulse (+0.00%) is too weak for SHORT entry."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.3,
+          "critique": "Not crowded (5d move +3.3%, RSI14=53) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C02 (REJECT): Stop-loss drawdown (-15.8% ROE) is too wide for gap/crypto risk.; C03 (REJECT): Quant factor score (6.8/10) is below 7.6/10 conviction threshold.; C04 (REJECT): 3h intraday impulse (+0.00%) is too weak for SHORT entry."
+    },
+    {
+      "scan_slot": "20261231-10",
+      "scanned_cet": "31 Dec 10:04",
+      "ticker": "SOLUSDT",
+      "name": "Solana",
+      "direction": "SHORT",
+      "playbook": "Downtrend Bounce Short",
+      "entry_price_at_review": 60.77,
+      "approve_count": 3,
+      "avg_council_score": 6.94,
+      "supporting_agent_ids": [
+        "A21",
+        "A22"
+      ],
+      "council_votes": [
+        {
+          "council_id": "C01",
+          "name": "Dr. Helena Vance-Keller",
+          "model": "claude-fable-5-2",
+          "vote": "APPROVE",
+          "score": 8.2,
+          "critique": "Clean diversifier in CRYPTO (0/1 open) with defined hard stop."
+        },
+        {
+          "council_id": "C02",
+          "name": "Marcus 'Iron-Tape' Thorne",
+          "model": "gpt-6.3-astra",
+          "vote": "APPROVE",
+          "score": 8.6,
+          "critique": "Stable vol regime (0.73x), stop (5.84%) sits 6.16x inside liquidation."
+        },
+        {
+          "council_id": "C03",
+          "name": "Dr. Kenji Takahashi",
+          "model": "gemini-4-neon",
+          "vote": "REJECT",
+          "score": 5.4,
+          "critique": "Quant factor score (6.8/10) is below 7.6/10 conviction threshold."
+        },
+        {
+          "council_id": "C04",
+          "name": "Sofia Delgado-Reyes",
+          "model": "claude-opus-5-5",
+          "vote": "REJECT",
+          "score": 5.2,
+          "critique": "Hourly EMA trend (+0.59%) disagrees with SHORT momentum entry."
+        },
+        {
+          "council_id": "C05",
+          "name": "Viktor Novak",
+          "model": "gpt-6.2-astra",
+          "vote": "APPROVE",
+          "score": 7.3,
+          "critique": "Not crowded (5d move +1.3%, RSI14=48) and passes cooldown/session guards."
+        }
+      ],
+      "rejection_summary": "C03 (REJECT): Quant factor score (6.8/10) is below 7.6/10 conviction threshold.; C04 (REJECT): Hourly EMA trend (+0.59%) disagrees with SHORT momentum entry."
+    },
+    {
       "scan_slot": "20261231-07",
       "scanned_cet": "31 Dec 07:03",
       "ticker": "ETHUSDT",
@@ -3144,241 +3376,22 @@
         }
       ],
       "rejection_summary": "C04 (REJECT): TP2 upside (+11.1% ROE) is below 18% asymmetry target."
-    },
-    {
-      "scan_slot": "20261229-16",
-      "scanned_cet": "29 Dec 16:00",
-      "ticker": "TLT",
-      "name": "20Y Treasury ETF",
-      "direction": "SHORT",
-      "playbook": "20-Day Breakdown Short",
-      "entry_price_at_review": 79.38,
-      "approve_count": 4,
-      "avg_council_score": 7.34,
-      "supporting_agent_ids": [
-        "A06",
-        "A08"
-      ],
-      "council_votes": [
-        {
-          "council_id": "C01",
-          "name": "Dr. Helena Vance-Keller",
-          "model": "claude-fable-5-2",
-          "vote": "APPROVE",
-          "score": 8.2,
-          "critique": "Clean diversifier in RATES (0/1 open) with defined hard stop."
-        },
-        {
-          "council_id": "C02",
-          "name": "Marcus 'Iron-Tape' Thorne",
-          "model": "gpt-6.3-astra",
-          "vote": "APPROVE",
-          "score": 8.6,
-          "critique": "Stable vol regime (0.56x), stop (1.0%) sits 18.0x inside liquidation."
-        },
-        {
-          "council_id": "C03",
-          "name": "Dr. Kenji Takahashi",
-          "model": "gemini-4-neon",
-          "vote": "APPROVE",
-          "score": 8.0,
-          "critique": "20-Day Breakdown Short confirmed by RSI2=1, RSI14=38, Z=-1.32\u03c3."
-        },
-        {
-          "council_id": "C04",
-          "name": "Sofia Delgado-Reyes",
-          "model": "claude-opus-5-5",
-          "vote": "REJECT",
-          "score": 4.6,
-          "critique": "TP2 upside (+11.8% ROE) is below 18% asymmetry target."
-        },
-        {
-          "council_id": "C05",
-          "name": "Viktor Novak",
-          "model": "gpt-6.2-astra",
-          "vote": "APPROVE",
-          "score": 7.3,
-          "critique": "Not crowded (5d move -0.8%, RSI14=38) and passes cooldown/session guards."
-        }
-      ],
-      "rejection_summary": "C04 (REJECT): TP2 upside (+11.8% ROE) is below 18% asymmetry target."
-    },
-    {
-      "scan_slot": "20261229-16",
-      "scanned_cet": "29 Dec 16:00",
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
-      "direction": "LONG",
-      "playbook": "Trend & 1h Momentum Long",
-      "entry_price_at_review": 628.36,
-      "approve_count": 4,
-      "avg_council_score": 6.84,
-      "supporting_agent_ids": [
-        "A36",
-        "A37"
-      ],
-      "council_votes": [
-        {
-          "council_id": "C01",
-          "name": "Dr. Helena Vance-Keller",
-          "model": "claude-fable-5-2",
-          "vote": "REJECT",
-          "score": 2.0,
-          "critique": "Already holding an open position in LMT."
-        },
-        {
-          "council_id": "C02",
-          "name": "Marcus 'Iron-Tape' Thorne",
-          "model": "gpt-6.3-astra",
-          "vote": "APPROVE",
-          "score": 8.6,
-          "critique": "Stable vol regime (0.65x), stop (2.46%) sits 9.15x inside liquidation."
-        },
-        {
-          "council_id": "C03",
-          "name": "Dr. Kenji Takahashi",
-          "model": "gemini-4-neon",
-          "vote": "APPROVE",
-          "score": 7.8,
-          "critique": "Trend & 1h Momentum Long confirmed by RSI2=92, RSI14=61, Z=+1.20\u03c3."
-        },
-        {
-          "council_id": "C04",
-          "name": "Sofia Delgado-Reyes",
-          "model": "claude-opus-5-5",
-          "vote": "APPROVE",
-          "score": 8.5,
-          "critique": "Strong convexity: +23.1% TP2 ROE (+34.4% TP3) with aligned 3h flow (+0.48%)."
-        },
-        {
-          "council_id": "C05",
-          "name": "Viktor Novak",
-          "model": "gpt-6.2-astra",
-          "vote": "APPROVE",
-          "score": 7.3,
-          "critique": "Not crowded (5d move +3.0%, RSI14=61) and passes cooldown/session guards."
-        }
-      ],
-      "rejection_summary": "C01 (REJECT): Already holding an open position in LMT."
-    },
-    {
-      "scan_slot": "20261229-16",
-      "scanned_cet": "29 Dec 16:00",
-      "ticker": "AUDJPY=X",
-      "name": "AUD / JPY",
-      "direction": "SHORT",
-      "playbook": "Downtrend Bounce Short",
-      "entry_price_at_review": 105.912,
-      "approve_count": 4,
-      "avg_council_score": 7.28,
-      "supporting_agent_ids": [
-        "A11",
-        "A08"
-      ],
-      "council_votes": [
-        {
-          "council_id": "C01",
-          "name": "Dr. Helena Vance-Keller",
-          "model": "claude-fable-5-2",
-          "vote": "APPROVE",
-          "score": 8.2,
-          "critique": "Clean diversifier in FX_CROSS (0/1 open) with defined hard stop."
-        },
-        {
-          "council_id": "C02",
-          "name": "Marcus 'Iron-Tape' Thorne",
-          "model": "gpt-6.3-astra",
-          "vote": "APPROVE",
-          "score": 8.6,
-          "critique": "Stable vol regime (0.68x), stop (1.05%) sits 14.29x inside liquidation."
-        },
-        {
-          "council_id": "C03",
-          "name": "Dr. Kenji Takahashi",
-          "model": "gemini-4-neon",
-          "vote": "APPROVE",
-          "score": 7.7,
-          "critique": "Downtrend Bounce Short confirmed by RSI2=99, RSI14=51, Z=+0.74\u03c3."
-        },
-        {
-          "council_id": "C04",
-          "name": "Sofia Delgado-Reyes",
-          "model": "claude-opus-5-5",
-          "vote": "REJECT",
-          "score": 4.6,
-          "critique": "TP2 upside (+14.8% ROE) is below 18% asymmetry target."
-        },
-        {
-          "council_id": "C05",
-          "name": "Viktor Novak",
-          "model": "gpt-6.2-astra",
-          "vote": "APPROVE",
-          "score": 7.3,
-          "critique": "Not crowded (5d move +1.3%, RSI14=51) and passes cooldown/session guards."
-        }
-      ],
-      "rejection_summary": "C04 (REJECT): TP2 upside (+14.8% ROE) is below 18% asymmetry target."
-    },
-    {
-      "scan_slot": "20261229-16",
-      "scanned_cet": "29 Dec 16:00",
-      "ticker": "^GDAXI",
-      "name": "DAX Germany",
-      "direction": "LONG",
-      "playbook": "20-Day Breakout Long",
-      "entry_price_at_review": 26487.72,
-      "approve_count": 2,
-      "avg_council_score": 5.66,
-      "supporting_agent_ids": [
-        "A06",
-        "A07"
-      ],
-      "council_votes": [
-        {
-          "council_id": "C01",
-          "name": "Dr. Helena Vance-Keller",
-          "model": "claude-fable-5-2",
-          "vote": "REJECT",
-          "score": 2.0,
-          "critique": "Already holding an open position in ^GDAXI."
-        },
-        {
-          "council_id": "C02",
-          "name": "Marcus 'Iron-Tape' Thorne",
-          "model": "gpt-6.3-astra",
-          "vote": "APPROVE",
-          "score": 8.6,
-          "critique": "Stable vol regime (0.91x), stop (1.56%) sits 11.54x inside liquidation."
-        },
-        {
-          "council_id": "C03",
-          "name": "Dr. Kenji Takahashi",
-          "model": "gemini-4-neon",
-          "vote": "REJECT",
-          "score": 5.4,
-          "critique": "Quant factor score (7.59/10) is below 7.6/10 conviction threshold."
-        },
-        {
-          "council_id": "C04",
-          "name": "Sofia Delgado-Reyes",
-          "model": "claude-opus-5-5",
-          "vote": "REJECT",
-          "score": 5.0,
-          "critique": "3h intraday impulse (+0.09%) is too weak for LONG entry."
-        },
-        {
-          "council_id": "C05",
-          "name": "Viktor Novak",
-          "model": "gpt-6.2-astra",
-          "vote": "APPROVE",
-          "score": 7.3,
-          "critique": "Not crowded (5d move +4.0%, RSI14=63) and passes cooldown/session guards."
-        }
-      ],
-      "rejection_summary": "C01 (REJECT): Already holding an open position in ^GDAXI.; C03 (REJECT): Quant factor score (7.59/10) is below 7.6/10 conviction threshold.; C04 (REJECT): 3h intraday impulse (+0.09%) is too weak for LONG entry."
     }
   ],
   "scan_history": [
+    {
+      "slot": "20261231-10",
+      "t_utc": "2026-12-31T09:04:13.217402+00:00",
+      "t_cet": "31 Dec 10:04",
+      "status": "NO_QUALIFYING_SETUP",
+      "assets_checked": 10,
+      "candidates_found": 4,
+      "council_passed_count": 0,
+      "opened_count": 0,
+      "opened_ids": [],
+      "fear_and_greed": 19.0,
+      "summary": "Checked 10 live assets (4 signals) \u2192 0 passed the strict Council bar; keeping 1,400.81 CHF safe."
+    },
     {
       "slot": "20261231-07",
       "t_utc": "2026-12-31T06:03:40.876435+00:00",
@@ -12011,14 +12024,20 @@
       "t_cet": "31 Dec 09:34",
       "equity_chf": 5262.57,
       "pnl_chf": 262.57
+    },
+    {
+      "t_utc": "2026-12-31T09:04:13.217402+00:00",
+      "t_cet": "31 Dec 10:04",
+      "equity_chf": 5262.57,
+      "pnl_chf": 262.57
     }
   ],
-  "updated_utc": "2026-12-31T08:34:06.476842+00:00",
-  "updated_cet": "31 Dec 09:34",
+  "updated_utc": "2026-12-31T09:04:13.217402+00:00",
+  "updated_cet": "31 Dec 10:04",
   "market_is_open": true,
   "market_status_label": "Market Open (Hunting every 3h)",
-  "next_scan_utc": "2026-12-31T09:00:00+00:00",
-  "next_scan_cet": "31 Dec 10:00",
+  "next_scan_utc": "2026-12-31T12:00:00+00:00",
+  "next_scan_cet": "31 Dec 13:00",
   "account": {
     "starting_capital_chf": 5000.0,
     "realized_pnl_chf": 263.42,
