@@ -1,14 +1,14 @@
 {
-  "updated_utc": "2026-12-31T07:03:49.612881+00:00",
-  "updated_cet": "31 Dec 08:03",
-  "current_slot_utc": "2026-12-31T07:00:00+00:00",
-  "last_checkpoint_slot": "202612310700",
-  "last_processed_bar_ts": 1798697098,
+  "updated_utc": "2026-12-31T07:33:57.242403+00:00",
+  "updated_cet": "31 Dec 08:33",
+  "current_slot_utc": "2026-12-31T07:30:00+00:00",
+  "last_checkpoint_slot": "202612310730",
+  "last_processed_bar_ts": 1798700697,
   "round_counter": 8,
-  "live_equity_chf": 5292.57,
-  "live_pnl_chf": 292.57,
+  "live_equity_chf": 5258.31,
+  "live_pnl_chf": 258.31,
   "realized_pnl_chf": 263.42,
-  "unrealized_pnl_chf": 29.15,
+  "unrealized_pnl_chf": -5.11,
   "free_cash_chf": 1400.81,
   "peak_noted_chf": 5603.52,
   "low_noted_chf": 5000.0,
@@ -293,11 +293,11 @@
       "leverage": 2.5,
       "allocation_chf": 1120.56,
       "status": "OPEN",
-      "live_price": 2.751,
+      "live_price": 2.727,
       "active_stop_price": 2.5484,
       "fee_chf": 0.0,
-      "current_pnl_chf": -4.07,
-      "current_roe_pct": -0.36,
+      "current_pnl_chf": -28.47,
+      "current_roe_pct": -2.54,
       "max_pnl_chf": 53.89,
       "min_pnl_chf": -66.09,
       "final_pnl_chf": null,
@@ -323,11 +323,11 @@
       "leverage": 5.0,
       "allocation_chf": 1323.93,
       "status": "OPEN",
-      "live_price": 3576.1,
+      "live_price": 3581.4,
       "active_stop_price": 3675.06,
       "fee_chf": 0.0,
-      "current_pnl_chf": -27.88,
-      "current_roe_pct": -2.11,
+      "current_pnl_chf": -37.74,
+      "current_roe_pct": -2.85,
       "max_pnl_chf": 77.52,
       "min_pnl_chf": -55.58,
       "final_pnl_chf": null,
@@ -346,16 +346,16 @@
   },
   "next_week_lessons": {
     "what_works": [
-      "5/5 unanimous trades (7) are making +507.45 CHF, vs -214.88 CHF on split-vote trades (4) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
+      "5/5 unanimous trades (7) are making +497.59 CHF, vs -239.28 CHF on split-vote trades (4) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Bitcoin, Copper, Solana avoided moves down to -15.3%."
+      "Council vetoes saved losses: skipping Bitcoin, Copper, Solana avoided moves down to -16.0%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
-      "Skipped 12 idea(s) that went up anyway (biggest: Ethereum +20.3%). Still better than chasing weak setups."
+      "Skipped 12 idea(s) that went up anyway (biggest: Ethereum +20.7%). Still better than chasing weak setups."
     ],
     "rules_for_next_week": [
-      "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +507.45 CHF vs -214.88 CHF).",
+      "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +497.59 CHF vs -239.28 CHF).",
       "ACTIVE RULE \u2014 Gap-aware stops & breakeven protection: once any trade hits Optional Out (TP1), its stop moves to entry; stops fill realistically on gaps plus modeled paper fees.",
       "ACTIVE RULE \u2014 Continuous hunting: scans 30 liquid assets every 3h (Mon\u2013Fri 07:00\u201322:00 Zurich), requires active live exchange sessions, enforces 48h stop-out cooldown & holiday/weekend guards."
     ]
@@ -397,8 +397,8 @@
         "name": "Natural Gas",
         "ticker": "NG=F",
         "direction": "LONG",
-        "pnl_chf": -4.07,
-        "roe_pct": -0.36,
+        "pnl_chf": -28.47,
+        "roe_pct": -2.54,
         "status": "OPEN",
         "status_label": "Behind",
         "approve_count": 4,
@@ -415,7 +415,7 @@
         "no_councilors": [
           "Marcus"
         ],
-        "summary": "Marcus voted NO to warn us \u2014 result is -4.07 CHF, so that caution helped."
+        "summary": "Marcus voted NO to warn us \u2014 result is -28.47 CHF, so that caution helped."
       },
       {
         "trade_id": "R8-01",
@@ -425,8 +425,8 @@
         "name": "Gold",
         "ticker": "GC=F",
         "direction": "SHORT",
-        "pnl_chf": -27.88,
-        "roe_pct": -2.11,
+        "pnl_chf": -37.74,
+        "roe_pct": -2.85,
         "status": "OPEN",
         "status_label": "Behind",
         "approve_count": 5,
@@ -442,7 +442,7 @@
           "Viktor"
         ],
         "no_councilors": [],
-        "summary": "All 5 Councilors approved (Round 8 (29 Dec)) \u2014 currently -27.88 CHF."
+        "summary": "All 5 Councilors approved (Round 8 (29 Dec)) \u2014 currently -37.74 CHF."
       },
       {
         "trade_id": "T04",
@@ -672,8 +672,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 50916.98,
-        "pct_move": -15.26,
+        "live_price": 51227.72,
+        "pct_move": -15.96,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -688,8 +688,8 @@
         "ticker": "HG=F",
         "direction": "SHORT",
         "ref_price": 5.5085,
-        "live_price": 6.313,
-        "pct_move": -14.6,
+        "live_price": 6.272,
+        "pct_move": -13.86,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 2,
         "pitched_by": [
@@ -703,13 +703,43 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 60.99,
-        "pct_move": -12.3,
+        "live_price": 61.17,
+        "pct_move": -12.63,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
           "Mateo Silva",
           "Priya Nair"
+        ]
+      },
+      {
+        "trade_id": "20261229-16",
+        "name": "Natural Gas",
+        "ticker": "NG=F",
+        "direction": "LONG",
+        "ref_price": 2.78,
+        "live_price": 2.727,
+        "pct_move": -1.91,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 3,
+        "pitched_by": [
+          "Tariq Al-Mansoor",
+          "Captain Henrik Lindqvist"
+        ]
+      },
+      {
+        "trade_id": "20261230-19",
+        "name": "Bittensor (TAO)",
+        "ticker": "TAOUSDT",
+        "direction": "SHORT",
+        "ref_price": 152.8,
+        "live_price": 155.3,
+        "pct_move": -1.64,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 3,
+        "pitched_by": [
+          "Devon 'Tape' Mercer",
+          "Yuki Tanaka"
         ]
       },
       {
@@ -728,48 +758,18 @@
         ]
       },
       {
-        "trade_id": "20261230-19",
-        "name": "Bittensor (TAO)",
-        "ticker": "TAOUSDT",
+        "trade_id": "20261230-13",
+        "name": "Gold",
+        "ticker": "GC=F",
         "direction": "SHORT",
-        "ref_price": 152.8,
-        "live_price": 154.6,
-        "pct_move": -1.18,
+        "ref_price": 3548.4,
+        "live_price": 3581.4,
+        "pct_move": -0.93,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 3,
         "pitched_by": [
-          "Devon 'Tape' Mercer",
-          "Yuki Tanaka"
-        ]
-      },
-      {
-        "trade_id": "T19",
-        "name": "Silver",
-        "ticker": "SI=F",
-        "direction": "LONG",
-        "ref_price": 42.665,
-        "live_price": 42.16,
-        "pct_move": -1.18,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 1,
-        "pitched_by": [
-          "Maya Deshmukh",
-          "Olivier Moreau"
-        ]
-      },
-      {
-        "trade_id": "20261229-16",
-        "name": "Natural Gas",
-        "ticker": "NG=F",
-        "direction": "LONG",
-        "ref_price": 2.78,
-        "live_price": 2.751,
-        "pct_move": -1.04,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 3,
-        "pitched_by": [
-          "Tariq Al-Mansoor",
-          "Captain Henrik Lindqvist"
+          "Heinrich von Berg",
+          "Maya Deshmukh"
         ]
       },
       {
@@ -778,8 +778,8 @@
         "ticker": "EURUSD=X",
         "direction": "LONG",
         "ref_price": 1.0675,
-        "live_price": 1.0591,
-        "pct_move": -0.79,
+        "live_price": 1.0585,
+        "pct_move": -0.84,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -789,47 +789,17 @@
       },
       {
         "trade_id": "20261230-13",
-        "name": "Gold",
-        "ticker": "GC=F",
-        "direction": "SHORT",
-        "ref_price": 3548.4,
-        "live_price": 3576.1,
-        "pct_move": -0.78,
+        "name": "Natural Gas",
+        "ticker": "NG=F",
+        "direction": "LONG",
+        "ref_price": 2.746,
+        "live_price": 2.727,
+        "pct_move": -0.69,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 3,
         "pitched_by": [
-          "Heinrich von Berg",
-          "Maya Deshmukh"
-        ]
-      },
-      {
-        "trade_id": "20261231-07",
-        "name": "Ethereum",
-        "ticker": "ETHUSDT",
-        "direction": "LONG",
-        "ref_price": 1653.36,
-        "live_price": 1641.85,
-        "pct_move": -0.7,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 4,
-        "pitched_by": [
-          "Devon 'Tape' Mercer",
-          "Yuki Tanaka"
-        ]
-      },
-      {
-        "trade_id": "20261230-16",
-        "name": "EUR / USD",
-        "ticker": "EURUSD=X",
-        "direction": "LONG",
-        "ref_price": 1.0618,
-        "live_price": 1.0591,
-        "pct_move": -0.25,
-        "verdict": "Flat",
-        "approve_count": 3,
-        "pitched_by": [
-          "Kenzo Watanabe",
-          "Camille Laurent"
+          "Tariq Al-Mansoor",
+          "Captain Henrik Lindqvist"
         ]
       },
       {
@@ -838,13 +808,43 @@
         "ticker": "CL=F",
         "direction": "SHORT",
         "ref_price": 79.3,
-        "live_price": 79.39,
-        "pct_move": -0.11,
-        "verdict": "Flat",
+        "live_price": 79.72,
+        "pct_move": -0.53,
+        "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
           "Tariq Al-Mansoor",
           "Captain Henrik Lindqvist"
+        ]
+      },
+      {
+        "trade_id": "20261231-07",
+        "name": "Ethereum",
+        "ticker": "ETHUSDT",
+        "direction": "LONG",
+        "ref_price": 1653.36,
+        "live_price": 1646.84,
+        "pct_move": -0.39,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 4,
+        "pitched_by": [
+          "Devon 'Tape' Mercer",
+          "Yuki Tanaka"
+        ]
+      },
+      {
+        "trade_id": "20261230-13",
+        "name": "Bittensor (TAO)",
+        "ticker": "TAOUSDT",
+        "direction": "SHORT",
+        "ref_price": 154.7,
+        "live_price": 155.3,
+        "pct_move": -0.39,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 3,
+        "pitched_by": [
+          "Devon 'Tape' Mercer",
+          "Yuki Tanaka"
         ]
       },
       {
@@ -868,8 +868,8 @@
         "ticker": "EURUSD=X",
         "direction": "SHORT",
         "ref_price": 1.0636,
-        "live_price": 1.0591,
-        "pct_move": 0.42,
+        "live_price": 1.0585,
+        "pct_move": 0.48,
         "verdict": "Missed Gain",
         "approve_count": 3,
         "pitched_by": [
@@ -883,28 +883,13 @@
         "ticker": "GC=F",
         "direction": "LONG",
         "ref_price": 3558.5,
-        "live_price": 3576.1,
-        "pct_move": 0.49,
+        "live_price": 3581.4,
+        "pct_move": 0.64,
         "verdict": "Missed Gain",
         "approve_count": 4,
         "pitched_by": [
           "Heinrich von Berg",
           "Maya Deshmukh"
-        ]
-      },
-      {
-        "trade_id": "T13",
-        "name": "WTI Crude Oil",
-        "ticker": "CL=F",
-        "direction": "LONG",
-        "ref_price": 78.75,
-        "live_price": 79.39,
-        "pct_move": 0.81,
-        "verdict": "Missed Gain",
-        "approve_count": 1,
-        "pitched_by": [
-          "Professor Alistair Finch",
-          "Caleb 'Barrel' Vance"
         ]
       },
       {
@@ -937,13 +922,28 @@
         ]
       },
       {
+        "trade_id": "T13",
+        "name": "WTI Crude Oil",
+        "ticker": "CL=F",
+        "direction": "LONG",
+        "ref_price": 78.75,
+        "live_price": 79.72,
+        "pct_move": 1.23,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Professor Alistair Finch",
+          "Caleb 'Barrel' Vance"
+        ]
+      },
+      {
         "trade_id": "T06",
         "name": "Bittensor (TAO)",
         "ticker": "TAOUSDT",
         "direction": "LONG",
         "ref_price": 150.9,
-        "live_price": 154.6,
-        "pct_move": 2.45,
+        "live_price": 155.3,
+        "pct_move": 2.92,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -1001,8 +1001,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 50916.98,
-        "pct_move": 15.26,
+        "live_price": 51227.72,
+        "pct_move": 15.96,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -1015,8 +1015,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1641.85,
-        "pct_move": 20.3,
+        "live_price": 1646.84,
+        "pct_move": 20.67,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -1124,6 +1124,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612310730",
+      "t_utc": "2026-12-31T07:33:57.242403+00:00",
+      "t_cet": "31 Dec 08:33",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,258.31 CHF (+258.31 CHF)",
+      "body": "Open (3/4): Lockheed Martin (+61.10 CHF), Natural Gas (-28.47 CHF), Gold (-37.74 CHF). Closed (8): +263.42 CHF realized. Free cash: 1,400.81 CHF."
+    },
     {
       "id": "cp-202612310700",
       "t_utc": "2026-12-31T07:03:49.612881+00:00",
@@ -3160,14 +3168,6 @@
       "id": "cp-202612260300",
       "t_utc": "2026-12-26T03:01:59.312694+00:00",
       "t_cet": "26 Dec 04:01",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612260230",
-      "t_utc": "2026-12-26T02:31:54.500677+00:00",
-      "t_cet": "26 Dec 03:31",
       "kind": "checkpoint",
       "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
       "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
