@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-31T05:33:32.440190+00:00",
-  "updated_cet": "31 Dec 06:33",
-  "current_slot_utc": "2026-12-31T05:30:00+00:00",
-  "last_checkpoint_slot": "202612310530",
+  "updated_utc": "2026-12-31T06:03:40.876435+00:00",
+  "updated_cet": "31 Dec 07:03",
+  "current_slot_utc": "2026-12-31T06:00:00+00:00",
+  "last_checkpoint_slot": "202612310600",
   "last_processed_bar_ts": 1798693484,
   "round_counter": 8,
   "live_equity_chf": 5289.77,
@@ -352,7 +352,7 @@
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
-      "Skipped 12 idea(s) that went up anyway (biggest: Ethereum +20.8%). Still better than chasing weak setups."
+      "Skipped 12 idea(s) that went up anyway (biggest: Ethereum +21.1%). Still better than chasing weak setups."
     ],
     "rules_for_next_week": [
       "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +485.33 CHF vs -195.56 CHF).",
@@ -687,8 +687,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 51227.82,
-        "pct_move": -15.96,
+        "live_price": 51380.17,
+        "pct_move": -16.31,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -703,8 +703,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 61.19,
-        "pct_move": -12.67,
+        "live_price": 61.38,
+        "pct_move": -13.02,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -718,8 +718,8 @@
         "ticker": "TAOUSDT",
         "direction": "SHORT",
         "ref_price": 152.8,
-        "live_price": 156.0,
-        "pct_move": -2.09,
+        "live_price": 156.2,
+        "pct_move": -2.23,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 3,
         "pitched_by": [
@@ -763,8 +763,8 @@
         "ticker": "TAOUSDT",
         "direction": "SHORT",
         "ref_price": 154.7,
-        "live_price": 156.0,
-        "pct_move": -0.84,
+        "live_price": 156.2,
+        "pct_move": -0.97,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 3,
         "pitched_by": [
@@ -778,8 +778,8 @@
         "ticker": "EURUSD=X",
         "direction": "LONG",
         "ref_price": 1.0675,
-        "live_price": 1.0592,
-        "pct_move": -0.78,
+        "live_price": 1.0595,
+        "pct_move": -0.75,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -838,8 +838,8 @@
         "ticker": "EURUSD=X",
         "direction": "LONG",
         "ref_price": 1.0618,
-        "live_price": 1.0592,
-        "pct_move": -0.24,
+        "live_price": 1.0595,
+        "pct_move": -0.22,
         "verdict": "Flat",
         "approve_count": 3,
         "pitched_by": [
@@ -853,8 +853,8 @@
         "ticker": "EURUSD=X",
         "direction": "SHORT",
         "ref_price": 1.0636,
-        "live_price": 1.0592,
-        "pct_move": 0.41,
+        "live_price": 1.0595,
+        "pct_move": 0.39,
         "verdict": "Missed Gain",
         "approve_count": 3,
         "pitched_by": [
@@ -957,8 +957,8 @@
         "ticker": "TAOUSDT",
         "direction": "LONG",
         "ref_price": 150.9,
-        "live_price": 156.0,
-        "pct_move": 3.38,
+        "live_price": 156.2,
+        "pct_move": 3.51,
         "verdict": "Missed Gain",
         "approve_count": 1,
         "pitched_by": [
@@ -1001,8 +1001,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 51227.82,
-        "pct_move": 15.96,
+        "live_price": 51380.17,
+        "pct_move": 16.31,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -1015,8 +1015,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1648.0,
-        "pct_move": 20.75,
+        "live_price": 1653.36,
+        "pct_move": 21.15,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -1124,6 +1124,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202612310600",
+      "t_utc": "2026-12-31T06:03:40.876435+00:00",
+      "t_cet": "31 Dec 07:03",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,289.77 CHF (+289.77 CHF)",
+      "body": "Open (3/4): Lockheed Martin (+61.10 CHF), Natural Gas (+15.25 CHF), Gold (-50.00 CHF). Closed (8): +263.42 CHF realized. Free cash: 1,400.81 CHF."
+    },
     {
       "id": "cp-202612310530",
       "t_utc": "2026-12-31T05:33:32.440190+00:00",
@@ -3160,14 +3168,6 @@
       "id": "cp-202612260130",
       "t_utc": "2026-12-26T01:31:40.135703+00:00",
       "t_cet": "26 Dec 02:31",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612260100",
-      "t_utc": "2026-12-26T01:01:33.416802+00:00",
-      "t_cet": "26 Dec 02:01",
       "kind": "checkpoint",
       "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
       "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
