@@ -11987,10 +11987,16 @@
       "t_cet": "31 Dec 07:33",
       "equity_chf": 5292.57,
       "pnl_chf": 292.57
+    },
+    {
+      "t_utc": "2026-12-31T07:03:49.612881+00:00",
+      "t_cet": "31 Dec 08:03",
+      "equity_chf": 5292.57,
+      "pnl_chf": 292.57
     }
   ],
-  "updated_utc": "2026-12-31T06:33:45.659345+00:00",
-  "updated_cet": "31 Dec 07:33",
+  "updated_utc": "2026-12-31T07:03:49.612881+00:00",
+  "updated_cet": "31 Dec 08:03",
   "market_is_open": true,
   "market_status_label": "Market Open (Hunting every 3h)",
   "next_scan_utc": "2026-12-31T09:00:00+00:00",
