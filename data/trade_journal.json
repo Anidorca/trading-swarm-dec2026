@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2027-01-01T19:33:07.534753+00:00",
-  "updated_cet": "01 Jan 20:33",
-  "current_slot_utc": "2027-01-01T19:30:00+00:00",
-  "last_checkpoint_slot": "202701011930",
+  "updated_utc": "2027-01-01T20:03:09.412719+00:00",
+  "updated_cet": "01 Jan 21:03",
+  "current_slot_utc": "2027-01-01T20:00:00+00:00",
+  "last_checkpoint_slot": "202701012000",
   "last_processed_bar_ts": 1798747886,
   "round_counter": 8,
   "live_equity_chf": 5199.33,
@@ -672,8 +672,8 @@
         "ticker": "SOLUSDT",
         "direction": "SHORT",
         "ref_price": 54.31,
-        "live_price": 60.82,
-        "pct_move": -11.99,
+        "live_price": 60.85,
+        "pct_move": -12.04,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 0,
         "pitched_by": [
@@ -687,8 +687,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 49158.68,
-        "pct_move": -11.28,
+        "live_price": 49133.66,
+        "pct_move": -11.22,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
@@ -718,8 +718,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1653.36,
-        "live_price": 1613.73,
-        "pct_move": -2.4,
+        "live_price": 1613.5,
+        "pct_move": -2.41,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
         "pitched_by": [
@@ -763,8 +763,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1639.33,
-        "live_price": 1613.73,
-        "pct_move": -1.56,
+        "live_price": 1613.5,
+        "pct_move": -1.58,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 3,
         "pitched_by": [
@@ -803,6 +803,21 @@
         ]
       },
       {
+        "trade_id": "20261230-19",
+        "name": "Bittensor (TAO)",
+        "ticker": "TAOUSDT",
+        "direction": "SHORT",
+        "ref_price": 152.8,
+        "live_price": 153.9,
+        "pct_move": -0.72,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 3,
+        "pitched_by": [
+          "Devon 'Tape' Mercer",
+          "Yuki Tanaka"
+        ]
+      },
+      {
         "trade_id": "20261230-16",
         "name": "EUR / USD",
         "ticker": "EURUSD=X",
@@ -833,18 +848,18 @@
         ]
       },
       {
-        "trade_id": "T19",
-        "name": "Silver",
-        "ticker": "SI=F",
-        "direction": "LONG",
-        "ref_price": 42.665,
-        "live_price": 42.54,
-        "pct_move": -0.29,
-        "verdict": "Flat",
-        "approve_count": 1,
+        "trade_id": "20261229-19",
+        "name": "EUR / USD",
+        "ticker": "EURUSD=X",
+        "direction": "SHORT",
+        "ref_price": 1.0636,
+        "live_price": 1.0552,
+        "pct_move": 0.79,
+        "verdict": "Missed Gain",
+        "approve_count": 3,
         "pitched_by": [
-          "Maya Deshmukh",
-          "Olivier Moreau"
+          "Kenzo Watanabe",
+          "Camille Laurent"
         ]
       },
       {
@@ -863,35 +878,6 @@
         ]
       },
       {
-        "trade_id": "20261230-13",
-        "name": "Bittensor (TAO)",
-        "ticker": "TAOUSDT",
-        "direction": "SHORT",
-        "ref_price": 154.7,
-        "live_price": 153.2,
-        "pct_move": 0.97,
-        "verdict": "Missed Gain",
-        "approve_count": 3,
-        "pitched_by": [
-          "Devon 'Tape' Mercer",
-          "Yuki Tanaka"
-        ]
-      },
-      {
-        "trade_id": "T06",
-        "name": "Bittensor (TAO)",
-        "ticker": "TAOUSDT",
-        "direction": "LONG",
-        "ref_price": 150.9,
-        "live_price": 153.2,
-        "pct_move": 1.52,
-        "verdict": "Missed Gain",
-        "approve_count": 1,
-        "pitched_by": [
-          "Julian Vance"
-        ]
-      },
-      {
         "trade_id": "20261230-19",
         "name": "20Y Treasury ETF",
         "ticker": "TLT",
@@ -904,6 +890,20 @@
         "pitched_by": [
           "Dr. Eleanor Sterling",
           "Haruto Sato"
+        ]
+      },
+      {
+        "trade_id": "T06",
+        "name": "Bittensor (TAO)",
+        "ticker": "TAOUSDT",
+        "direction": "LONG",
+        "ref_price": 150.9,
+        "live_price": 153.9,
+        "pct_move": 1.99,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Julian Vance"
         ]
       },
       {
@@ -942,8 +942,8 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 50987.18,
-        "live_price": 49158.68,
-        "pct_move": 3.59,
+        "live_price": 49133.66,
+        "pct_move": 3.64,
         "verdict": "Missed Gain",
         "approve_count": 2,
         "pitched_by": [
@@ -1002,8 +1002,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 49158.68,
-        "pct_move": 11.28,
+        "live_price": 49133.66,
+        "pct_move": 11.22,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -1016,8 +1016,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1613.73,
-        "pct_move": 18.24,
+        "live_price": 1613.5,
+        "pct_move": 18.23,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -1125,6 +1125,14 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202701012000",
+      "t_utc": "2027-01-01T20:03:09.412719+00:00",
+      "t_cet": "01 Jan 21:03",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
     {
       "id": "cp-202701011930",
       "t_utc": "2027-01-01T19:33:07.534753+00:00",
@@ -3185,14 +3193,6 @@
       "id": "cp-202612271530",
       "t_utc": "2026-12-27T15:34:13.871504+00:00",
       "t_cet": "27 Dec 16:34",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612271500",
-      "t_utc": "2026-12-27T15:04:07.240020+00:00",
-      "t_cet": "27 Dec 16:04",
       "kind": "checkpoint",
       "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
       "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
