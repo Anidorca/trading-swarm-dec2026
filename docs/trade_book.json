@@ -12560,12 +12560,18 @@
       "t_cet": "31 Dec 21:11",
       "equity_chf": 5199.33,
       "pnl_chf": 199.33
+    },
+    {
+      "t_utc": "2027-01-01T01:38:13.437990+00:00",
+      "t_cet": "01 Jan 02:38",
+      "equity_chf": 5199.33,
+      "pnl_chf": 199.33
     }
   ],
-  "updated_utc": "2026-12-31T20:11:32.966640+00:00",
-  "updated_cet": "31 Dec 21:11",
-  "market_is_open": true,
-  "market_status_label": "Holiday-Eve Guard (Monitoring exits, no new traditional swings)",
+  "updated_utc": "2027-01-01T01:38:13.437990+00:00",
+  "updated_cet": "01 Jan 02:38",
+  "market_is_open": false,
+  "market_status_label": "Market Holiday (Traditional exchanges closed)",
   "next_scan_utc": "2027-01-04T06:00:00+00:00",
   "next_scan_cet": "04 Jan 07:00",
   "account": {
