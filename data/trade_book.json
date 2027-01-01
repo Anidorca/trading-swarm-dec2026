@@ -12608,10 +12608,16 @@
       "t_cet": "01 Jan 20:02",
       "equity_chf": 5199.33,
       "pnl_chf": 199.33
+    },
+    {
+      "t_utc": "2027-01-01T19:33:07.534753+00:00",
+      "t_cet": "01 Jan 20:33",
+      "equity_chf": 5199.33,
+      "pnl_chf": 199.33
     }
   ],
-  "updated_utc": "2027-01-01T19:02:54.435417+00:00",
-  "updated_cet": "01 Jan 20:02",
+  "updated_utc": "2027-01-01T19:33:07.534753+00:00",
+  "updated_cet": "01 Jan 20:33",
   "market_is_open": false,
   "market_status_label": "Market Holiday (Traditional exchanges closed)",
   "next_scan_utc": "2027-01-04T06:00:00+00:00",
