@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2027-01-01T09:39:55.237634+00:00",
-  "updated_cet": "01 Jan 10:39",
-  "current_slot_utc": "2027-01-01T09:30:00+00:00",
-  "last_checkpoint_slot": "202701010930",
+  "updated_utc": "2027-01-01T16:49:58.455475+00:00",
+  "updated_cet": "01 Jan 17:49",
+  "current_slot_utc": "2027-01-01T16:30:00+00:00",
+  "last_checkpoint_slot": "202701011630",
   "last_processed_bar_ts": 1798747886,
   "round_counter": 8,
   "live_equity_chf": 5199.33,
@@ -348,11 +348,11 @@
     "what_works": [
       "5/5 unanimous trades (7) are making +454.63 CHF, vs -255.30 CHF on split-vote trades (4) \u2014 auto-sizer puts bigger weight on 5/5 picks.",
       "Brent Crude Oil (T04) is our #1 winner at +304.83 CHF (+19.05%).",
-      "Council vetoes saved losses: skipping Bitcoin, Solana, Brent Crude Oil avoided moves down to -12.1%."
+      "Council vetoes saved losses: skipping Solana, Bitcoin, Brent Crude Oil avoided moves down to -11.7%."
     ],
     "watch_out": [
       "Natural Gas (T14) is our weakest trade (-178.74 CHF). Stopped-out tickers enter a 48h cooldown automatically.",
-      "Skipped 12 idea(s) that went up anyway (biggest: Ethereum +18.0%). Still better than chasing weak setups."
+      "Skipped 12 idea(s) that went up anyway (biggest: Ethereum +18.3%). Still better than chasing weak setups."
     ],
     "rules_for_next_week": [
       "ACTIVE RULE \u2014 Conviction sizing: 5/5 unanimous picks get 100% slot budget, 4/5 get 80%, 3/5 get 65% (live: +454.63 CHF vs -255.30 CHF).",
@@ -667,34 +667,34 @@
     ],
     "rejected_check": [
       {
+        "trade_id": "T11",
+        "name": "Solana",
+        "ticker": "SOLUSDT",
+        "direction": "SHORT",
+        "ref_price": 54.31,
+        "live_price": 60.68,
+        "pct_move": -11.73,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 0,
+        "pitched_by": [
+          "Mateo Silva",
+          "Priya Nair"
+        ]
+      },
+      {
         "trade_id": "T05",
         "name": "Bitcoin",
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 44176.48,
-        "live_price": 49533.44,
-        "pct_move": -12.13,
+        "live_price": 49091.78,
+        "pct_move": -11.13,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 1,
         "pitched_by": [
           "Devon 'Tape' Mercer",
           "Dr. Max Sterling-Vane",
           "Dmitri Petrov"
-        ]
-      },
-      {
-        "trade_id": "T11",
-        "name": "Solana",
-        "ticker": "SOLUSDT",
-        "direction": "SHORT",
-        "ref_price": 54.31,
-        "live_price": 60.48,
-        "pct_move": -11.36,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 0,
-        "pitched_by": [
-          "Mateo Silva",
-          "Priya Nair"
         ]
       },
       {
@@ -718,25 +718,10 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1653.36,
-        "live_price": 1610.48,
-        "pct_move": -2.59,
+        "live_price": 1614.61,
+        "pct_move": -2.34,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 4,
-        "pitched_by": [
-          "Devon 'Tape' Mercer",
-          "Yuki Tanaka"
-        ]
-      },
-      {
-        "trade_id": "20261230-19",
-        "name": "Bittensor (TAO)",
-        "ticker": "TAOUSDT",
-        "direction": "SHORT",
-        "ref_price": 152.8,
-        "live_price": 155.8,
-        "pct_move": -1.96,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 3,
         "pitched_by": [
           "Devon 'Tape' Mercer",
           "Yuki Tanaka"
@@ -758,21 +743,6 @@
         ]
       },
       {
-        "trade_id": "20261231-13",
-        "name": "Ethereum",
-        "ticker": "ETHUSDT",
-        "direction": "LONG",
-        "ref_price": 1639.33,
-        "live_price": 1610.48,
-        "pct_move": -1.76,
-        "verdict": "Good Skip (saved loss)",
-        "approve_count": 3,
-        "pitched_by": [
-          "Devon 'Tape' Mercer",
-          "Yuki Tanaka"
-        ]
-      },
-      {
         "trade_id": "20261229-19",
         "name": "WTI Crude Oil",
         "ticker": "CL=F",
@@ -788,13 +758,13 @@
         ]
       },
       {
-        "trade_id": "20261231-10",
-        "name": "Bittensor (TAO)",
-        "ticker": "TAOUSDT",
-        "direction": "SHORT",
-        "ref_price": 153.7,
-        "live_price": 155.8,
-        "pct_move": -1.37,
+        "trade_id": "20261231-13",
+        "name": "Ethereum",
+        "ticker": "ETHUSDT",
+        "direction": "LONG",
+        "ref_price": 1639.33,
+        "live_price": 1614.61,
+        "pct_move": -1.51,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 3,
         "pitched_by": [
@@ -833,18 +803,48 @@
         ]
       },
       {
-        "trade_id": "20261230-13",
+        "trade_id": "20261230-16",
+        "name": "EUR / USD",
+        "ticker": "EURUSD=X",
+        "direction": "LONG",
+        "ref_price": 1.0618,
+        "live_price": 1.0552,
+        "pct_move": -0.62,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 3,
+        "pitched_by": [
+          "Kenzo Watanabe",
+          "Camille Laurent"
+        ]
+      },
+      {
+        "trade_id": "20261230-19",
         "name": "Bittensor (TAO)",
         "ticker": "TAOUSDT",
         "direction": "SHORT",
-        "ref_price": 154.7,
-        "live_price": 155.8,
-        "pct_move": -0.71,
+        "ref_price": 152.8,
+        "live_price": 153.6,
+        "pct_move": -0.52,
         "verdict": "Good Skip (saved loss)",
         "approve_count": 3,
         "pitched_by": [
           "Devon 'Tape' Mercer",
           "Yuki Tanaka"
+        ]
+      },
+      {
+        "trade_id": "20261231-10",
+        "name": "EUR / USD",
+        "ticker": "EURUSD=X",
+        "direction": "LONG",
+        "ref_price": 1.0592,
+        "live_price": 1.0552,
+        "pct_move": -0.38,
+        "verdict": "Good Skip (saved loss)",
+        "approve_count": 4,
+        "pitched_by": [
+          "Kenzo Watanabe",
+          "Camille Laurent"
         ]
       },
       {
@@ -875,6 +875,20 @@
         "pitched_by": [
           "Heinrich von Berg",
           "Maya Deshmukh"
+        ]
+      },
+      {
+        "trade_id": "T06",
+        "name": "Bittensor (TAO)",
+        "ticker": "TAOUSDT",
+        "direction": "LONG",
+        "ref_price": 150.9,
+        "live_price": 153.6,
+        "pct_move": 1.79,
+        "verdict": "Missed Gain",
+        "approve_count": 1,
+        "pitched_by": [
+          "Julian Vance"
         ]
       },
       {
@@ -928,27 +942,13 @@
         "ticker": "BTCUSDT",
         "direction": "SHORT",
         "ref_price": 50987.18,
-        "live_price": 49533.44,
-        "pct_move": 2.85,
+        "live_price": 49091.78,
+        "pct_move": 3.72,
         "verdict": "Missed Gain",
         "approve_count": 2,
         "pitched_by": [
           "Devon 'Tape' Mercer",
           "Yuki Tanaka"
-        ]
-      },
-      {
-        "trade_id": "T06",
-        "name": "Bittensor (TAO)",
-        "ticker": "TAOUSDT",
-        "direction": "LONG",
-        "ref_price": 150.9,
-        "live_price": 155.8,
-        "pct_move": 3.25,
-        "verdict": "Missed Gain",
-        "approve_count": 1,
-        "pitched_by": [
-          "Julian Vance"
         ]
       },
       {
@@ -1002,8 +1002,8 @@
         "ticker": "BTCUSDT",
         "direction": "LONG",
         "ref_price": 44176.48,
-        "live_price": 49533.44,
-        "pct_move": 12.13,
+        "live_price": 49091.78,
+        "pct_move": 11.13,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -1016,8 +1016,8 @@
         "ticker": "ETHUSDT",
         "direction": "LONG",
         "ref_price": 1364.75,
-        "live_price": 1610.48,
-        "pct_move": 18.01,
+        "live_price": 1614.61,
+        "pct_move": 18.31,
         "verdict": "Missed Gain",
         "approve_count": 0,
         "pitched_by": [
@@ -1125,6 +1125,118 @@
     ]
   },
   "timeline_notes": [
+    {
+      "id": "cp-202701011630",
+      "t_utc": "2027-01-01T16:49:58.455475+00:00",
+      "t_cet": "01 Jan 17:49",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011600",
+      "t_utc": "2027-01-01T16:00:00+00:00",
+      "t_cet": "01 Jan 17:00",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011530",
+      "t_utc": "2027-01-01T15:30:00+00:00",
+      "t_cet": "01 Jan 16:30",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011500",
+      "t_utc": "2027-01-01T15:00:00+00:00",
+      "t_cet": "01 Jan 16:00",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011430",
+      "t_utc": "2027-01-01T14:30:00+00:00",
+      "t_cet": "01 Jan 15:30",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011400",
+      "t_utc": "2027-01-01T14:00:00+00:00",
+      "t_cet": "01 Jan 15:00",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011330",
+      "t_utc": "2027-01-01T13:30:00+00:00",
+      "t_cet": "01 Jan 14:30",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011300",
+      "t_utc": "2027-01-01T13:00:00+00:00",
+      "t_cet": "01 Jan 14:00",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011230",
+      "t_utc": "2027-01-01T12:30:00+00:00",
+      "t_cet": "01 Jan 13:30",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011200",
+      "t_utc": "2027-01-01T12:00:00+00:00",
+      "t_cet": "01 Jan 13:00",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011130",
+      "t_utc": "2027-01-01T11:30:00+00:00",
+      "t_cet": "01 Jan 12:30",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011100",
+      "t_utc": "2027-01-01T11:00:00+00:00",
+      "t_cet": "01 Jan 12:00",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011030",
+      "t_utc": "2027-01-01T10:30:00+00:00",
+      "t_cet": "01 Jan 11:30",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
+    {
+      "id": "cp-202701011000",
+      "t_utc": "2027-01-01T10:00:00+00:00",
+      "t_cet": "01 Jan 11:00",
+      "kind": "checkpoint",
+      "title": "Check-in: 5,199.33 CHF (+199.33 CHF)",
+      "body": "Open (0/4): None open. Closed (11): +199.33 CHF realized. Free cash: 5,199.33 CHF."
+    },
     {
       "id": "cp-202701010930",
       "t_utc": "2027-01-01T09:39:55.237634+00:00",
@@ -3081,118 +3193,6 @@
       "id": "cp-202612271200",
       "t_utc": "2026-12-27T12:03:32.890355+00:00",
       "t_cet": "27 Dec 13:03",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612271130",
-      "t_utc": "2026-12-27T11:33:35.405827+00:00",
-      "t_cet": "27 Dec 12:33",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612271100",
-      "t_utc": "2026-12-27T11:03:19.227810+00:00",
-      "t_cet": "27 Dec 12:03",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612271030",
-      "t_utc": "2026-12-27T10:33:13.467381+00:00",
-      "t_cet": "27 Dec 11:33",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612271000",
-      "t_utc": "2026-12-27T10:03:09.207156+00:00",
-      "t_cet": "27 Dec 11:03",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270930",
-      "t_utc": "2026-12-27T09:33:04.238882+00:00",
-      "t_cet": "27 Dec 10:33",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270900",
-      "t_utc": "2026-12-27T09:03:12.607447+00:00",
-      "t_cet": "27 Dec 10:03",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270830",
-      "t_utc": "2026-12-27T08:32:54.599842+00:00",
-      "t_cet": "27 Dec 09:32",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270800",
-      "t_utc": "2026-12-27T08:02:46.735001+00:00",
-      "t_cet": "27 Dec 09:02",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270730",
-      "t_utc": "2026-12-27T07:32:41.366666+00:00",
-      "t_cet": "27 Dec 08:32",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270700",
-      "t_utc": "2026-12-27T07:02:34.771888+00:00",
-      "t_cet": "27 Dec 08:02",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270630",
-      "t_utc": "2026-12-27T06:32:27.532714+00:00",
-      "t_cet": "27 Dec 07:32",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270600",
-      "t_utc": "2026-12-27T06:02:23.640019+00:00",
-      "t_cet": "27 Dec 07:02",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270530",
-      "t_utc": "2026-12-27T05:32:18.129902+00:00",
-      "t_cet": "27 Dec 06:32",
-      "kind": "checkpoint",
-      "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
-      "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
-    },
-    {
-      "id": "cp-202612270500",
-      "t_utc": "2026-12-27T05:02:18.864555+00:00",
-      "t_cet": "27 Dec 06:02",
       "kind": "checkpoint",
       "title": "Check-in: 5,301.85 CHF (+301.85 CHF)",
       "body": "Open (1/4): DAX Germany (+24.70 CHF). Closed (6): +277.15 CHF realized. Free cash: 4,355.29 CHF."
