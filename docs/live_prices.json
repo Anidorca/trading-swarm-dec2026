@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T20:03:10.336892+00:00",
+  "updated_utc": "2027-01-01T20:33:16.311126+00:00",
   "source": "github_actions_cron",
   "fx_chf": {
     "AUD": 1.7733,
@@ -26,10 +26,10 @@
     "LMT": 628.87,
     "TLT": 77.79,
     "^GDAXI": 26585.06,
-    "BTCUSDT": 49133.66,
-    "ETHUSDT": 1613.5,
-    "SOLUSDT": 60.85,
-    "TAOUSDT": 153.9
+    "BTCUSDT": 48937.24,
+    "ETHUSDT": 1607.45,
+    "SOLUSDT": 60.52,
+    "TAOUSDT": 152.1
   },
   "changes_pct": {
     "BZ=F": 3.711,
@@ -48,16 +48,16 @@
     "LMT": 0.247,
     "TLT": -2.089,
     "^GDAXI": 0.493,
-    "BTCUSDT": -0.35,
-    "ETHUSDT": 1.449,
-    "SOLUSDT": 2.338,
-    "TAOUSDT": -1.22
+    "BTCUSDT": -0.648,
+    "ETHUSDT": 1.317,
+    "SOLUSDT": 1.989,
+    "TAOUSDT": -1.808
   },
   "quote_timestamps": {
     "BZ=F": 1798754390,
     "NG=F": 1798754379,
     "USDCHF=X": 1798775123,
-    "USDJPY=X": 1798833493,
+    "USDJPY=X": 1798835383,
     "EURUSD=X": 1798777785,
     "GC=F": 1798754395,
     "SI=F": 1798754398,
@@ -70,10 +70,10 @@
     "LMT": 1798750802,
     "TLT": 1798750800,
     "^GDAXI": 1798650000,
-    "BTCUSDT": 1798833790,
-    "ETHUSDT": 1798833790,
-    "SOLUSDT": 1798833789,
-    "TAOUSDT": 1798833789
+    "BTCUSDT": 1798835596,
+    "ETHUSDT": 1798835596,
+    "SOLUSDT": 1798835595,
+    "TAOUSDT": 1798835595
   },
   "per_trade_intraday": {
     "T01": {
@@ -81,7 +81,7 @@
       "high_since_entry": 162.989,
       "sl_hit": false,
       "tp1_hit": false,
-      "bars_count": 434,
+      "bars_count": 440,
       "sparkline": [
         162.55,
         162.55,
@@ -127,7 +127,7 @@
       "high_since_entry": 162.989,
       "sl_hit": false,
       "tp1_hit": false,
-      "bars_count": 434,
+      "bars_count": 440,
       "sparkline": [
         162.55,
         162.55,
@@ -1513,8 +1513,8 @@
       "pnl_chf": 199.33
     },
     {
-      "t_utc": "2027-01-01T20:03:09.412719+00:00",
-      "t_cet": "01 Jan 21:03",
+      "t_utc": "2027-01-01T20:33:15.492455+00:00",
+      "t_cet": "01 Jan 21:33",
       "equity_chf": 5199.33,
       "pnl_chf": 199.33
     }
